@@ -154,6 +154,12 @@ export default function Page() {
         <Link href="/guider/flytta-elforbrukningen-till-billiga-timmar">Så flyttar du elförbrukningen</Link>. Men tänk på
         att en effektavgift kan komma tillbaka i en ny form när Ei har lagt fram sin modell.
       </p>
+      <p>
+        Utan effektavgift tar de flesta nätbolag i stället betalt efter hur stor huvudsäkring du har. Då kan det löna
+        sig att <Link href="/guider/sanka-huvudsakringen">sänka huvudsäkringen</Link>, och med{" "}
+        <Link href="/guider/lastbalansering-och-effektvakt">lastbalansering eller en effektvakt</Link> räcker en
+        mindre säkring längre.
+      </p>
 
       <h2>Källor</h2>
       <ul>

@@ -26,58 +26,123 @@ export default function Page() {
 
       <h2>Vad du sparar på en mindre huvudsäkring</h2>
       <p>
-        Hur mycket det handlar om beror helt på ditt nätbolag. Ellevio är ett exempel på ett nätbolag som tar betalt
-        efter säkringsstorlek. Så här ser deras fasta avgift ut för trefas från den 1 juni 2026:
+        Hur mycket det handlar om beror helt på ditt nätbolag. Här är den fasta avgiften för villor med trefas hos tre
+        av de största nätbolagen, hämtad från deras egna prislistor. Alla priser är per månad inklusive moms.
       </p>
       <div className="table-wrap">
         <table>
           <thead>
             <tr>
               <th>Huvudsäkring</th>
-              <th>Fast avgift, kr/mån inkl. moms</th>
-              <th>Per år</th>
+              <th>Ellevio</th>
+              <th>Vattenfall Eldistribution</th>
+              <th>E.ON Syd</th>
+              <th>E.ON Stockholm</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>16 A</td>
-              <td>450</td>
-              <td>5 400 kr</td>
+              <td>450 kr</td>
+              <td>481 kr</td>
+              <td>638 kr*</td>
+              <td>514 kr*</td>
             </tr>
             <tr>
               <td>20 A</td>
-              <td>590</td>
-              <td>7 080 kr</td>
+              <td>590 kr</td>
+              <td>674 kr</td>
+              <td>835 kr</td>
+              <td>718 kr</td>
             </tr>
             <tr>
               <td>25 A</td>
-              <td>740</td>
-              <td>8 880 kr</td>
+              <td>740 kr</td>
+              <td>844 kr</td>
+              <td>1 074 kr</td>
+              <td>960 kr</td>
             </tr>
             <tr>
               <td>35 A</td>
-              <td>1 130</td>
-              <td>13 560 kr</td>
+              <td>1 130 kr</td>
+              <td>1 158 kr</td>
+              <td>1 564 kr</td>
+              <td>1 484 kr</td>
+            </tr>
+            <tr>
+              <td>Gäller från</td>
+              <td>1 juni 2026</td>
+              <td>1 januari 2026</td>
+              <td>1 oktober 2026</td>
+              <td>1 oktober 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="text-sm">
+        Vattenfall anger priset per år (till exempel 8 085 kr för 20 A). Vi har delat med tolv och avrundat. * E.ON:s
+        pris för 16 A gäller abonnemanget för villor som använder mer än 8 000 kWh om år. E.ON Syd gäller Skåne,
+        Blekinge, Halland, Småland, östra Götaland och Örebro, E.ON Stockholm gäller Danderyd, Enköping, Åkersberga och
+        södra Uppland. Källor: prislistorna från{" "}
+        <a href="https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2026/sakring/sakringsabonnemang-16-63a_260601.pdf">
+          Ellevio
+        </a>
+        ,{" "}
+        <a href="https://www.vattenfalleldistribution.se/abonnemang-och-avgifter/avtal-och-avgifter/elnatsavgifter/sakringsabonnemang-16-63a/">
+          Vattenfall Eldistribution
+        </a>{" "}
+        och <a href="https://www.eon.se/el/elnat/elnaetsabonnemang-priser">E.ON</a>, kontrollerade 30 november 2026.
+      </p>
+      <p>
+        Hos alla fyra är överföringsavgiften per kWh densamma oavsett säkringsstorlek för en vanlig villa, så det är
+        bara den fasta avgiften som ändras. Så mycket sparar du per år på att gå ner ett steg:
+      </p>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Sänkning</th>
+              <th>Ellevio</th>
+              <th>Vattenfall Eldistribution</th>
+              <th>E.ON Syd</th>
+              <th>E.ON Stockholm</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>25 → 20 A</td>
+              <td>1 800 kr/år</td>
+              <td>2 040 kr/år</td>
+              <td>2 865 kr/år</td>
+              <td>2 910 kr/år</td>
+            </tr>
+            <tr>
+              <td>20 → 16 A</td>
+              <td>1 680 kr/år</td>
+              <td>2 310 kr/år</td>
+              <td>2 370 kr/år</td>
+              <td>2 445 kr/år</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        Hos Ellevio är överföringsavgiften per kWh densamma oavsett säkring, så det är bara den fasta avgiften som
-        ändras. Ditt nätbolag har andra priser. Du hittar din nuvarande säkring och avgift på fakturan eller på nätbolagets Mina
-        sidor. Läs också <Link href="/guider/effektavgift-natbolag">vad de största nätbolagen tar betalt för</Link>,
-        eftersom en del nätbolag har effektavgift och då spelar säkringen en annan roll.
+        Har du ett annat nätbolag hittar du din säkring och avgift på fakturan eller på nätbolagets Mina sidor. Läs
+        också <Link href="/guider/effektavgift-natbolag">vad de största nätbolagen tar betalt för</Link>, eftersom en
+        del nätbolag har effektavgift och då spelar säkringen en annan roll. Vill du kunna gå ner i säkring utan att den
+        löser ut när allt går samtidigt?{" "}
+        <Link href="/guider/lastbalansering-och-effektvakt">Läs om lastbalansering och effektvakt</Link>.
       </p>
 
       <Callout title="Räkneexempel: lönar det sig?" tone="mint">
         <p>
-          Med Ellevios priser sparar du 740 − 590 = 150 kronor i månaden på att gå från 25 till 20 A, alltså 1 800
-          kronor om året. Från 20 till 16 A blir det 590 − 450 = 140 kronor i månaden, 1 680 kronor om året.
+          Med Vattenfall Eldistributions priser sparar du 10 125 − 8 085 = 2 040 kronor om året på att gå från 25 till
+          20 A. Hos E.ON Syd blir samma sänkning cirka 2 865 kronor om året.
         </p>
         <p>
           Kostnaden är elinstallatörens arbete. Dela offerten med besparingen per år, så ser du hur lång tid det tar
-          innan ändringen har betalat sig. Kostar arbetet till exempel 2 000 kronor och du sparar 1 800 kronor om året
-          har du tjänat in det på drygt ett år. Byt ut siffrorna mot ditt nätbolags priser och installatörens offert.
+          innan ändringen har betalat sig. Kostar arbetet till exempel 2 000 kronor och du sparar 2 040 kronor om året
+          har du tjänat in det på ungefär ett år. Byt ut siffrorna mot ditt nätbolags priser och installatörens offert.
         </p>
       </Callout>
 
@@ -191,6 +256,14 @@ export default function Page() {
         <li>
           Ellevio:{" "}
           <a href="https://www.ellevio.se/globalassets/content/priserabonnemang-pdf/2026/sakring/sakringsabonnemang-16-63a_260601.pdf">Säkringsabonnemang 16–63 A från 1 juni 2026 (pdf)</a>
+        </li>
+        <li>
+          Vattenfall Eldistribution:{" "}
+          <a href="https://www.vattenfalleldistribution.se/abonnemang-och-avgifter/avtal-och-avgifter/elnatsavgifter/sakringsabonnemang-16-63a/">Säkringsabonnemang 16–63 A, prislista 2026</a>
+        </li>
+        <li>
+          E.ON Energidistribution:{" "}
+          <a href="https://www.eon.se/el/elnat/elnaetsabonnemang-priser">Elnätsabonnemang och priser, från 1 oktober 2026</a>
         </li>
         <li>
           Boverket:{" "}
