@@ -73,6 +73,11 @@ export default function Page() {
         <li>Låt värmepumpen värma upp huset lite extra en solig vår- eller höstdag.</li>
       </ul>
 
+      <p>
+        På vinter ger solcellerna lite el, och ibland ligger det snö på dem.{" "}
+        <Link href="/guider/sno-pa-solceller">Ska du ta bort snön från solcellerna?</Link>
+      </p>
+
       <h2>Batteri – för vem?</h2>
       <p>
         Ett hembatteri lagrar solelen från dagen till kvällen. Det höjer andelen solel du använder själv, men under

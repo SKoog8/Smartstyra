@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "sno-pa-solceller",
+    art: "sol",
+    related: ["solceller-och-batteri", "smart-styrning-hembatteri", "flytta-elforbrukningen-till-billiga-timmar"],
+    title: "Snö på solcellerna: ska du ta bort den eller inte?",
+    seoTitle: "Ska man ta bort snö från solceller?",
+    description:
+      "Oftast inte. Så lite el snön kostar i december jämfört med mars, när det kan löna sig att ta bort den – och hur du gör det utan att skada panelerna.",
+    published: "2026-11-30",
+    updated: "2026-11-30",
+    minutes: 6,
+    tone: "sky",
+    theme: "Flytta i tid",
+  },
+  {
     slug: "sanka-huvudsakringen",
     related: ["lastbalansering-och-effektvakt", "effektavgift-natbolag", "mat-din-elforbrukning"],
     art: "natet",
