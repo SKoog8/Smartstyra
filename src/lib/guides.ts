@@ -15,6 +15,8 @@ export interface GuideMeta {
    * inget sådant datum förrän Martin har läst dem.
    */
   reviewed?: string;
+  /** Guider som ska visas först under "Läs vidare", före de automatiska förslagen */
+  related?: string[];
   /** Illustration på kortet och i delningsbilden (se src/components/GuideArt.tsx) */
   art?: import("@/components/GuideArt").ArtKey;
   /** Bakgrundsfärg på kortet i guidelistan */
@@ -27,26 +29,28 @@ export interface GuideMeta {
 export const GUIDES: GuideMeta[] = [
   {
     slug: "sanka-huvudsakringen",
+    related: ["lastbalansering-och-effektvakt", "effektavgift-natbolag", "mat-din-elforbrukning"],
     art: "natet",
     title: "Kan du sänka huvudsäkringen? Så ser du om det lönar sig",
     seoTitle: "Sänka huvudsäkringen: lönar det sig?",
     description:
       "En för stor huvudsäkring kostar varje månad. Så räknar du ut hur stor säkring huset behöver, vad du sparar och hur bytet går till.",
     published: "2026-11-26",
-    updated: "2026-11-26",
+    updated: "2026-11-30",
     minutes: 6,
     tone: "sky",
     theme: "Använd mindre",
   },
   {
     slug: "lastbalansering-och-effektvakt",
+    related: ["sanka-huvudsakringen", "effektavgift-natbolag", "valj-laddbox"],
     art: "effekt",
     title: "Lastbalansering och effektvakt: så slipper du byta till större huvudsäkring",
     seoTitle: "Lastbalansering och effektvakt i villan",
     description:
       "En effektvakt pausar elpatronen och laddboxen när huset drar för mycket. Så fungerar det – och vad en större huvudsäkring kostar per år.",
     published: "2026-11-25",
-    updated: "2026-11-25",
+    updated: "2026-11-30",
     minutes: 6,
     tone: "butter",
     theme: "Styr automatiskt",
@@ -118,13 +122,14 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "effektavgift-natbolag",
+    related: ["sanka-huvudsakringen", "lastbalansering-och-effektvakt", "sank-effektavgiften-tibber-hembatteri"],
     art: "natet",
     title: "Effektavgift: nätbolagen som har kvar den – och hur de räknar",
     seoTitle: "Vilka nätbolag har kvar effektavgiften?",
     description:
       "Göteborg Energi, Tekniska verken, Kraftringen, Nacka Energi och fler har kvar effektavgiften för villor. Så räknar varje bolag – och vilka som har pausat den.",
     published: "2026-11-20",
-    updated: "2026-11-20",
+    updated: "2026-11-30",
     minutes: 7,
     tone: "clay",
     theme: "Flytta i tid",
@@ -195,13 +200,14 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "effektavgift",
+    related: ["effektavgift-natbolag", "sanka-huvudsakringen", "lastbalansering-och-effektvakt"],
     art: "effekt",
     title: "Effektavgift 2026: kravet är borta – så vet du vad som gäller för dig",
     seoTitle: "Effektavgift 2026 – vad gäller nu?",
     description:
       "Kravet på effektavgift upphävdes i juni 2026. Så ser du om ditt nätbolag har kvar den – och hur du håller nere avgiften om det har det.",
     published: "2026-11-12",
-    updated: "2026-11-16",
+    updated: "2026-11-30",
     reviewed: "2026-11-17",
     minutes: 6,
     tone: "clay",
@@ -446,9 +452,11 @@ export const TONE: Record<GuideMeta["tone"], string> = {
 /** Andra guider att läsa härnäst: först de med samma tema, sedan övriga. */
 export function relatedGuides(slug: string, count = 3): GuideMeta[] {
   const current = guide(slug);
-  const others = GUIDES.filter((g) => g.slug !== slug);
-  return [...others.filter((g) => g.theme === current.theme), ...others.filter((g) => g.theme !== current.theme)].slice(
-    0,
-    count
-  );
+  const picked = (current.related ?? []).map((s) => GUIDES.find((g) => g.slug === s)).filter((g): g is GuideMeta => !!g);
+  const others = GUIDES.filter((g) => g.slug !== slug && !picked.includes(g));
+  return [
+    ...picked,
+    ...others.filter((g) => g.theme === current.theme),
+    ...others.filter((g) => g.theme !== current.theme),
+  ].slice(0, count);
 }

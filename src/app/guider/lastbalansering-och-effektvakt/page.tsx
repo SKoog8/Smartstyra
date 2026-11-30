@@ -140,6 +140,10 @@ export default function Page() {
         går att styra.
       </p>
       <p>
+        Det fungerar åt andra hållet också: när effektvakten håller toppen nere kanske du klarar dig med en mindre
+        säkring än i dag. <Link href="/guider/sanka-huvudsakringen">Så ser du om det lönar sig att sänka huvudsäkringen</Link>.
+      </p>
+      <p>
         Att byta säkring går till ungefär så här hos Vattenfall Eldistribution: du anlitar ett elinstallationsföretag
         som gör arbetet och anmäler det till nätbolaget, som sedan ändrar ditt abonnemang. Inom samma intervall
         (16–25 A) tar Vattenfall ingen avgift utöver installatörens arbete, men för att höja till ett högre intervall

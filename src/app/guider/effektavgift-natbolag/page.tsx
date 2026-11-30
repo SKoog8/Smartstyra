@@ -262,6 +262,12 @@ export default function Page() {
         </Link>
         .
       </p>
+      <p>
+        Har ditt nätbolag tagit bort effektavgiften betalar du i stället efter säkringsstorlek. Läs då om du{" "}
+        <Link href="/guider/sanka-huvudsakringen">kan sänka huvudsäkringen</Link> och hur{" "}
+        <Link href="/guider/lastbalansering-och-effektvakt">lastbalansering och effektvakt</Link> gör att en mindre
+        säkring räcker.
+      </p>
 
       <h2>Källor</h2>
       <ul>
