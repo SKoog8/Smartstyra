@@ -32,6 +32,10 @@ export default function CalculatorPage() {
         </div>
 
         <section className="article max-w-3xl mt-16">
+          <p>
+            Funderar du på att byta till kvartspris?{" "}
+            <Link href="/lonar-sig-kvartspris">Räkna på din egen förbrukning med riktiga elpriser</Link>.
+          </p>
           <h2>Så räknar kalkylatorn</h2>
           <p>
             Kalkylatorn räknar på tre åtgärder var för sig och lägger sedan ihop dem. Siffrorna är uppskattningar per

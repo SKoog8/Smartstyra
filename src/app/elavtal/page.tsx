@@ -34,7 +34,8 @@ export default function ElavtalPage() {
           <p>
             Med <Link href="/guider/kvartspris">kvartspris</Link> betalar du elbörsens pris för varje kvart du använder
             el. Det är bara då det lönar sig att flytta elbilsladdningen, varmvattnet och värmen till billiga tider. Med
-            rörligt månadspris betalar du ett snitt, och då spelar det ingen roll när elen används.
+            rörligt månadspris betalar du ett snitt, och då spelar det ingen roll när elen används.{" "}
+            <Link href="/lonar-sig-kvartspris">Räkna ut om kvartspris lönar sig för dig</Link>.
           </p>
           <h2>Så väljer du</h2>
           <ul>
