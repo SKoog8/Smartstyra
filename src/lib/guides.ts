@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "home-assistant-for-elstyrning",
+    art: "hus",
+    related: ["nord-pool-elpris-i-home-assistant", "tibber-pulse-i-home-assistant", "styr-varmvattenberedaren-med-shelly"],
+    title: "Home Assistant för elstyrning: kom igång med elpris och smarta prylar",
+    seoTitle: "Home Assistant för elstyrning: kom igång",
+    description:
+      "Så kommer du igång med Home Assistant för att styra elen: vilken hårdvara du behöver, första starten, elpriset, energipanelen och första automationen.",
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    minutes: 6,
+    tone: "mint",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "sno-pa-solceller",
     art: "sol",
     related: ["solceller-och-batteri", "smart-styrning-hembatteri", "flytta-elforbrukningen-till-billiga-timmar"],
