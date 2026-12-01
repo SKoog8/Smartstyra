@@ -28,6 +28,34 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "basta-laddboxen-jamforelse",
+    art: "elbil",
+    related: ["valj-laddbox", "ladda-elbilen-smart-utan-tibber", "lastbalansering-och-effektvakt"],
+    title: "Bästa laddboxen 2026: Easee, Zaptec, GARO, Charge Amps och Wallbox jämförda",
+    seoTitle: "Bästa laddboxen 2026: fem märken jämförda",
+    description:
+      "Easee, Zaptec, GARO, Charge Amps och Wallbox sida vid sida: effekt, lastbalansering, jordfelsskydd, MID-mätare och garanti – och vilken som passar ditt hus.",
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    minutes: 7,
+    tone: "butter",
+    theme: "Styr automatiskt",
+  },
+  {
+    slug: "solceller-och-batteri-jamforelse",
+    art: "sol",
+    related: ["solceller-och-batteri", "smart-styrning-hembatteri", "sank-effektavgiften-tibber-hembatteri"],
+    title: "Solceller och batteri 2026: Huawei, Sungrow, Ferroamp, SolarEdge och Tesla jämförda",
+    seoTitle: "Solcellsbatteri 2026: fem system jämförda",
+    description:
+      "Huawei, Sungrow, Ferroamp, SolarEdge och Tesla jämförda: batteristorlek, reservkraft, garanti och styrning efter elpriset – så väljer du system till villan.",
+    published: "2026-12-01",
+    updated: "2026-12-01",
+    minutes: 8,
+    tone: "clay",
+    theme: "Flytta i tid",
+  },
+  {
     slug: "home-assistant-for-elstyrning",
     art: "hus",
     related: ["nord-pool-elpris-i-home-assistant", "tibber-pulse-i-home-assistant", "styr-varmvattenberedaren-med-shelly"],
