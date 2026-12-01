@@ -40,20 +40,25 @@ function cheapestWindow(points: { label: string; day: string; hour: number; pric
   return { first, last, avg: best.avg };
 }
 
-function cheapestHours(hours: (number | null)[], n: number) {
+function cheapestHours(hours: (number | null)[], n: number, dearest = false) {
   return new Set(
     hours
       .map((p, h) => [p, h] as const)
       .filter((x): x is readonly [number, number] => x[0] !== null)
-      .sort((a, b) => a[0] - b[0])
+      .sort((a, b) => (dearest ? b[0] - a[0] : a[0] - b[0]))
       .slice(0, n)
       .map(([, h]) => h)
   );
 }
 
+// Grönt för de billigaste timmarna och rött för de dyraste.
+const GREEN = "bg-[#1f8a4c]";
+const RED = "bg-[#c8262b]";
+
 function PriceChart({ day, vat, nowHour, title }: { day: Day; vat: number; nowHour?: number; title: string }) {
   const [hover, setHover] = useState<number | null>(null);
   const cheap = cheapestHours(day.hours, 4);
+  const dear = cheapestHours(day.hours, 4, true);
   const vals = day.hours.filter((v): v is number => v !== null);
   const max = Math.max(...vals.map((v) => Math.max(v, 0)), 1);
   const min = Math.min(...vals);
@@ -94,7 +99,7 @@ function PriceChart({ day, vat, nowHour, title }: { day: Day; vat: number; nowHo
           >
             <span
               className={`block w-full rounded-t-[4px] transition-opacity ${
-                cheap.has(h) ? "bg-leaf" : "bg-ink/20"
+                cheap.has(h) ? GREEN : dear.has(h) ? RED : "bg-ink/20"
               } ${h === nowHour ? "ring-2 ring-ink ring-offset-1" : ""} ${hover === h ? "opacity-70" : ""}`}
               style={{ height: `${Math.max(((p ?? 0) / max) * 100, 2)}%` }}
             />
@@ -109,8 +114,12 @@ function PriceChart({ day, vat, nowHour, title }: { day: Day; vat: number; nowHo
         <span>24</span>
       </div>
       <p className="mt-4 flex items-center gap-2.5 text-sm text-ink/70">
-        <span className="h-2.5 w-2.5 rounded-sm bg-leaf" aria-hidden="true" />
+        <span className={`h-2.5 w-2.5 shrink-0 rounded-sm ${GREEN}`} aria-hidden="true" />
         De fyra billigaste timmarna: {[...cheap].sort((a, b) => a - b).map((h) => `${pad(h)}–${pad(h + 1)}`).join(", ")}
+      </p>
+      <p className="mt-1.5 flex items-center gap-2.5 text-sm text-ink/70">
+        <span className={`h-2.5 w-2.5 shrink-0 rounded-sm ${RED}`} aria-hidden="true" />
+        De fyra dyraste timmarna: {[...dear].sort((a, b) => a - b).map((h) => `${pad(h)}–${pad(h + 1)}`).join(", ")}
       </p>
     </figure>
   );
