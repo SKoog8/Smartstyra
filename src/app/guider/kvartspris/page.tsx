@@ -84,7 +84,8 @@ export default function Page() {
         </li>
       </ul>
       <p>
-        Ett bra sätt att avgöra det är att titta på din förbrukning per timme i elhandlarens eller nätbolagens app. Ligger
+        Enklast är att <Link href="/lonar-sig-kvartspris">räkna på din egen förbrukning med riktiga elpriser</Link>.
+        Ett annat sätt är att titta på din förbrukning per timme i elhandlarens eller nätbolagens app. Ligger
         mycket av förbrukningen på natten eller mitt på dagen är kvartspris troligen bättre.
       </p>
 
