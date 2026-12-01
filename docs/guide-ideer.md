@@ -22,10 +22,10 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Shelly: styr apparater efter elpriset utan Home Assistant
 - [ ] Motorvärmare: styr den smart och spara el
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?
-- [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
+- [x] Standby-förbrukning: så mycket drar apparaterna när de är avstängda – täcks av vad-drar-mest-el
 - [ ] Torktumlare: värmepumpstorktumlare jämfört med kondens
-- [ ] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige
-- [ ] Fast eller rörligt elpris – vilket passar en villa?
+- [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4
+- [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
 - [ ] Energideklaration: vad den säger om ditt hus och vad du kan göra
 - [ ] Tilläggsisolera vinden: när lönar det sig?
 - [ ] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust
@@ -40,4 +40,11 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Vattenburen golvvärme: styr rum för rum
 - [ ] Belysning: LED, närvarostyrning och hur mycket det sparar
 - [ ] Varmvatten: så minskar du förbrukningen utan att duscha kallt
-- [ ] Elräkningen förklarad: elhandel, elnät, energiskatt och moms
+- [x] Elräkningen förklarad: elhandel, elnät, energiskatt och moms – elrakningen-forklarad
+- [x] Elstöd/högkostnadsskydd för el 2026 – elstod-hogkostnadsskydd
+- [x] Varför är elpriset så högt? – varfor-ar-elpriset-hogt
+- [x] Spara el i villan: tips – spara-el-i-villan
+- [x] Byta elavtal steg för steg – byta-elavtal
+- [x] Hur mycket el drar en villa? – elforbrukning-villa
+- [x] Sänka värmen en grad: så mycket sparar du – sanka-temperaturen-inomhus
+- [ ] Motorvärmare: hur länge ska den vara på och vad kostar det? (sökord: "motorvärmare hur länge")
