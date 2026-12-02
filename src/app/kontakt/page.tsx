@@ -14,6 +14,13 @@ export default function ContactPage() {
         – för sådant behöver du en elinstallatör.
       </p>
       <ContactForm />
+      <p className="mt-8 text-ink/70">
+        Hellre mejl? Skriv till{" "}
+        <a href="mailto:kontakt@smartstyra.se" className="font-semibold text-leaf underline underline-offset-[3px]">
+          kontakt@smartstyra.se
+        </a>
+        .
+      </p>
     </ArticlePage>
   );
 }
