@@ -18,7 +18,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Lastbalansering och effektvakt: så slipper du byta till större huvudsäkring – lastbalansering-och-effektvakt
 - [x] Kan du sänka huvudsäkringen? Så ser du om det lönar sig – sanka-huvudsakringen
 - [x] Home Assistant för elstyrning: kom igång med elpris och smarta prylar – home-assistant-for-elstyrning
-- [ ] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja?
+- [x] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja? – zigbee-z-wave-thread-matter
 - [ ] Shelly: styr apparater efter elpriset utan Home Assistant
 - [ ] Motorvärmare: styr den smart och spara el
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?

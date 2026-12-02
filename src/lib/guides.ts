@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "zigbee-z-wave-thread-matter",
+    art: "app",
+    related: ["home-assistant-for-elstyrning", "plejd-smart-belysning", "uppkopplade-golvtermostater"],
+    title: "Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja?",
+    seoTitle: "Zigbee, Z-Wave, Thread eller Matter?",
+    description:
+      "Zigbee, Z-Wave, Thread och Matter förklarade: vad som skiljer dem åt, vilken hubb du behöver och hur du väljer prylar som kan styra elen efter priset.",
+    published: "2026-12-02",
+    updated: "2026-12-02",
+    minutes: 6,
+    tone: "sky",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "basta-laddboxen-jamforelse",
     art: "elbil",
     related: ["valj-laddbox", "ladda-elbilen-smart-utan-tibber", "lastbalansering-och-effektvakt"],

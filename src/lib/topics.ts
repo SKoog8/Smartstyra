@@ -77,6 +77,7 @@ export const TOPICS: Topic[] = [
     ],
     guides: [
       "home-assistant-for-elstyrning",
+      "zigbee-z-wave-thread-matter",
       "lastbalansering-och-effektvakt",
       "ladda-elbilen-smart-utan-tibber",
       "nord-pool-elpris-i-home-assistant",
