@@ -138,7 +138,7 @@ export default function TestsPage() {
               },
               {
                 q: "Kan jag föreslå en produkt att testa?",
-                a: "Ja, gärna. Mejla oss på kontakt@smartstyra.se. Vi testar bara sådant vi faktiskt använder hemma, så det kan ta tid.",
+                a: "Ja, gärna. Skriv till oss via kontaktsidan. Vi testar bara sådant vi faktiskt använder hemma, så det kan ta tid.",
               },
             ]}
           />

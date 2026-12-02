@@ -53,7 +53,7 @@ export default function DittHusPage() {
               },
               {
                 q: "Mitt hus passar inte in i alternativen – vad gör jag?",
-                a: "Välj det som ligger närmast. Mejla gärna kontakt@smartstyra.se om något saknas, så bygger vi ut planen.",
+                a: "Välj det som ligger närmast. Hör gärna av dig via kontaktsidan om något saknas, så bygger vi ut planen.",
               },
             ]}
           />
