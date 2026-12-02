@@ -1,4 +1,4 @@
-// Nyhetsbrevet går via Resend (resend.com).
+// Gemensamt för kontaktformuläret och nyhetsbrevet, som båda går via Resend (resend.com).
 // Mottagaradressen (CONTACT_TO) är en serverinställning och når aldrig webbläsaren.
 export const API_KEY = process.env.RESEND_API_KEY ?? "";
 export const TO = process.env.CONTACT_TO ?? "";

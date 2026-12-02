@@ -51,16 +51,19 @@ export default function PrivacyPage() {
               <td>Hos e-posttjänsten Resend tills du avslutar prenumerationen.</td>
             </tr>
             <tr>
-              <td>Det du skriver när du mejlar oss: din e-postadress och ditt meddelande</td>
+              <td>Det du skriver i kontaktformuläret: namn (valfritt), e-postadress och meddelande</td>
               <td>För att kunna svara</td>
-              <td>I vår e-post tills ärendet är avslutat.</td>
+              <td>
+                Skickas via Resend till vår e-post och sparas där tills ärendet är avslutat. Resend sparar en kopia en
+                kortare tid för leveransen.
+              </td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
         Den rättsliga grunden är vårt berättigade intresse av att kunna driva och skydda tjänsten, ditt samtycke när du
-        prenumererar på nyhetsbrevet och, när du mejlar oss, att kunna besvara din fråga.
+        prenumererar på nyhetsbrevet och, när det gäller kontaktformuläret, att kunna besvara din fråga.
       </p>
 
       <h2>Kakor</h2>

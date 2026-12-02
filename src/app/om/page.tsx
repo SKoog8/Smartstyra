@@ -64,7 +64,7 @@ export default function AboutPage() {
 
       <h2>Kontakt</h2>
       <p>
-        Frågor, tips och rättelser är välkomna till <a href="mailto:kontakt@smartstyra.se">kontakt@smartstyra.se</a>.
+        Frågor, tips och rättelser är välkomna via <Link href="/kontakt">kontaktformuläret</Link>.
       </p>
       <JsonLd
         data={{
