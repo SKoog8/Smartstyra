@@ -51,7 +51,7 @@ export default function PrivacyPage() {
               <td>Hos e-posttjänsten Resend tills du avslutar prenumerationen.</td>
             </tr>
             <tr>
-              <td>Det du skriver i kontaktformuläret: namn (valfritt), e-postadress och meddelande</td>
+              <td>Det du skriver i kontaktformuläret eller mejlar oss: namn (valfritt), e-postadress och meddelande</td>
               <td>För att kunna svara</td>
               <td>
                 Skickas via Resend till vår e-post och sparas där tills ärendet är avslutat. Resend sparar en kopia en
