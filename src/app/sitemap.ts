@@ -12,10 +12,10 @@ const PAGE_UPDATED = {
   dittHus: "2026-11-17",
   kalkylator: "2026-11-17",
   kvartsKalkyl: "2026-12-01",
-  om: "2026-11-24",
+  om: "2026-12-02",
   omMartin: "2026-11-17",
-  kontakt: "2026-10-30",
-  integritet: "2026-10-30",
+  kontakt: "2026-12-02",
+  integritet: "2026-12-02",
 };
 
 const latest = (...dates: string[]) => dates.filter(Boolean).sort().at(-1)!;
