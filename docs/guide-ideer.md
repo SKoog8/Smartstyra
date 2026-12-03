@@ -20,6 +20,16 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Home Assistant för elstyrning: kom igång med elpris och smarta prylar – home-assistant-for-elstyrning
 - [x] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja? – zigbee-z-wave-thread-matter
 - [x] Shelly: styr apparater efter elpriset utan Home Assistant – shelly-elpris-utan-home-assistant
+- [ ] Ställ in värmekurvan på Daikin Altherma (sökord: "Daikin Altherma värmekurva")
+- [ ] Ställ in värmekurvan på Panasonic Aquarea (sökord: "Panasonic Aquarea värmekurva")
+- [ ] Termostat på elementet: vad betyder siffrorna 1–5? (sökord: "termostat element siffror")
+- [ ] Elpatronen går hela tiden – därför slår tillsatsen på och så undviker du det (sökord: "elpatron går hela tiden")
+- [ ] Frånluftsvärmepump NIBE F730/F750 och S735: rätt inställningar för lägre elräkning (sökord: "NIBE F750 inställningar")
+- [ ] Avfrostning på luft-vatten- och luft-luft-värmepumpen: normalt eller fel? (sökord: "värmepump avfrostning ofta")
+- [ ] Rengör luftvärmepumpen: filter, innedel och utedel (sökord: "rengöra luftvärmepump")
+- [ ] Byta elpanna eller oljepanna mot värmepump: vad sparar du? (sökord: "byta elpanna mot bergvärme")
+- [ ] Bergvärme eller luft-vatten: vilken passar ditt hus? (sökord: "bergvärme eller luft vatten")
+- [ ] Byta fönster: när lönar det sig för elräkningen? (sökord: "byta fönster lönar sig")
 - [ ] Motorvärmare: styr den smart och spara el
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?
 - [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
