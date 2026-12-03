@@ -28,6 +28,48 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-thermia",
+    art: "kurva",
+    related: ["stall-in-varmekurvan-nibe", "styr-bergvarmepumpen-efter-elpriset", "smarta-elementtermostater"],
+    title: "Ställ in värmekurvan på Thermia-värmepumpen – sänk förbrukningen utan att frysa",
+    seoTitle: "Ställ in värmekurvan på Thermia",
+    description:
+      "Så ställer du in värmekurvan på Thermia Atlas, Calibra och andra pumpar med pekskärm: vad värmekurva 40 betyder, komforthjulet och Smart Price.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 6,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "stall-in-varmekurvan-ivt",
+    art: "kurva",
+    related: ["stall-in-varmekurvan-nibe", "styr-bergvarmepumpen-efter-elpriset", "smarta-elementtermostater"],
+    title: "Ställ in värmekurvan på IVT-värmepumpen – sänk förbrukningen utan att frysa",
+    seoTitle: "Ställ in värmekurvan på IVT",
+    description:
+      "Baspunkt, ändpunkt och komfortpunkt förklarade: så ställer du in värmekurvan på IVT Geo och AirX steg för steg, och så fungerar SmartGrid.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 6,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "stall-in-varmekurvan-ctc",
+    art: "kurva",
+    related: ["stall-in-varmekurvan-nibe", "styr-bergvarmepumpen-efter-elpriset", "smarta-elementtermostater"],
+    title: "Ställ in värmekurvan på CTC-värmepumpen – sänk förbrukningen utan att frysa",
+    seoTitle: "Ställ in värmekurvan på CTC",
+    description:
+      "Kurvlutning och kurvjustering i CTC EcoLogic: CTC:s startvärden för golvvärme och radiatorer, hur du justerar steg för steg och elprisstyrningen.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 6,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "hogt-elpris-sank-elrakningen",
     art: "pris",
     related: ["hogkostnadsskydd-el", "flytta-elforbrukningen-till-billiga-timmar", "mat-din-elforbrukning"],

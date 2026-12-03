@@ -38,6 +38,9 @@ export const TOPICS: Topic[] = [
     guides: [
       "luft-luft-varmepump-pa-vintern",
       "stall-in-varmekurvan-nibe",
+      "stall-in-varmekurvan-thermia",
+      "stall-in-varmekurvan-ivt",
+      "stall-in-varmekurvan-ctc",
       "styr-bergvarmepumpen-efter-elpriset",
       "smarta-elementtermostater",
       "vedeldning-vad-kostar-det",

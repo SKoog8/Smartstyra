@@ -20,6 +20,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Home Assistant för elstyrning: kom igång med elpris och smarta prylar – home-assistant-for-elstyrning
 - [x] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja? – zigbee-z-wave-thread-matter
 - [x] Shelly: styr apparater efter elpriset utan Home Assistant – shelly-elpris-utan-home-assistant
+- [ ] Värmepumpsberedare: lönar den sig i villan, och när gör den inte det? (sökord: "värmepumpsberedare lönsamhet"). Researcha tillverkarnas produktblad (NIBE, Atlantic, Ariston, Stiebel Eltron) och energimärkningen i EPREL – utländska återförsäljare räcker inte som källa.
 - [ ] Ställ in värmekurvan på Daikin Altherma (sökord: "Daikin Altherma värmekurva")
 - [ ] Ställ in värmekurvan på Panasonic Aquarea (sökord: "Panasonic Aquarea värmekurva")
 - [ ] Termostat på elementet: vad betyder siffrorna 1–5? (sökord: "termostat element siffror")
@@ -55,3 +56,6 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Solceller och batteri: fem system jämförda (på Martins begäran) – solceller-och-batteri-jamforelse
 - [x] Högt elpris: 10 sätt att sänka elräkningen (på Martins begäran, elpristoppen december 2026) – hogt-elpris-sank-elrakningen
 - [x] Högkostnadsskyddet för el: så fungerar elstödet (på Martins begäran) – hogkostnadsskydd-el
+- [x] Ställ in värmekurvan på Thermia (på Martins begäran) – stall-in-varmekurvan-thermia
+- [x] Ställ in värmekurvan på IVT (på Martins begäran) – stall-in-varmekurvan-ivt
+- [x] Ställ in värmekurvan på CTC (på Martins begäran) – stall-in-varmekurvan-ctc
