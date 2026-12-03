@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "shelly-elpris-utan-home-assistant",
+    art: "pris",
+    related: ["styr-varmvattenberedaren-med-shelly", "home-assistant-for-elstyrning", "flytta-elforbrukningen-till-billiga-timmar"],
+    title: "Shelly: styr apparater efter elpriset utan Home Assistant",
+    seoTitle: "Shelly efter elpriset utan Home Assistant",
+    description:
+      "Så låter du en Shelly följa spotpriset i SE1–SE4 med ett skript direkt i enheten – vilka modeller som fungerar, hur du gör och vad som passar.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 6,
+    tone: "butter",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "zigbee-z-wave-thread-matter",
     art: "app",
     related: ["home-assistant-for-elstyrning", "plejd-smart-belysning", "uppkopplade-golvtermostater"],

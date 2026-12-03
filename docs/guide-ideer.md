@@ -19,7 +19,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Kan du sänka huvudsäkringen? Så ser du om det lönar sig – sanka-huvudsakringen
 - [x] Home Assistant för elstyrning: kom igång med elpris och smarta prylar – home-assistant-for-elstyrning
 - [x] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja? – zigbee-z-wave-thread-matter
-- [ ] Shelly: styr apparater efter elpriset utan Home Assistant
+- [x] Shelly: styr apparater efter elpriset utan Home Assistant – shelly-elpris-utan-home-assistant
 - [ ] Motorvärmare: styr den smart och spara el
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?
 - [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
