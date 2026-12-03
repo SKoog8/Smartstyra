@@ -28,6 +28,61 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "hogt-elpris-sank-elrakningen",
+    art: "pris",
+    related: ["hogkostnadsskydd-el", "flytta-elforbrukningen-till-billiga-timmar", "mat-din-elforbrukning"],
+    title: "Högt elpris: 10 sätt att sänka elräkningen i vinter",
+    seoTitle: "Högt elpris: så sänker du elräkningen",
+    description:
+      "Elpriset är det högsta på flera år. Tio saker som sänker elräkningen i villan direkt – från värmepumpen till elbilen – och vad som inte lönar sig.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 6,
+    tone: "clay",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "hogkostnadsskydd-el",
+    art: "hus",
+    related: ["hogt-elpris-sank-elrakningen", "elomraden-se1-se4", "fast-eller-rorligt-elpris"],
+    title: "Högkostnadsskyddet för el: så fungerar elstödet 2026",
+    seoTitle: "Högkostnadsskydd för el: så fungerar elstödet",
+    description:
+      "Elstöd när månadspriset går över 1,50 kr/kWh: vilka elområden och månader som får stöd, hur det räknas ut och när Försäkringskassan betalar.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 5,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "fast-eller-rorligt-elpris",
+    art: "kurva",
+    related: ["kvartspris", "sa-fungerar-tibber", "hogkostnadsskydd-el"],
+    title: "Fast eller rörligt elpris – vilket passar en villa?",
+    description:
+      "Ska du binda elpriset nu? Så skiljer sig fast pris, månadspris och kvartspris, vad tryggheten kostar och när rörligt pris passar en smart villa bättre.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 5,
+    tone: "butter",
+    theme: "Flytta i tid",
+  },
+  {
+    slug: "elomraden-se1-se4",
+    art: "natet",
+    related: ["hogt-elpris-sank-elrakningen", "hogkostnadsskydd-el", "kvartspris"],
+    title: "Elområde SE1–SE4: därför är elen dyrare i södra Sverige",
+    seoTitle: "Elområden SE1–SE4: därför skiljer sig elpriset",
+    description:
+      "Vilket elområde bor du i, och varför kostar elen mer i SE3 och SE4? Så fungerar elområdena, vad som styr prisskillnaden och vad du kan göra själv.",
+    published: "2026-12-03",
+    updated: "2026-12-03",
+    minutes: 5,
+    tone: "mint",
+    theme: "Flytta i tid",
+  },
+  {
     slug: "shelly-elpris-utan-home-assistant",
     art: "pris",
     related: ["styr-varmvattenberedaren-med-shelly", "home-assistant-for-elstyrning", "flytta-elforbrukningen-till-billiga-timmar"],

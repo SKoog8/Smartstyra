@@ -24,8 +24,8 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?
 - [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
 - [ ] Torktumlare: värmepumpstorktumlare jämfört med kondens
-- [ ] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige
-- [ ] Fast eller rörligt elpris – vilket passar en villa?
+- [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4
+- [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
 - [ ] Energideklaration: vad den säger om ditt hus och vad du kan göra
 - [ ] Tilläggsisolera vinden: när lönar det sig?
 - [ ] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust
@@ -43,3 +43,5 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Elräkningen förklarad: elhandel, elnät, energiskatt och moms
 - [x] Bästa laddboxen: fem tillverkare jämförda (på Martins begäran) – basta-laddboxen-jamforelse
 - [x] Solceller och batteri: fem system jämförda (på Martins begäran) – solceller-och-batteri-jamforelse
+- [x] Högt elpris: 10 sätt att sänka elräkningen (på Martins begäran, elpristoppen december 2026) – hogt-elpris-sank-elrakningen
+- [x] Högkostnadsskyddet för el: så fungerar elstödet (på Martins begäran) – hogkostnadsskydd-el
