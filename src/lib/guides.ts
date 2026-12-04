@@ -28,6 +28,19 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "motorvarmare-styr-smart",
+    art: "elbil",
+    related: ["shelly-elpris-utan-home-assistant", "home-assistant-for-elstyrning", "mat-din-elforbrukning"],
+    title: "Motorvärmare: så styr du den smart och sparar el",
+    description:
+      "Hur länge ska motorvärmaren vara på? Så mycket el den drar, vad hela natten kostar och hur du styr den med kopplingsur, app eller smart relä.",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    minutes: 6,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "hogt-elpris-sank-elrakningen",
     art: "pris",
     related: ["hogkostnadsskydd-el", "flytta-elforbrukningen-till-billiga-timmar", "mat-din-elforbrukning"],
