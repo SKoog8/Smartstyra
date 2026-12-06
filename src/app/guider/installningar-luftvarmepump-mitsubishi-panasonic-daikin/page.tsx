@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -139,6 +140,8 @@ export default function Page() {
         <Link href="/tester/sensibo-sky">Vi har testat Sensibo Sky</Link>, som styr de flesta luftvärmepumpar via
         fjärrkontrollens signaler.
       </p>
+
+      <Products ids={["sensibo-sky", "sensibo-air", "tado-ac"]} />
 
       <h2>Källor</h2>
       <ul>

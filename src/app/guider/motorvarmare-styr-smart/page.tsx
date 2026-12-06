@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -117,6 +118,8 @@ export default function Page() {
         elcentralen och ska installeras av ett registrerat elinstallationsföretag. Läs mer i guiden om att{" "}
         <Link href="/guider/shelly-elpris-utan-home-assistant">styra apparater med Shelly</Link>.
       </p>
+      <Products ids={["shelly-pro-1", "shelly-pro-1pm"]} />
+
       <h3>4. Smart uttag – bara om det tål utomhusmiljö</h3>
       <p>
         Ett vanligt smart uttag för inomhusbruk hör inte hemma vid motorvärmaruttaget. Elsäkerhetsverket säger dessutom

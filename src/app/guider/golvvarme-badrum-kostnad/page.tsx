@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -91,6 +92,8 @@ export default function Page() {
           att lägga in ny golvvärme.
         </p>
       </Callout>
+
+      <Products ids={["ebeco-eb-therm-500", "plejd-trm-01", "aqara-w500"]} />
 
       <h2>Ska du lägga in ny golvvärme?</h2>
       <p>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import ElavtalBox from "@/components/ElavtalBox";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -129,6 +130,8 @@ export default function Page() {
         vidare. Fakturaavgift får inte tas ut. Kan du få stöd för höga priser? Läs om{" "}
         <Link href="/guider/hogkostnadsskydd-el">högkostnadsskyddet för el</Link>.
       </p>
+
+      <ElavtalBox />
 
       <h2>Källor</h2>
       <ul>

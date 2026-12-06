@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import ElavtalBox from "@/components/ElavtalBox";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -102,6 +103,8 @@ export default function Page() {
           <Link href="/guider/hogkostnadsskydd-el">Högkostnadsskyddet: elstödet när månadspriset går över 1,50 kr</Link>
         </li>
       </ul>
+
+      <ElavtalBox />
 
       <h2>Källor</h2>
       <ul>

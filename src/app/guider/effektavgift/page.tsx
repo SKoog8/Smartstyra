@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import ElavtalBox from "@/components/ElavtalBox";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -160,6 +161,8 @@ export default function Page() {
         <Link href="/guider/lastbalansering-och-effektvakt">lastbalansering eller en effektvakt</Link> räcker en
         mindre säkring längre.
       </p>
+
+      <ElavtalBox />
 
       <h2>Källor</h2>
       <ul>

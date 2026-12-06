@@ -3,6 +3,7 @@ import ArticlePage from "@/components/ArticlePage";
 import TestLink from "@/components/TestLink";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -81,6 +82,8 @@ export default function Page() {
         bäst vid en renovering eller när elen ändå ska ses över. Konfigurationen gör du sedan själv i appen. Be om offert
         per rum – priset beror mest på hur många moduler som behövs.
       </p>
+
+      <Products ids={["plejd-trm-01"]} />
 
       <h2>Plejd och andra smarta hem</h2>
       <p>

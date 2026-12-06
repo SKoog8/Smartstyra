@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -131,6 +132,8 @@ export default function Page() {
           under natten när resten av huset drar mindre. Siffrorna är antaganden – din elinstallatör kan räkna på ditt hus.
         </p>
       </Callout>
+
+      <Products ids={["tibber-pulse-p1", "shelly-pro-3em"]} />
 
       <h2>Effektvakt eller större säkring?</h2>
       <p>

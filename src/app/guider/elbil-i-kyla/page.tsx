@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import ElavtalBox from "@/components/ElavtalBox";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -79,6 +80,8 @@ export default function Page() {
           egna timpriser.
         </p>
       </Callout>
+
+      <ElavtalBox />
 
       <h2>Ladda inte i motorvärmaruttaget</h2>
       <p>

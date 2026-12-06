@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import ElavtalBox from "@/components/ElavtalBox";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -124,6 +125,8 @@ export default function Page() {
         Hur mycket det kan ge beror på hur mycket du kan flytta och hur stora prisskillnaderna är i ditt elområde. Prova
         med dina egna siffror i <Link href="/kalkylator">kalkylatorn</Link>.
       </p>
+
+      <ElavtalBox />
 
       <h2>Källor</h2>
       <ul>

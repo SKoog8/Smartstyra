@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -91,6 +92,8 @@ export default function Page() {
           1 000 watt. Elpriset är ett antagande – använd ditt eget.
         </p>
       </Callout>
+
+      <Products ids={["adax-neo-wifi"]} />
 
       <h2>Säkerheten med lösa element och fläktar</h2>
       <p>

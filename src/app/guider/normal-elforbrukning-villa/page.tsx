@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import ElavtalBox from "@/components/ElavtalBox";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -156,6 +157,8 @@ export default function Page() {
       <p>
         Fler tips finns i <Link href="/guider/hogt-elpris-sank-elrakningen">10 sätt att sänka elräkningen i vinter</Link>.
       </p>
+
+      <ElavtalBox />
 
       <h2>Källor</h2>
       <ul>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -78,6 +79,8 @@ export default function Page() {
           igen. Siffrorna är antaganden. Med 2 kr/kWh blir det några hundralappar per år.
         </p>
       </Callout>
+
+      <Products ids={["tado-x-radiator", "netatmo-valves", "adax-neo-wifi"]} />
 
       <h2>Sov svalare – det räcker ofta</h2>
       <p>

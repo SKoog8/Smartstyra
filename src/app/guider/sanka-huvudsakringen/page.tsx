@@ -2,6 +2,7 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import { Products } from "@/components/ProductCard";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -213,6 +214,8 @@ export default function Page() {
         Mät helst under den kallaste delen av vintern. Det är då värmepumpen tar hjälp av elpatronen och toppen blir
         som högst.
       </p>
+
+      <Products ids={["tibber-pulse-p1", "shelly-pro-3em"]} />
 
       <h2>Sänk toppen först, säkringen sedan</h2>
       <p>
