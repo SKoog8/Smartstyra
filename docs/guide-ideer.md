@@ -31,7 +31,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Byta elpanna eller oljepanna mot värmepump: vad sparar du? (sökord: "byta elpanna mot bergvärme")
 - [ ] Bergvärme eller luft-vatten: vilken passar ditt hus? (sökord: "bergvärme eller luft vatten")
 - [ ] Byta fönster: när lönar det sig för elräkningen? (sökord: "byta fönster lönar sig")
-- [ ] Motorvärmare: styr den smart och spara el
+- [x] Motorvärmare: styr den smart och spara el – motorvarmare-styr-smart
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?
 - [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
 - [ ] Torktumlare: värmepumpstorktumlare jämfört med kondens

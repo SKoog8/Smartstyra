@@ -35,8 +35,8 @@ export const GUIDES: GuideMeta[] = [
     seoTitle: "Ställ in värmekurvan på Thermia",
     description:
       "Så ställer du in värmekurvan på Thermia Atlas, Calibra och andra pumpar med pekskärm: vad värmekurva 40 betyder, komforthjulet och Smart Price.",
-    published: "2026-12-03",
-    updated: "2026-12-03",
+    published: "2026-12-06",
+    updated: "2026-12-06",
     minutes: 6,
     tone: "butter",
     theme: "Använd mindre",
@@ -49,8 +49,8 @@ export const GUIDES: GuideMeta[] = [
     seoTitle: "Ställ in värmekurvan på IVT",
     description:
       "Baspunkt, ändpunkt och komfortpunkt förklarade: så ställer du in värmekurvan på IVT Geo och AirX steg för steg, och så fungerar SmartGrid.",
-    published: "2026-12-03",
-    updated: "2026-12-03",
+    published: "2026-12-06",
+    updated: "2026-12-06",
     minutes: 6,
     tone: "sky",
     theme: "Använd mindre",
@@ -63,10 +63,23 @@ export const GUIDES: GuideMeta[] = [
     seoTitle: "Ställ in värmekurvan på CTC",
     description:
       "Kurvlutning och kurvjustering i CTC EcoLogic: CTC:s startvärden för golvvärme och radiatorer, hur du justerar steg för steg och elprisstyrningen.",
-    published: "2026-12-03",
-    updated: "2026-12-03",
+    published: "2026-12-06",
+    updated: "2026-12-06",
     minutes: 6,
     tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "motorvarmare-styr-smart",
+    art: "elbil",
+    related: ["shelly-elpris-utan-home-assistant", "home-assistant-for-elstyrning", "mat-din-elforbrukning"],
+    title: "Motorvärmare: så styr du den smart och sparar el",
+    description:
+      "Hur länge ska motorvärmaren vara på? Så mycket el den drar, vad hela natten kostar och hur du styr den med kopplingsur, app eller smart relä.",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+    minutes: 6,
+    tone: "sky",
     theme: "Använd mindre",
   },
   {
@@ -132,8 +145,8 @@ export const GUIDES: GuideMeta[] = [
     seoTitle: "Shelly efter elpriset utan Home Assistant",
     description:
       "Så låter du en Shelly följa spotpriset i SE1–SE4 med ett skript direkt i enheten – vilka modeller som fungerar, hur du gör och vad som passar.",
-    published: "2026-12-03",
-    updated: "2026-12-03",
+    published: "2026-12-06",
+    updated: "2026-12-06",
     minutes: 6,
     tone: "butter",
     theme: "Styr automatiskt",

@@ -91,6 +91,7 @@ export const TOPICS: Topic[] = [
       "styr-varmvattenberedaren-med-kontaktor",
       "styr-varmvattenberedaren-med-shelly",
       "shelly-elpris-utan-home-assistant",
+      "motorvarmare-styr-smart",
       "uppkopplade-golvtermostater",
       "smart-styrning-hembatteri",
     ],
