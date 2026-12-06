@@ -54,6 +54,8 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Elräkningen förklarad: elhandel, elnät, energiskatt och moms
 - [x] Bästa laddboxen: fem tillverkare jämförda (på Martins begäran) – basta-laddboxen-jamforelse
 - [x] Solceller och batteri: fem system jämförda (på Martins begäran) – solceller-och-batteri-jamforelse
+- [x] Bästa luftvärmepumpen: fyra märken jämförda (på Martins begäran) – basta-luftvarmepumpen-jamforelse
+- [x] Bästa bergvärmepumpen: fyra märken jämförda (på Martins begäran) – basta-bergvarmepumpen-jamforelse
 - [x] Högt elpris: 10 sätt att sänka elräkningen (på Martins begäran, elpristoppen december 2026) – hogt-elpris-sank-elrakningen
 - [x] Högkostnadsskyddet för el: så fungerar elstödet (på Martins begäran) – hogkostnadsskydd-el
 - [x] Ställ in värmekurvan på Thermia (på Martins begäran) – stall-in-varmekurvan-thermia

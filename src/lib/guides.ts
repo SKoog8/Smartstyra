@@ -28,6 +28,34 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "basta-luftvarmepumpen-jamforelse",
+    art: "varmepump",
+    related: ["installningar-luftvarmepump-mitsubishi-panasonic-daikin", "luft-luft-varmepump-pa-vintern", "basta-bergvarmepumpen-jamforelse"],
+    title: "Bästa luftvärmepumpen 2026: Mitsubishi, Panasonic, Toshiba och Daikin jämförda",
+    seoTitle: "Bästa luftvärmepumpen 2026: fyra märken jämförda",
+    description:
+      "Mitsubishi Hero, Panasonic Flagship, Toshiba Daiseikai och Daikin Perfera jämförda: SCOP i kallt klimat, effekt vid −15 °C, ljud och vilken som passar dig.",
+    published: "2026-12-06",
+    updated: "2026-12-06",
+    minutes: 8,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "basta-bergvarmepumpen-jamforelse",
+    art: "varmepump",
+    related: ["styr-bergvarmepumpen-efter-elpriset", "stall-in-varmekurvan-nibe", "basta-luftvarmepumpen-jamforelse"],
+    title: "Bästa bergvärmepumpen 2026: NIBE, Thermia, IVT och CTC jämförda",
+    seoTitle: "Bästa bergvärmepumpen 2026: fyra märken jämförda",
+    description:
+      "NIBE S1256, Thermia Calibra E, IVT Geo 700 och CTC GeoPro One sida vid sida: SCOP, köldmedium, varmvatten, elprisstyrning, pris och vilken som passar vid byte.",
+    published: "2026-12-06",
+    updated: "2026-12-06",
+    minutes: 9,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "varfor-ar-elrakningen-sa-hog",
     art: "pris",
     related: ["normal-elforbrukning-villa", "hogt-elpris-sank-elrakningen", "mat-din-elforbrukning"],
@@ -272,7 +300,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Easee, Zaptec, GARO, Charge Amps och Wallbox sida vid sida: effekt, lastbalansering, jordfelsskydd, MID-mätare och garanti – och vilken som passar ditt hus.",
     published: "2026-12-01",
-    updated: "2026-12-01",
+    updated: "2026-12-06",
     minutes: 7,
     tone: "butter",
     theme: "Styr automatiskt",
@@ -286,7 +314,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Huawei, Sungrow, Ferroamp, SolarEdge och Tesla jämförda: batteristorlek, reservkraft, garanti och styrning efter elpriset – så väljer du system till villan.",
     published: "2026-12-01",
-    updated: "2026-12-01",
+    updated: "2026-12-06",
     minutes: 8,
     tone: "clay",
     theme: "Flytta i tid",

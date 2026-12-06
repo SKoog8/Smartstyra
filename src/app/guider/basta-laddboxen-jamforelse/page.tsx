@@ -2,6 +2,8 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import OffertBox from "@/components/OffertBox";
+import QuickPicks from "@/components/QuickPicks";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -23,6 +25,37 @@ export default function Page() {
         styrsystem du vill använda. Här jämför vi fem vanliga tillverkare i Sverige – Easee, Zaptec, GARO, Charge
         Amps och Wallbox – utifrån just det.
       </p>
+
+      <QuickPicks
+        picks={[
+          {
+            need: "Elvärme och liten huvudsäkring",
+            pick: "Easee Charge Up",
+            why: "kompakt med allt inbyggt, och lastbalansering via elmätarens P1-port med tillbehöret Equalizer.",
+          },
+          {
+            need: "Förmånsbil eller framtidssäker",
+            pick: "Zaptec Go 2",
+            why: "MID-certifierad mätare och hårdvarustöd för ISO 15118.",
+          },
+          {
+            need: "Jordfelsbrytare typ B inbyggd",
+            pick: "Charge Amps Dawn",
+            why: "har både typ B och MID-mätare, och lastbalanserar med strömtänger om P1-porten inte går att använda.",
+          },
+          {
+            need: "Svagt wifi vid garaget",
+            pick: "GARO Entity Pro",
+            why: "har både 4G och nätverksuttag, och finns med uttag eller fast kabel.",
+          },
+          {
+            need: "Fast kabel och minsta möjliga box",
+            pick: "Wallbox Pulsar Max",
+            why: "1,3 kilo, men kräver en extern jordfelsbrytare typ A i elcentralen.",
+          },
+        ]}
+        note="Urvalet bygger på tillverkarnas produktblad, inte på våra tester. Hur lastbalanseringen löses i just din elcentral betyder mer än märket."
+      />
 
       <Callout title="Så har vi jämfört" tone="mint">
         <p>
@@ -188,6 +221,8 @@ export default function Page() {
         år. Be om offerter där samma box och samma tillbehör ingår, så att du jämför lika med lika – tillbehör för
         lastbalansering kan stå för en stor del av skillnaden.
       </p>
+
+      <OffertBox kind="laddbox" />
 
       <h2>Källor</h2>
       <ul>

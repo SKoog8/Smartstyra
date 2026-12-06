@@ -45,6 +45,12 @@ Alla produkter och produktkategorier ligger i `data/products.json`.
 
 En ny guide skrivs också automatiskt varje morgon – se `docs/daglig-rutin.md` och idélistan i `docs/guide-ideer.md`.
 
+## Offertförmedling (`src/lib/leads.ts`)
+
+Jämförelseguiderna för solceller, laddboxar och värmepumpar har en offertruta (`<OffertBox kind="..." />`).
+Den syns inte förrän du fyller i `url` (och gärna `partner`) för `solceller`, `laddbox` eller `varmepump`
+i `src/lib/leads.ts`, till exempel när du har blivit godkänd i ett leadprogram hos Adtraction eller Adservice.
+
 ## Kontaktformulär och nyhetsbrev
 
 Båda skickar via Resend (resend.com), precis som Cashbacka.

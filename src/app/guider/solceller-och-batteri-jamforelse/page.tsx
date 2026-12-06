@@ -2,6 +2,8 @@ import Link from "next/link";
 import ArticlePage from "@/components/ArticlePage";
 import Callout from "@/components/Callout";
 import Faq from "@/components/Faq";
+import OffertBox from "@/components/OffertBox";
+import QuickPicks from "@/components/QuickPicks";
 import TibberInvite from "@/components/TibberInvite";
 import { guide } from "@/lib/guides";
 import { pageMetadata } from "@/lib/metadata";
@@ -24,6 +26,37 @@ export default function Page() {
         ladda batteriet efter elpriset. Här jämför vi fem tillverkare som är vanliga i svenska villor: Huawei,
         Sungrow, Ferroamp, SolarEdge och Tesla.
       </p>
+
+      <QuickPicks
+        picks={[
+          {
+            need: "Sänka effekttopparna",
+            pick: "Ferroamp",
+            why: "svenskt system som balanserar faserna och kan kapa effekttoppar.",
+          },
+          {
+            need: "Brett utbud och direkt i Tibber",
+            pick: "Huawei",
+            why: "batteri på 5–21 kWh med LFP-celler och upp till 15 års batterigaranti enligt Huawei.",
+          },
+          {
+            need: "Bygga ut batteriet i små steg",
+            pick: "Sungrow",
+            why: "moduler om 3,2 kWh, från 6,4 upp till 25,6 kWh.",
+          },
+          {
+            need: "Skuggat tak eller tak åt flera håll",
+            pick: "SolarEdge",
+            why: "optimerare vid varje panel och övervakning per panel.",
+          },
+          {
+            need: "Ett stort batteri i en enhet",
+            pick: "Tesla Powerwall 3",
+            why: "13,5 kWh med inbyggd växelriktare – men kontrollera att du får en trefasig variant.",
+          },
+        ]}
+        note="Urvalet bygger på tillverkarnas uppgifter, inte på våra tester. Fråga alltid installatören exakt vilken modell och vilka villkor offerten gäller."
+      />
 
       <Callout title="Så har vi jämfört" tone="mint">
         <p>
@@ -179,6 +212,8 @@ export default function Page() {
       </p>
 
       <TibberInvite />
+
+      <OffertBox kind="solceller" />
 
       <h2>Källor</h2>
       <ul>
