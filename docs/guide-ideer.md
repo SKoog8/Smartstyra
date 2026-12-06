@@ -59,3 +59,10 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Ställ in värmekurvan på Thermia (på Martins begäran) – stall-in-varmekurvan-thermia
 - [x] Ställ in värmekurvan på IVT (på Martins begäran) – stall-in-varmekurvan-ivt
 - [x] Ställ in värmekurvan på CTC (på Martins begäran) – stall-in-varmekurvan-ctc
+- [x] Varför är min elräkning så hög? (på Martins begäran) – varfor-ar-elrakningen-sa-hog
+- [x] Normal elförbrukning i villa (på Martins begäran) – normal-elforbrukning-villa
+- [x] Nattsänkning – lönar det sig? (på Martins begäran) – nattsankning-lonar-det-sig
+- [x] Vilket elelement drar minst el? (på Martins begäran) – vilket-elelement-drar-minst-el
+- [x] Inställningar på luftvärmepumpen: Mitsubishi, Panasonic och Daikin, i en gemensam guide (på Martins begäran) – installningar-luftvarmepump-mitsubishi-panasonic-daikin
+- [x] Golvvärme i badrummet: kostnad och temperatur (på Martins begäran) – golvvarme-badrum-kostnad
+- [x] Elbilen i kyla: räckvidd, förvärmning och laddning (på Martins begäran) – elbil-i-kyla

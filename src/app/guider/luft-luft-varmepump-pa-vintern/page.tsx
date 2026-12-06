@@ -116,6 +116,13 @@ export default function Page() {
         15 grader, och fläkten går då automatiskt på hög hastighet. Kontrollera vilka temperaturer din modell har, och tänk
         på att element med egna termostater fortsätter att värma efter sin egen inställning.
       </p>
+      <p>
+        Vad knapparna heter och gör hos olika tillverkare går vi igenom i{" "}
+        <Link href="/guider/installningar-luftvarmepump-mitsubishi-panasonic-daikin">
+          Rätt inställningar på luftvärmepumpen: Mitsubishi, Panasonic och Daikin
+        </Link>
+        .
+      </p>
 
       <h2>Styr värmepumpen efter elpriset</h2>
       <p>
