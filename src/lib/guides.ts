@@ -28,6 +28,19 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "varmepumpsberedare-lonar-det-sig",
+    art: "beredare",
+    related: ["styr-varmvattenberedaren-med-shelly", "normal-elforbrukning-villa", "luft-luft-varmepump-pa-vintern"],
+    title: "Värmepumpsberedare: lönar den sig i villan?",
+    description:
+      "När sparar en värmepumpsberedare el och när gör den det inte? Så räknar du, var den ska stå och vad Boverkets bidrag och rotavdraget ger.",
+    published: "2026-12-07",
+    updated: "2026-12-07",
+    minutes: 6,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "varfor-ar-elrakningen-sa-hog",
     art: "pris",
     related: ["normal-elforbrukning-villa", "hogt-elpris-sank-elrakningen", "mat-din-elforbrukning"],
