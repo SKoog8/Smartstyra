@@ -21,7 +21,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja? – zigbee-z-wave-thread-matter
 - [x] Shelly: styr apparater efter elpriset utan Home Assistant – shelly-elpris-utan-home-assistant
 - [x ] Värmepumpsberedare: lönar den sig i villan, och när gör den inte det? (sökord: "värmepumpsberedare lönsamhet"). Researcha tillverkarnas produktblad (NIBE, Atlantic, Ariston, Stiebel Eltron) och energimärkningen i EPREL – utländska återförsäljare räcker inte som källa. – varmepumpsberedare-lonar-det-sig
-- [ ] Ställ in värmekurvan på Daikin Altherma (sökord: "Daikin Altherma värmekurva")
+- [x] Ställ in värmekurvan på Daikin Altherma (sökord: "Daikin Altherma värmekurva") – stall-in-varmekurvan-daikin-altherma
 - [ ] Ställ in värmekurvan på Panasonic Aquarea (sökord: "Panasonic Aquarea värmekurva")
 - [ ] Termostat på elementet: vad betyder siffrorna 1–5? (sökord: "termostat element siffror")
 - [ ] Elpatronen går hela tiden – därför slår tillsatsen på och så undviker du det (sökord: "elpatron går hela tiden")

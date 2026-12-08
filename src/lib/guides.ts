@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-daikin-altherma",
+    art: "kurva",
+    related: ["stall-in-varmekurvan-nibe", "nattsankning-lonar-det-sig", "styr-bergvarmepumpen-efter-elpriset"],
+    title: "Ställ in värmekurvan på Daikin Altherma – lägre elräkning utan att frysa",
+    seoTitle: "Ställ in värmekurvan på Daikin Altherma",
+    description:
+      "Väderberoende kurva på Daikin Altherma 3 och 4: var menyerna finns, fabriksvärdena, lutning och offset och hur du sänker kurvan steg för steg.",
+    published: "2026-12-08",
+    updated: "2026-12-08",
+    minutes: 6,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
     slug: "varmepumpsberedare-lonar-det-sig",
     art: "beredare",
     related: ["styr-varmvattenberedaren-med-shelly", "normal-elforbrukning-villa", "luft-luft-varmepump-pa-vintern"],

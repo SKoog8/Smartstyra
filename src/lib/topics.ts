@@ -41,6 +41,7 @@ export const TOPICS: Topic[] = [
       "stall-in-varmekurvan-thermia",
       "stall-in-varmekurvan-ivt",
       "stall-in-varmekurvan-ctc",
+      "stall-in-varmekurvan-daikin-altherma",
       "installningar-luftvarmepump-mitsubishi-panasonic-daikin",
       "nattsankning-lonar-det-sig",
       "vilket-elelement-drar-minst-el",
