@@ -53,3 +53,26 @@ Båda skickar via Resend (resend.com), precis som Cashbacka.
 - Verifiera domänen smartstyra.se hos Resend och sätt `CONTACT_FROM` för att kunna skicka från din egen adress.
 - **Nyhetsbrev:** skapa en Audience hos Resend och fyll i `RESEND_AUDIENCE_ID`, så hamnar prenumeranterna där
   och du kan skicka utskick därifrån. Utan den mejlas varje ny prenumerant till `CONTACT_TO`.
+
+## Laddvakten (`/laddvakten`)
+
+Kalkylatorn räknar ut den billigaste sammanhängande laddtiden för elbilen under natten. Beräkningen finns i
+`src/lib/laddvakten/` och används av både sidan och mejlbevakningen. Testerna körs med `npm test`.
+
+Kalkylatorn fungerar utan inställningar. Mejlbevakningen behöver:
+
+1. **Redis:** lägg till *Upstash for Redis* i Vercel (Storage → Marketplace) och koppla den till projektet. Det
+   sätter `KV_REST_API_URL` och `KV_REST_API_TOKEN`.
+2. **Resend:** `RESEND_API_KEY`, och `CONTACT_FROM` med en avsändare på en domän som är verifierad hos Resend
+   (t.ex. `Smartstyra <laddvakten@smartstyra.se>`). Med standardavsändaren går mejl bara till Resend-kontots egen adress.
+3. **`CRON_SECRET`:** en lång slumpsträng. Vercel skickar den automatiskt till de schemalagda körningarna.
+4. **`NEXT_PUBLIC_SITE_URL=https://smartstyra.se`**, som används i länkarna i mejlen.
+
+De schemalagda körningarna står i `vercel.json`. Kontrollen körs kl. 12.20, 13.30 och 15.00 UTC, alltså
+13.20, 14.30 och 16.00 svensk vintertid. Om morgondagens priser inte har kommit vid första körningen försöker
+nästa igen. Varje bevakning får högst ett mejl per natt. På Vercels gratisplan körs varje cron-jobb en gång om
+dagen och någon gång under den angivna timmen. Det räcker här.
+
+Lokalt (`npm run dev`) behövs inget av detta. Bevakningarna sparas då i `.data/laddvakten.json` och mejlen skrivs
+till `.data/laddvakten-utkorg.json` i stället för att skickas. Kontrollen startar du med
+`curl localhost:3000/api/laddvakten/kontroll`.

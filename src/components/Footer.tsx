@@ -17,6 +17,7 @@ const COLUMNS: [string, [string, string][]][] = [
     [
       ["/guider", "Alla guider"],
       ["/elpris", "Elpriset i dag och i morgon"],
+      ["/laddvakten", "Laddvakten – ladda elbilen billigt"],
       ["/ditt-hus", "Elplan för ditt hus"],
       ["/elavtal", "Jämför elavtal med kvartspris"],
       ["/lonar-sig-kvartspris", "Lönar sig kvartspris för dig?"],

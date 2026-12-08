@@ -51,6 +51,15 @@ export default function PrivacyPage() {
               <td>Hos e-posttjänsten Resend tills du avslutar prenumerationen.</td>
             </tr>
             <tr>
+              <td>Din e-postadress och dina inställningar om du startar en bevakning i Laddvakten</td>
+              <td>För att mejla dig när laddningen ryms inom din budget</td>
+              <td>
+                Hos lagringstjänsten Upstash (i EU) tills du avslutar bevakningen, och mejlen skickas via Resend. En
+                obekräftad bevakning raderas efter en vecka. Inställningarna i Laddvakten sparas annars bara i din
+                webbläsare.
+              </td>
+            </tr>
+            <tr>
               <td>Det du skriver i kontaktformuläret eller mejlar oss: namn (valfritt), e-postadress och meddelande</td>
               <td>För att kunna svara</td>
               <td>
@@ -63,7 +72,7 @@ export default function PrivacyPage() {
       </div>
       <p>
         Den rättsliga grunden är vårt berättigade intresse av att kunna driva och skydda tjänsten, ditt samtycke när du
-        prenumererar på nyhetsbrevet och, när det gäller kontaktformuläret, att kunna besvara din fråga.
+        prenumererar på nyhetsbrevet eller startar en bevakning i Laddvakten och, när det gäller kontaktformuläret, att kunna besvara din fråga.
       </p>
 
       <h2>Kakor</h2>

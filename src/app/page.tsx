@@ -68,6 +68,9 @@ export default function Home() {
                 <Link href="/elpris" className="btn-ghost-dark">
                   Se dagens elpris
                 </Link>
+                <Link href="/laddvakten" className="btn-ghost-dark">
+                  Laddvakten: ladda elbilen billigt
+                </Link>
               </div>
             </div>
             <PriceDay />

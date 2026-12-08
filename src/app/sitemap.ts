@@ -13,10 +13,11 @@ const PAGE_UPDATED = {
   dittHus: "2026-11-17",
   kalkylator: "2026-11-17",
   kvartsKalkyl: "2026-12-01",
+  laddvakten: "2026-12-08",
   om: "2026-12-02",
   omMartin: "2026-11-17",
   kontakt: "2026-12-02",
-  integritet: "2026-12-02",
+  integritet: "2026-12-08",
 };
 
 const latest = (...dates: string[]) => dates.filter(Boolean).sort().at(-1)!;
@@ -63,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...AREAS.map((a) => ({ url: `${SITE_URL}${areaPath(a.id)}`, lastModified: today, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITE_URL}/ditt-hus`, lastModified: PAGE_UPDATED.dittHus, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/elavtal`, lastModified: elavtal.checkedAt, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/laddvakten`, lastModified: PAGE_UPDATED.laddvakten, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/lonar-sig-kvartspris`, lastModified: PAGE_UPDATED.kvartsKalkyl, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/kalkylator`, lastModified: PAGE_UPDATED.kalkylator, changeFrequency: "yearly", priority: 0.6 },
     { url: `${SITE_URL}/om`, lastModified: PAGE_UPDATED.om, changeFrequency: "yearly", priority: 0.3 },

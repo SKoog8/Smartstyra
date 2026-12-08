@@ -23,3 +23,7 @@ export async function resend(path: string, body: object): Promise<boolean> {
 
 export const sendMail = (mail: { subject: string; text: string; reply_to?: string }) =>
   resend("/emails", { from: FROM, to: [TO], ...mail });
+
+/** Mejl till valfri mottagare, t.ex. Laddvaktens bevakningsmejl. Avsändaren är CONTACT_FROM. */
+export const sendTo = (mail: { to: string; subject: string; text: string; html?: string; headers?: Record<string, string> }) =>
+  resend("/emails", { from: FROM, ...mail, to: [mail.to] });
