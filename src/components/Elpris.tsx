@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { AREAS, type AreaId, type Day, type ElprisData } from "@/lib/elpris";
+import { AREAS, areaPath, type AreaId, type Day, type ElprisData } from "@/lib/elpris";
 import week47 from "../../data/veckoprognos.json";
 import { REFERRALS } from "@/lib/referrals";
 
@@ -125,16 +125,32 @@ function PriceChart({ day, vat, nowHour, title }: { day: Day; vat: number; nowHo
   );
 }
 
-export default function Elpris({ outlook }: { outlook: WeekOutlook | null }) {
-  const [area, setArea] = useState<AreaId>("SE3");
+/**
+ * `initial` är priserna som servern redan har hämtat, så att diagrammet syns direkt och finns i HTML-koden.
+ * `initialDate` är serverns datum, så att första renderingen blir likadan på servern och i webbläsaren.
+ * Med `fixedArea` (sidorna /elpris/se1–se4) länkar områdesknapparna till de andra områdenas sidor.
+ */
+export default function Elpris({
+  outlook,
+  initial = null,
+  initialDate,
+  fixedArea = false,
+}: {
+  outlook: WeekOutlook | null;
+  initial?: ElprisData | null;
+  initialDate?: string;
+  fixedArea?: boolean;
+}) {
+  const [area, setArea] = useState<AreaId>(initial?.area ?? "SE3");
   const [vatOn, setVatOn] = useState(true);
-  const [data, setData] = useState<ElprisData | null>(null);
+  const [data, setData] = useState<ElprisData | null>(initial);
   const [error, setError] = useState(false);
   const [len, setLen] = useState(4);
   const [now, setNow] = useState<{ date: string; hour: number } | null>(null);
 
   useEffect(() => {
     setNow(swedishNow());
+    if (fixedArea) return;
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved && AREAS.some((a) => a.id === saved)) setArea(saved as AreaId);
@@ -142,6 +158,12 @@ export default function Elpris({ outlook }: { outlook: WeekOutlook | null }) {
   }, []);
 
   useEffect(() => {
+    // Serverns priser för det här området räcker – hämta bara när besökaren byter område.
+    if (initial && area === initial.area) {
+      setData(initial);
+      setError(false);
+      return;
+    }
     let cancelled = false;
     setData(null);
     setError(false);
@@ -165,12 +187,13 @@ export default function Elpris({ outlook }: { outlook: WeekOutlook | null }) {
 
   // Svaret kan vara cachat från i går kväll – välj dagarna efter dagens datum, inte efter fältnamnen.
   const { today, tomorrow } = useMemo(() => {
-    if (!data || !now) return { today: null, tomorrow: null };
+    const date = now?.date ?? initialDate;
+    if (!data || !date) return { today: null, tomorrow: null };
     const days = [data.today, data.tomorrow].filter((d): d is Day => d !== null);
-    const t = days.find((d) => d.date === now.date) ?? null;
-    const next = days.find((d) => d.date > now.date) ?? null;
+    const t = days.find((d) => d.date === date) ?? null;
+    const next = days.find((d) => d.date > date) ?? null;
     return { today: t, tomorrow: next };
-  }, [data, now]);
+  }, [data, now, initialDate]);
 
   const slot = useMemo(() => {
     if (!now) return null;
@@ -199,7 +222,20 @@ export default function Elpris({ outlook }: { outlook: WeekOutlook | null }) {
     <div className="space-y-8">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div role="radiogroup" aria-label="Elområde" className="flex flex-wrap gap-2">
-          {AREAS.map((a) => (
+          {AREAS.map((a) =>
+            fixedArea ? (
+              <a
+                key={a.id}
+                href={areaPath(a.id)}
+                role="radio"
+                aria-checked={area === a.id}
+                className={`rounded-[2px] px-4 py-2 font-semibold transition-colors ${
+                  area === a.id ? "bg-forest text-white" : "bg-white text-ink hover:bg-mint"
+                }`}
+              >
+                {a.id} <span className={`font-normal ${area === a.id ? "text-white/70" : "text-ink/60"}`}>{a.city}</span>
+              </a>
+            ) : (
             <button
               key={a.id}
               type="button"
@@ -212,7 +248,8 @@ export default function Elpris({ outlook }: { outlook: WeekOutlook | null }) {
             >
               {a.id} <span className={`font-normal ${area === a.id ? "text-white/70" : "text-ink/60"}`}>{a.city}</span>
             </button>
-          ))}
+            )
+          )}
         </div>
         <label className="flex items-center gap-2 text-sm font-medium text-ink/80">
           <input type="checkbox" checked={vatOn} onChange={(e) => setVatOn(e.target.checked)} className="h-4 w-4 accent-leaf" />

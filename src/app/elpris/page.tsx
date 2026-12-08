@@ -4,28 +4,64 @@ import Footer from "@/components/Footer";
 import PageIntro from "@/components/PageIntro";
 import Elpris from "@/components/Elpris";
 import Faq from "@/components/Faq";
+import { AreaOverview, NowSentence } from "@/components/ElprisSummary";
 import { pageMetadata } from "@/lib/metadata";
+import { AREAS, areaPath, getElpris, getTodayTomorrow, longDate, swedishDate, swedishHour } from "@/lib/elpris";
 import outlook from "../../../data/veckoprognos.json";
 
-// Veckoprognosen visas bara medan veckan pågår. Sidan byggs om var timme så att en gammal prognos försvinner.
-export const revalidate = 3600;
+// Sidan byggs om var 15:e minut, så att dagens priser och "just nu" finns i HTML-koden som sökmotorerna läser.
+// Det sköts av Vercel – ingen AI är inblandad.
+export const revalidate = 900;
 
 export const metadata = pageMetadata(
-  "Elpris i dag och i morgon – SE1, SE2, SE3, SE4",
-  "Se elpriset timme för timme i ditt elområde i dag och i morgon, hitta billigaste tiden att ladda elbilen och se hur veckan brukar se ut.",
+  "Elpris idag – dagens spotpris per timme, SE1–SE4",
+  "Elpriset idag och imorgon i SE1, SE2, SE3 och SE4, timme för timme. Se vad elen kostar just nu, billigaste och dyraste timmen och när elbilen ska laddas.",
   "/elpris"
 );
 
-export default function ElprisPage() {
-  const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Stockholm" }).format(new Date());
+export default async function ElprisPage() {
+  const today = swedishDate(0);
+  const hour = swedishHour();
+  const [se3, ...areaDays] = await Promise.all([
+    getElpris("SE3"),
+    ...AREAS.map((a) => getTodayTomorrow(a.id)),
+  ]);
+  const days = Object.fromEntries(
+    AREAS.map((a, i) => [a.id, areaDays[i].today?.date === today ? areaDays[i].today : null])
+  ) as Parameters<typeof AreaOverview>[0]["days"];
+  const se3Today = days.SE3;
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
-      <PageIntro eyebrow="Elpris" title="Elpriset i dag och i morgon">
-        Välj ditt elområde och se när elen är billigast – så vet du när elbilen, varmvattnet och tvätten ska gå.
+      <PageIntro eyebrow="Elpris idag" title={`Elpriset idag, ${longDate(today)}`}>
+        {se3Today ? (
+          <NowSentence area="SE3" day={se3Today} hour={hour} />
+        ) : (
+          "Välj ditt elområde och se när elen är billigast – så vet du när elbilen, varmvattnet och tvätten ska gå."
+        )}
       </PageIntro>
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
-        <Elpris outlook={outlook.to >= today && outlook.from <= today ? outlook : null} />
+        <section className="article max-w-3xl mb-12">
+          <AreaOverview days={days} hour={hour} />
+          <p className="text-sm text-ink/60">
+            Elpris per timme i ditt område:{" "}
+            {AREAS.map((a, i) => (
+              <span key={a.id}>
+                {i > 0 && " · "}
+                <Link href={areaPath(a.id)}>
+                  {a.id} {a.city}
+                </Link>
+              </span>
+            ))}
+            . Spotpris från elbörsen – elnät, energiskatt och elhandlarens påslag tillkommer.
+          </p>
+        </section>
+
+        <Elpris
+          outlook={outlook.to >= today && outlook.from <= today ? outlook : null}
+          initial={se3}
+          initialDate={today}
+        />
 
         <section className="article max-w-3xl mt-16">
           <h2>Så använder du elpriset</h2>

@@ -141,3 +141,24 @@ export async function getElpris(area: AreaId): Promise<ElprisData> {
     forecast,
   };
 }
+
+/** Bara dagens och morgondagens priser – för sidor som visar priserna direkt i HTML-koden. */
+export async function getTodayTomorrow(area: AreaId): Promise<{ today: Day | null; tomorrow: Day | null }> {
+  const [today, tomorrow] = await Promise.all([fetchDay(area, swedishDate(0), 900), fetchDay(area, swedishDate(1), 900)]);
+  return { today, tomorrow };
+}
+
+/** Elområdets adress, t.ex. /elpris/se3. */
+export const areaPath = (area: AreaId) => `/elpris/${area.toLowerCase()}`;
+
+/** Aktuell timme (0–23) i svensk tid. */
+export function swedishHour(): number {
+  return Number(new Intl.DateTimeFormat("sv-SE", { timeZone: TZ, hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+}
+
+/** T.ex. "tisdag 8 december" för ett datum ÅÅÅÅ-MM-DD. */
+export function longDate(date: string): string {
+  return new Intl.DateTimeFormat("sv-SE", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" }).format(
+    new Date(`${date}T12:00:00Z`)
+  );
+}

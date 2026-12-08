@@ -4,6 +4,7 @@ import { GUIDES } from "@/lib/guides";
 import { CATEGORIES } from "@/lib/products";
 import { TESTS } from "@/lib/tests";
 import { TOPICS } from "@/lib/topics";
+import { AREAS, areaPath } from "@/lib/elpris";
 import elavtal from "../../data/elavtal.json";
 
 // Senaste ändringsdatum för sidor som inte har ett eget datum i data. Uppdatera när sidan ändras.
@@ -59,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     { url: `${SITE_URL}/elpris`, lastModified: today, changeFrequency: "daily", priority: 0.8 },
+    ...AREAS.map((a) => ({ url: `${SITE_URL}${areaPath(a.id)}`, lastModified: today, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITE_URL}/ditt-hus`, lastModified: PAGE_UPDATED.dittHus, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/elavtal`, lastModified: elavtal.checkedAt, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/lonar-sig-kvartspris`, lastModified: PAGE_UPDATED.kvartsKalkyl, changeFrequency: "monthly", priority: 0.8 },
