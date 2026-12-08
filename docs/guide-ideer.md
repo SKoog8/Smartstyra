@@ -66,3 +66,17 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Inställningar på luftvärmepumpen: Mitsubishi, Panasonic och Daikin, i en gemensam guide (på Martins begäran) – installningar-luftvarmepump-mitsubishi-panasonic-daikin
 - [x] Golvvärme i badrummet: kostnad och temperatur (på Martins begäran) – golvvarme-badrum-kostnad
 - [x] Elbilen i kyla: räckvidd, förvärmning och laddning (på Martins begäran) – elbil-i-kyla
+- [x] Elskatt 2026 och 2027 (på Martins begäran) – elskatt-2026-2027
+- [x] Hur mycket av elräkningen är skatt? (på Martins begäran) – hur-mycket-av-elrakningen-ar-skatt
+- [x] Sänkt elskatt i norra Sverige (på Martins begäran) – sankt-elskatt-norra-sverige
+- [x] Elstöd 2027 (på Martins begäran) – elstod-2027
+- [x] Elpris imorgon (på Martins begäran) – elpris-imorgon
+- [x] Siffrorna på elementets termostat (på Martins begäran) – termostat-element-siffror
+- [x] Vad drar mest el hemma? (på Martins begäran) – vad-drar-mest-el-hemma
+- [x] Vad kostar en dusch och en tvätt? (på Martins begäran) – vad-kostar-en-dusch-och-en-tvatt
+- [x] Täta fönster och dörrar mot drag (på Martins begäran) – tata-fonster-och-dorrar-mot-drag
+- [x] Elpatronen går hela tiden (på Martins begäran) – elpatron-gar-hela-tiden
+- [x] Avfrostning på värmepumpen (på Martins begäran) – avfrostning-varmepump
+- [x] Rengör luftvärmepumpen (på Martins begäran) – rengora-luftvarmepump
+- [x] Ställ in värmekurvan på Panasonic Aquarea (på Martins begäran) – stall-in-varmekurvan-panasonic-aquarea
+- [x] NIBE S735 och F750: inställningar (på Martins begäran) – nibe-s735-f750-installningar
