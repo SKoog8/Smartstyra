@@ -13,10 +13,20 @@ const COLUMNS: [string, [string, string][]][] = [
     ],
   ],
   [
+    "Elpris",
+    [
+      ["/elpris", "Elpris idag och imorgon"],
+      ["/elpris/se1", "Elpris SE1 Luleå"],
+      ["/elpris/se2", "Elpris SE2 Sundsvall"],
+      ["/elpris/se3", "Elpris SE3 Stockholm"],
+      ["/elpris/se4", "Elpris SE4 Malmö"],
+      ["/elpris/historik", "Elpris per månad"],
+    ],
+  ],
+  [
     "Läs",
     [
       ["/guider", "Alla guider"],
-      ["/elpris", "Elpriset i dag och i morgon"],
       ["/ditt-hus", "Elplan för ditt hus"],
       ["/elavtal", "Jämför elavtal med kvartspris"],
       ["/lonar-sig-kvartspris", "Lönar sig kvartspris för dig?"],
@@ -39,7 +49,7 @@ export default function Footer() {
   return (
     <footer className="bg-ink text-white/70 mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-14 pb-10">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr_1fr]">
           <div>
             <Logo dark />
             <p className="mt-4 max-w-sm leading-relaxed">

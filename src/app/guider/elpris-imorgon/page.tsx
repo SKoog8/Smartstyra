@@ -50,7 +50,9 @@ export default function Page() {
         </li>
         <li>
           <strong>Vår elprissida.</strong> <Link href="/elpris">smartstyra.se/elpris</Link> visar spotpriset per
-          elområde.
+          elområde. Varje område har också en egen sida med morgondagens pris timme för timme:{" "}
+          <Link href="/elpris/se1">SE1</Link>, <Link href="/elpris/se2">SE2</Link>,{" "}
+          <Link href="/elpris/se3">SE3</Link> och <Link href="/elpris/se4">SE4</Link>.
         </li>
         <li>
           <strong>Nord Pool.</strong> Börsens egen webbplats visar priserna för alla områden.

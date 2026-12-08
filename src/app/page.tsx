@@ -13,6 +13,7 @@ import { GUIDES } from "@/lib/guides";
 import { CATEGORIES } from "@/lib/products";
 import { TESTS } from "@/lib/tests";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { getTodayTomorrow, swedishDate, swedishHour } from "@/lib/elpris";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
@@ -43,7 +44,12 @@ const WAYS = [
   },
 ];
 
-export default function Home() {
+// Startsidan visar dagens elpris och byggs därför om var 15:e minut (sköts av Vercel).
+export const revalidate = 900;
+
+export default async function Home() {
+  const { today } = await getTodayTomorrow("SE3");
+  const se3 = today?.date === swedishDate(0) ? today : null;
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
@@ -70,7 +76,7 @@ export default function Home() {
                 </Link>
               </div>
             </div>
-            <PriceDay />
+            <PriceDay day={se3} hour={swedishHour()} />
           </div>
         </div>
       </section>

@@ -151,7 +151,8 @@ export default async function AreaPage({ params }: { params: Promise<{ area: str
                 </Link>
               </span>
             ))}
-            . Alla områden på en gång: <Link href="/elpris">elpriset idag i hela Sverige</Link>.
+            . Alla områden på en gång: <Link href="/elpris">elpriset idag i hela Sverige</Link>. Tidigare månader:{" "}
+            <Link href="/elpris/historik">elpris per månad sedan 2023</Link>.
           </p>
 
           <Faq
