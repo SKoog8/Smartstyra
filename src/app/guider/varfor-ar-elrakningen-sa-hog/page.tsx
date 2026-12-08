@@ -24,8 +24,7 @@ export default function Page() {
       <p>
         Fakturan ska enligt Konsumenternas energimarknadsbyrå visa din förbrukning i kilowattimmar och vilken period den
         gäller. Jämför med samma månad förra året, inte med förra månaden. En villa med elvärme använder flera gånger mer
-        el i januari än i juli, så en decemberfaktura blir alltid högre än en oktoberfaktura. Hur spotpriset har ändrats jämfört med i fjol
-        ser du i <Link href="/elpris/historik">elpriset per månad sedan 2023</Link>.
+        el i januari än i juli, så en decemberfaktura blir alltid högre än en oktoberfaktura.
       </p>
       <ul>
         <li>

@@ -53,8 +53,7 @@ export default async function ElprisPage() {
                 </Link>
               </span>
             ))}
-            . Spotpris från elbörsen – elnät, energiskatt och elhandlarens påslag tillkommer. Hur priset har
-            varierat tidigare: <Link href="/elpris/historik">elpris per månad sedan 2023</Link>.
+            . Spotpris från elbörsen – elnät, energiskatt och elhandlarens påslag tillkommer.
           </p>
         </section>
 

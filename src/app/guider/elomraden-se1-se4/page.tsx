@@ -35,19 +35,16 @@ export default function Page() {
       <h2>Vilket elområde bor jag i?</h2>
       <ul>
         <li>
-          <strong>SE1 Luleå:</strong> norra Norrland. <Link href="/elpris/se1">Elpris SE1 idag</Link>.
+          <strong>SE1 Luleå:</strong> norra Norrland.
         </li>
         <li>
-          <strong>SE2 Sundsvall:</strong> södra Norrland och delar av norra Svealand.{" "}
-          <Link href="/elpris/se2">Elpris SE2 idag</Link>.
+          <strong>SE2 Sundsvall:</strong> södra Norrland och delar av norra Svealand.
         </li>
         <li>
-          <strong>SE3 Stockholm:</strong> större delen av Svealand och Götaland, med Stockholm och Göteborg.{" "}
-          <Link href="/elpris/se3">Elpris SE3 idag</Link>.
+          <strong>SE3 Stockholm:</strong> större delen av Svealand och Götaland, med Stockholm och Göteborg.
         </li>
         <li>
-          <strong>SE4 Malmö:</strong> Skåne och de sydligaste delarna av Götaland.{" "}
-          <Link href="/elpris/se4">Elpris SE4 idag</Link>.
+          <strong>SE4 Malmö:</strong> Skåne och de sydligaste delarna av Götaland.
         </li>
       </ul>
       <p>
@@ -71,8 +68,8 @@ export default function Page() {
         <p>
           Antag att en villa använder 2 500 kWh i en kall månad, och att månadens medelpris är 0,50 kr/kWh i SE2 och
           2,00 kr/kWh i SE4. Elpriset blir då 2 500 × 0,50 = 1 250 kr i SE2 och 2 500 × 2,00 = 5 000 kr i SE4, före
-          påslag, elnät, energiskatt och moms. Siffrorna är antaganden – se de verkliga månadssnitten i{" "}
-          <Link href="/elpris/historik">elprishistoriken</Link>.
+          påslag, elnät, energiskatt och moms. Siffrorna är antaganden – se de verkliga priserna på{" "}
+          <Link href="/elpris">elprissidan</Link>.
         </p>
       </Callout>
 

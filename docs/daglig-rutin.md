@@ -31,12 +31,6 @@ funktioner på varje elbolags egen sida (länkarna finns i filen). Uppdatera bar
 sida, lämna `null` eller tom sträng annars, och sätt `checkedAt` till i dag. Committa separat
 ("Elavtal kontrollerade ÅÅÅÅ-MM-DD").
 
-## 1d. Lägg till förra månadens elpris (om `updated` är från förra månaden)
-
-Om `updated` i `data/elpris-manader.json` är från en tidigare månad: kör `node scripts/elpris-manader.mjs`.
-Skriptet lägger till månaden som just tog slut och rör inget annat. Committa separat ("Elpris per månad ÅÅÅÅ-MM").
-Hoppas steget över fungerar sidorna ändå – månader som saknas i filen räknas fram live, bara långsammare.
-
 ## 2. Välj ämne
 
 Ta den första punkten i `docs/guide-ideer.md` som inte är avbockad. Kontrollera i `src/lib/guides.ts` att

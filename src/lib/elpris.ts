@@ -60,7 +60,7 @@ function hourOf(iso: string): number {
 
 type Raw = { SEK_per_kWh: number; time_start: string }[];
 
-export async function fetchDay(area: AreaId, date: string, revalidate: number): Promise<Day | null> {
+async function fetchDay(area: AreaId, date: string, revalidate: number): Promise<Day | null> {
   const [y, m, d] = date.split("-");
   try {
     const res = await fetch(`https://www.elprisetjustnu.se/api/v1/prices/${y}/${m}-${d}_${area}.json`, {
