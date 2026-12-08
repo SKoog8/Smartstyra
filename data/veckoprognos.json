@@ -1,14 +1,14 @@
 {
-  "week": 49,
-  "from": "2026-11-30",
-  "to": "2026-12-06",
+  "week": 50,
+  "from": "2026-12-07",
+  "to": "2026-12-13",
   "source": "https://tibber.com/se/elprisprognos",
-  "checkedAt": "2026-12-01",
-  "summary": "Mildare väder än normalt för december håller nere förbrukningen, och priset sjunker i hela landet jämfört med förra veckan. Södra Sverige är ändå betydligt dyrare än norra, eftersom kärnkraften inte är i full drift och det går att föra över mindre el söderut än vanligt.",
+  "checkedAt": "2026-12-08",
+  "summary": "Mindre vind och kallare väder under veckan gör att priset stiger i norr, men SE1 och SE2 är fortfarande klart billigast. I söder är det två stillastående reaktorer och nätarbete som begränsar överföringen som håller priset högt.",
   "areas": {
-    "SE1": { "avg": 65, "note": "Mer vind i takt med att veckan går och milda temperaturer. Lägst pris runt torsdag, något högre igen i helgen." },
-    "SE2": { "avg": 65, "note": "Samma läge som i SE1: ökande vindkraft drar ner priset mot slutet av veckan." },
-    "SE3": { "avg": 175, "note": "En reaktor har kortare underhåll till onsdag och en annan står still till strax före jul. Billigast kring tisdag när det blåser på kontinenten." },
-    "SE4": { "avg": 230, "note": "Begränsad överföring från SE3 och höga gaspriser i Europa. Priset stiger mot torsdag och fredag när vinden avtar." }
+    "SE1": { "avg": 75, "note": "Mycket billigt i början av veckan. Priset går upp från onsdag och är som högst kring fredag när det blåser lite och blir kallare, och sjunker något i helgen." },
+    "SE2": { "avg": 75, "note": "Följer SE1: vind och temperatur styr, medan vattenmagasinen ligger nära normalt och inte påverkar så mycket." },
+    "SE3": { "avg": 210, "note": "Två reaktorer står still och gaspriset i Europa är högt. Dyrast på onsdag när det är svag vind i Norden, sedan runt veckosnittet." },
+    "SE4": { "avg": 270, "note": "Planerat nätarbete begränsar hur mycket el som kan föras över från SE3, så SE4 är dyrast i landet. Samma mönster över veckan som i SE3." }
   }
 }
