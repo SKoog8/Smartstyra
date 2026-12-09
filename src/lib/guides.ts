@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "byta-elpanna-mot-varmepump",
+    art: "varmepump",
+    related: ["elpatron-gar-hela-tiden", "styr-bergvarmepumpen-efter-elpriset", "normal-elforbrukning-villa"],
+    title: "Byta elpanna eller oljepanna mot värmepump – så mycket kan du spara",
+    seoTitle: "Byta elpanna mot värmepump – vad sparar du?",
+    description:
+      "En elpanna är fyra till fem gånger mindre effektiv än bergvärme. Så räknar du på bytet från el- eller oljepanna, väljer värmepump och får rotavdrag.",
+    published: "2026-12-09",
+    updated: "2026-12-09",
+    minutes: 6,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
     slug: "elskatt-2026-2027",
     art: "pris",
     related: ["hur-mycket-av-elrakningen-ar-skatt", "sankt-elskatt-norra-sverige", "varfor-ar-elrakningen-sa-hog"],

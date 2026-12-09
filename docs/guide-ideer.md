@@ -20,15 +20,15 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Home Assistant för elstyrning: kom igång med elpris och smarta prylar – home-assistant-for-elstyrning
 - [x] Zigbee, Z-Wave, Thread och Matter: vilket smart hem-system ska du välja? – zigbee-z-wave-thread-matter
 - [x] Shelly: styr apparater efter elpriset utan Home Assistant – shelly-elpris-utan-home-assistant
-- [x ] Värmepumpsberedare: lönar den sig i villan, och när gör den inte det? (sökord: "värmepumpsberedare lönsamhet"). Researcha tillverkarnas produktblad (NIBE, Atlantic, Ariston, Stiebel Eltron) och energimärkningen i EPREL – utländska återförsäljare räcker inte som källa. – varmepumpsberedare-lonar-det-sig
+- [x] Värmepumpsberedare: lönar den sig i villan, och när gör den inte det? (sökord: "värmepumpsberedare lönsamhet"). Researcha tillverkarnas produktblad (NIBE, Atlantic, Ariston, Stiebel Eltron) och energimärkningen i EPREL – utländska återförsäljare räcker inte som källa. – varmepumpsberedare-lonar-det-sig
 - [x] Ställ in värmekurvan på Daikin Altherma (sökord: "Daikin Altherma värmekurva") – stall-in-varmekurvan-daikin-altherma
-- [ ] Ställ in värmekurvan på Panasonic Aquarea (sökord: "Panasonic Aquarea värmekurva")
-- [ ] Termostat på elementet: vad betyder siffrorna 1–5? (sökord: "termostat element siffror")
-- [ ] Elpatronen går hela tiden – därför slår tillsatsen på och så undviker du det (sökord: "elpatron går hela tiden")
-- [ ] Frånluftsvärmepump NIBE F730/F750 och S735: rätt inställningar för lägre elräkning (sökord: "NIBE F750 inställningar")
-- [ ] Avfrostning på luft-vatten- och luft-luft-värmepumpen: normalt eller fel? (sökord: "värmepump avfrostning ofta")
-- [ ] Rengör luftvärmepumpen: filter, innedel och utedel (sökord: "rengöra luftvärmepump")
-- [ ] Byta elpanna eller oljepanna mot värmepump: vad sparar du? (sökord: "byta elpanna mot bergvärme")
+- [x] Ställ in värmekurvan på Panasonic Aquarea (sökord: "Panasonic Aquarea värmekurva") – redan täckt av stall-in-varmekurvan-panasonic-aquarea
+- [x] Termostat på elementet: vad betyder siffrorna 1–5? (sökord: "termostat element siffror") – redan täckt av termostat-element-siffror
+- [x] Elpatronen går hela tiden – därför slår tillsatsen på och så undviker du det (sökord: "elpatron går hela tiden") – redan täckt av elpatron-gar-hela-tiden
+- [x] Frånluftsvärmepump NIBE F730/F750 och S735: rätt inställningar för lägre elräkning (sökord: "NIBE F750 inställningar") – redan täckt av nibe-s735-f750-installningar
+- [x] Avfrostning på luft-vatten- och luft-luft-värmepumpen: normalt eller fel? (sökord: "värmepump avfrostning ofta") – redan täckt av avfrostning-varmepump
+- [x] Rengör luftvärmepumpen: filter, innedel och utedel (sökord: "rengöra luftvärmepump") – redan täckt av rengora-luftvarmepump
+- [x] Byta elpanna eller oljepanna mot värmepump: vad sparar du? (sökord: "byta elpanna mot bergvärme") – byta-elpanna-mot-varmepump
 - [ ] Bergvärme eller luft-vatten: vilken passar ditt hus? (sökord: "bergvärme eller luft vatten")
 - [ ] Byta fönster: när lönar det sig för elräkningen? (sökord: "byta fönster lönar sig")
 - [x] Motorvärmare: styr den smart och spara el – motorvarmare-styr-smart
