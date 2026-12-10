@@ -29,7 +29,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Avfrostning på luft-vatten- och luft-luft-värmepumpen: normalt eller fel? (sökord: "värmepump avfrostning ofta") – redan täckt av avfrostning-varmepump
 - [x] Rengör luftvärmepumpen: filter, innedel och utedel (sökord: "rengöra luftvärmepump") – redan täckt av rengora-luftvarmepump
 - [x] Byta elpanna eller oljepanna mot värmepump: vad sparar du? (sökord: "byta elpanna mot bergvärme") – byta-elpanna-mot-varmepump
-- [ ] Bergvärme eller luft-vatten: vilken passar ditt hus? (sökord: "bergvärme eller luft vatten")
+- [x] Bergvärme eller luft-vatten: vilken passar ditt hus? (sökord: "bergvärme eller luft vatten") – bergvarme-eller-luft-vatten
 - [ ] Byta fönster: när lönar det sig för elräkningen? (sökord: "byta fönster lönar sig")
 - [x] Motorvärmare: styr den smart och spara el – motorvarmare-styr-smart
 - [ ] Gammal frysbox eller kyl – lönar det sig att byta?

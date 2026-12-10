@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "bergvarme-eller-luft-vatten",
+    art: "varmepump",
+    related: ["byta-elpanna-mot-varmepump", "elpatron-gar-hela-tiden", "avfrostning-varmepump"],
+    title: "Bergvärme eller luft-vatten – vilken värmepump passar ditt hus?",
+    seoTitle: "Bergvärme eller luft-vatten – vilken passar?",
+    description:
+      "Bergvärme fungerar i hela landet, luft-vatten bäst i söder. Så jämför du energiklass, borrhål, ljud och elförbrukning – och räknar på vad som lönar sig.",
+    published: "2026-12-10",
+    updated: "2026-12-10",
+    minutes: 6,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "byta-elpanna-mot-varmepump",
     art: "varmepump",
     related: ["elpatron-gar-hela-tiden", "styr-bergvarmepumpen-efter-elpriset", "normal-elforbrukning-villa"],
