@@ -71,6 +71,14 @@ export default function Footer() {
             Så finansieras sajten
           </Link>
           .
+          <span className="block mt-3">
+            Kontakt:{" "}
+            <a href="mailto:kontakt@smartstyra.se" className="underline hover:text-white">
+              kontakt@smartstyra.se
+            </a>
+          </span>
+          {/* Ägarverifiering för Tradedoubler. Raden kan tas bort när sajten är godkänd. */}
+          <span className="block mt-1">Tradedoubler-verifiering: 3512840</span>
         </div>
       </div>
     </footer>

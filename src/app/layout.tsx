@@ -26,6 +26,8 @@ export const metadata: Metadata = {
     description,
   },
   twitter: { card: "summary_large_image" },
+  // Ägarverifiering för Tradedoubler (Site ID 3512840).
+  other: { "tradedoubler-site-verification": "3512840" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
