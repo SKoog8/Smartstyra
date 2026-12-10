@@ -3,6 +3,7 @@ import Header from "./Header";
 import Footer from "./Footer";
 import JsonLd from "./JsonLd";
 import GuideCard from "./GuideCard";
+import Comments from "./Comments";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { relatedGuides, type GuideMeta } from "@/lib/guides";
 import { topicsForGuide } from "@/lib/topics";
@@ -103,6 +104,7 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
       </main>
       {guide && (
         <>
+          <Comments path={path} />
           <section className="max-w-6xl mx-auto w-full px-4 sm:px-6 pt-12">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-ink mb-6">Läs vidare</h2>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

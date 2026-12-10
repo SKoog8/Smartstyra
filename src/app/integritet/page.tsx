@@ -58,12 +58,22 @@ export default function PrivacyPage() {
                 kortare tid för leveransen.
               </td>
             </tr>
+            <tr>
+              <td>Det du skriver i en kommentar under en guide: namn eller signatur, text och datum</td>
+              <td>För att visa kommentaren för andra läsare, efter granskning</td>
+              <td>
+                I vår databas hos Neon (inom EU) så länge kommentaren ligger kvar. Namnet och texten visas öppet på
+                sidan. Vi sparar ingen e-postadress eller IP-adress till kommentaren. Texten skickas också via Resend
+                till vår e-post för granskning.
+              </td>
+            </tr>
           </tbody>
         </table>
       </div>
       <p>
         Den rättsliga grunden är vårt berättigade intresse av att kunna driva och skydda tjänsten, ditt samtycke när du
-        prenumererar på nyhetsbrevet och, när det gäller kontaktformuläret, att kunna besvara din fråga.
+        prenumererar på nyhetsbrevet och, när det gäller kontaktformuläret, att kunna besvara din fråga. Kommentarer
+        publiceras med stöd av vårt berättigade intresse av att låta läsare diskutera guiderna.
       </p>
 
       <h2>Kakor</h2>
@@ -79,7 +89,7 @@ export default function PrivacyPage() {
       <h2>Dina rättigheter</h2>
       <p>
         Du har rätt att få veta vilka uppgifter vi har om dig, att få dem rättade eller raderade och att invända mot
-        behandlingen. Avsluta nyhetsbrevet med länken i varje utskick, eller kontakta oss via{" "}
+        behandlingen. Vill du att en kommentar du har skrivit tas bort, kontakta oss och ange vilken. Avsluta nyhetsbrevet med länken i varje utskick, eller kontakta oss via{" "}
         <Link href="/kontakt">kontaktsidan</Link>. Du kan också klaga hos Integritetsskyddsmyndigheten (IMY).
       </p>
     </ArticlePage>

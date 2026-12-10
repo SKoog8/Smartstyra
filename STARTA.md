@@ -53,3 +53,17 @@ Båda skickar via Resend (resend.com), precis som Cashbacka.
 - Verifiera domänen smartstyra.se hos Resend och sätt `CONTACT_FROM` för att kunna skicka från din egen adress.
 - **Nyhetsbrev:** skapa en Audience hos Resend och fyll i `RESEND_AUDIENCE_ID`, så hamnar prenumeranterna där
   och du kan skicka utskick därifrån. Utan den mejlas varje ny prenumerant till `CONTACT_TO`.
+
+## Kommentarer under guiderna
+
+Alla guider har en kommentarsdel längst ned. Den syns först när databasen är kopplad.
+
+1. Vercel → projektet → **Storage** → skapa en **Neon**-databas (gratisnivån räcker, välj en region i EU)
+   och koppla den till projektet. Då läggs `DATABASE_URL` in automatiskt.
+2. Lägg till `COMMENTS_SECRET` under Environment Variables: en lång slumpmässig sträng, t.ex. från
+   `openssl rand -hex 32`.
+3. Gör en ny deploy. Tabellen skapas automatiskt första gången någon kommenterar.
+
+Resend måste vara igång (se nedan), för varje ny kommentar mejlas till `CONTACT_TO`. Mejlet har en länk där du
+godkänner kommentaren, skriver ett svar som publiceras under den (som "Martin, Smartstyra") eller tar bort den.
+Inget visas på sajten förrän du har godkänt det. En publicerad kommentar tar du bort via samma länk i mejlet.
