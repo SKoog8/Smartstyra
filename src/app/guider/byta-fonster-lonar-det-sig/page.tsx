@@ -161,8 +161,8 @@ export default function Page() {
         </li>
       </ul>
       <p>
-        Boverket påpekar också att välisolerade fönster kan få imma på utsidan, eftersom ytterrutan blir kallare. Det är
-        något att räkna med på morgnar när det är kallt och fuktigt ute. Solavskärmning mot söder och väster kan
+        Boverket påpekar också att välisolerade fönster kan få imma på utsidan, eftersom ytterrutan blir kallare. Det beror
+        på att mindre värme läcker ut genom glaset. Solavskärmning mot söder och väster kan
         dessutom behövas, eftersom bättre isolerade fönster gör att det lättare blir för varmt inne.
       </p>
 
