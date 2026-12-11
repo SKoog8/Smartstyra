@@ -54,6 +54,7 @@ export const TOPICS: Topic[] = [
       "vilket-elelement-drar-minst-el",
       "termostat-element-siffror",
       "tata-fonster-och-dorrar-mot-drag",
+      "byta-fonster-lonar-det-sig",
       "golvvarme-badrum-kostnad",
       "styr-bergvarmepumpen-efter-elpriset",
       "smarta-elementtermostater",

@@ -28,6 +28,19 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "byta-fonster-lonar-det-sig",
+    art: "hus",
+    related: ["tata-fonster-och-dorrar-mot-drag", "normal-elforbrukning-villa", "byta-elpanna-mot-varmepump"],
+    title: "Byta fönster – när lönar det sig för elräkningen?",
+    description:
+      "Gamla tvåglasfönster släpper ut tre gånger så mycket värme som energifönster. Så räknar du på bytet, jämför med energiglas och får bidrag och rotavdrag.",
+    published: "2026-12-11",
+    updated: "2026-12-11",
+    minutes: 6,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "bergvarme-eller-luft-vatten",
     art: "varmepump",
     related: ["byta-elpanna-mot-varmepump", "elpatron-gar-hela-tiden", "avfrostning-varmepump"],
