@@ -32,7 +32,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Bergvärme eller luft-vatten: vilken passar ditt hus? (sökord: "bergvärme eller luft vatten") – bergvarme-eller-luft-vatten
 - [x] Byta fönster: när lönar det sig för elräkningen? (sökord: "byta fönster lönar sig") – byta-fonster-lonar-det-sig
 - [x] Motorvärmare: styr den smart och spara el – motorvarmare-styr-smart
-- [ ] Gammal frysbox eller kyl – lönar det sig att byta?
+- [x] Gammal frysbox eller kyl – lönar det sig att byta? – byta-gammal-frys-eller-kyl
 - [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
 - [ ] Torktumlare: värmepumpstorktumlare jämfört med kondens
 - [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4

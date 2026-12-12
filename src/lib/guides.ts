@@ -28,6 +28,19 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "byta-gammal-frys-eller-kyl",
+    art: "matare",
+    related: ["vad-drar-mest-el-hemma", "mat-din-elforbrukning", "normal-elforbrukning-villa"],
+    title: "Gammal frys eller kyl – lönar det sig att byta?",
+    description:
+      "En tio år gammal frys kan dra 400–500 kWh om året, en ny runt 250. Så mäter du din egen, räknar på bytet och läser energimärkningen rätt.",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    minutes: 5,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "byta-fonster-lonar-det-sig",
     art: "hus",
     related: ["tata-fonster-och-dorrar-mot-drag", "normal-elforbrukning-villa", "byta-elpanna-mot-varmepump"],
