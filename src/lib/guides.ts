@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "standby-forbrukning",
+    art: "effekt",
+    related: ["mat-din-elforbrukning", "vad-drar-mest-el-hemma", "normal-elforbrukning-villa"],
+    title: "Standby: så mycket el drar apparaterna när de är avstängda",
+    seoTitle: "Standby – så mycket el drar apparaterna",
+    description:
+      "Runt 5 procent av hushållets el går till standby. Så räknar du ut vad det kostar, vad EU-reglerna tillåter och hur du hittar och stänger av tjuvarna.",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    minutes: 6,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
     slug: "byta-gammal-frys-eller-kyl",
     art: "matare",
     related: ["vad-drar-mest-el-hemma", "mat-din-elforbrukning", "normal-elforbrukning-villa"],

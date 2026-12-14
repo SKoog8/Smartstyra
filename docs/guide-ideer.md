@@ -33,7 +33,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Byta fönster: när lönar det sig för elräkningen? (sökord: "byta fönster lönar sig") – byta-fonster-lonar-det-sig
 - [x] Motorvärmare: styr den smart och spara el – motorvarmare-styr-smart
 - [x] Gammal frysbox eller kyl – lönar det sig att byta? – byta-gammal-frys-eller-kyl
-- [ ] Standby-förbrukning: så mycket drar apparaterna när de är avstängda
+- [x] Standby-förbrukning: så mycket drar apparaterna när de är avstängda – standby-forbrukning
 - [ ] Torktumlare: värmepumpstorktumlare jämfört med kondens
 - [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4
 - [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
