@@ -45,6 +45,14 @@ Alla produkter och produktkategorier ligger i `data/products.json`.
 
 En ny guide skrivs också automatiskt varje morgon – se `docs/daglig-rutin.md` och idélistan i `docs/guide-ideer.md`.
 
+## Planen på /ditt-hus
+
+- Stegen och antagandena bakom kronorna ligger i `src/lib/husplan.ts` (`ASSUME`). Ändra aldrig ett antagande utan källa.
+- Prisskillnaderna per elområde ligger i `data/prisskillnad.json` och räknas fram ur tolv månaders spotpriser.
+  Uppdatera någon gång per kvartal med `node scripts/prisskillnad.mjs`.
+- Varje guide får automatiskt en ruta som länkar till planen. Vill du att ett svar ska vara ifyllt i förväg, lägg
+  till guidens slug i `src/lib/planlinks.ts`.
+
 ## Kontaktformulär och nyhetsbrev
 
 Båda skickar via Resend (resend.com), precis som Cashbacka.

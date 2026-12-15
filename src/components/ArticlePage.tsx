@@ -6,6 +6,7 @@ import GuideCard from "./GuideCard";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { relatedGuides, type GuideMeta } from "@/lib/guides";
 import { topicsForGuide } from "@/lib/topics";
+import { planLink } from "@/lib/planlinks";
 
 interface Props {
   title: string;
@@ -43,6 +44,7 @@ const ORGANIZATION = {
 // Gemensam ram för guider och informationssidor.
 export default function ArticlePage({ title, subtitle, path, guide, imageAlt, children }: Props) {
   const alt = imageAlt ?? (guide ? `Smartstyras guidebild: ${title}` : undefined);
+  const plan = guide && planLink(guide.slug);
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
@@ -100,6 +102,17 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
       </div>
       <main className="flex-1 max-w-3xl mx-auto w-full px-4 sm:px-6 py-8">
         <article className="article">{children}</article>
+        {plan && (
+          <aside className="mt-12 rounded-3xl bg-forest p-6 text-white sm:p-8">
+            <h2 className="text-2xl font-extrabold">{plan.title}</h2>
+            <p className="mt-2 text-white/75">
+              Svara på fem frågor om huset, så får du de viktigaste åtgärderna i ordning och vad de ungefär kan ge i kronor.
+            </p>
+            <Link href={plan.href} className="btn-volt mt-5">
+              Gör en plan för ditt hus
+            </Link>
+          </aside>
+        )}
       </main>
       {guide && (
         <>

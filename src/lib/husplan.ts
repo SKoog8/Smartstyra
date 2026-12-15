@@ -1,5 +1,7 @@
-// Regler för husplanen på /ditt-hus. Allt är fasta regler utan påhittade besparingssiffror:
-// svaren väljer vilka steg som visas, och varje steg länkar till guider, tester och produkter som redan finns.
+// Regler för husplanen på /ditt-hus: svaren väljer vilka steg som visas, och varje steg länkar till guider,
+// tester och produkter som redan finns. Kronorna är intervall som räknas fram ur husets egna siffror och
+// antagandena i ASSUME. Steg där vi saknar en källa att räkna på har ingen summa – hitta aldrig på en.
+import prisskillnad from "../../data/prisskillnad.json";
 
 export const AGES = [
   { id: "fore-1960", label: "Före 1960" },
@@ -43,6 +45,37 @@ export const SYSTEMS = [
   { id: "plejd", label: "Plejd" },
 ] as const;
 
+export const AREA_OPTIONS = [
+  { id: "SE1", label: "SE1 Luleå" },
+  { id: "SE2", label: "SE2 Sundsvall" },
+  { id: "SE3", label: "SE3 Stockholm" },
+  { id: "SE4", label: "SE4 Malmö" },
+] as const;
+
+/** Antagandena bakom kronorna. Samma siffror förklaras för läsaren på /ditt-hus. */
+export const ASSUME = {
+  /** Villa utan elvärme, kWh per år (Energimarknadsbyrån) */
+  householdKwh: 5000,
+  /** Villa med elvärme, kWh per år (Energimarknadsbyrån) */
+  electricHeatKwh: 20000,
+  /** Varmvatten i en villa, kWh per år (Energimyndighetens räkneexempel) */
+  waterKwh: 3000,
+  /** Elbil, 1 500 mil om året à 1,8 kWh per mil */
+  evKwh: 2700,
+  /** Spabad, kWh per år (nedre delen av Folkpools spann) */
+  spaKwh: 2500,
+  /** Energimyndighetens tumregel: fem procent mindre energi till uppvärmningen per grad */
+  perDegree: 0.05,
+  /** Värme per kWh el över året för en ny värmepump, varmvatten och tillsats inräknat: försiktigt och bra */
+  heatPumpFactor: [2.5, 3.5],
+  /** Andel av uppvärmningen en luft-luft-värmepump kan spara i ett hus med direktverkande el (CTC) */
+  airAirShare: [0.3, 0.5],
+  /** Varmvatten per kWh el för en värmepumpsberedare: försiktigt och bra */
+  waterPumpFactor: [2, 3],
+  /** Totalt elpris i kr/kWh. Energimarknadsbyråns snitt för 2025 var cirka 2,06 kr */
+  price: 2,
+} as const;
+
 type Id<T extends readonly { id: string }[]> = T[number]["id"];
 
 export interface Answers {
@@ -51,9 +84,33 @@ export interface Answers {
   extras: Id<typeof EXTRAS>[];
   contract: Id<typeof CONTRACTS> | "";
   systems: Id<typeof SYSTEMS>[];
+  /** Köpt el per år. null = besökaren har inte ändrat, då används defaultUsage() */
+  usage: number | null;
+  area: Id<typeof AREA_OPTIONS>;
+  /** Totalt elpris, kr/kWh */
+  price: number;
 }
 
-export const EMPTY: Answers = { age: "", heating: "", extras: [], contract: "", systems: [] };
+export const EMPTY: Answers = {
+  age: "",
+  heating: "",
+  extras: [],
+  contract: "",
+  systems: [],
+  usage: null,
+  area: "SE3",
+  price: ASSUME.price,
+};
+
+export const LIMITS = { usage: [3000, 50000], price: [0.5, 5] } as const;
+
+/** Uppskattad besparing i kr per år. low och high är lika när det bara finns ett rimligt svar. */
+export interface Estimate {
+  low: number;
+  high: number;
+  /** Kort förklaring av vad summan bygger på */
+  basis: string;
+}
 
 export type LinkKind = "Guide" | "Test" | "Produkter" | "Verktyg";
 export interface PlanLink {
@@ -70,6 +127,28 @@ export interface Step {
   why: string;
   todo: string[];
   links: PlanLink[];
+  estimate?: Estimate;
+  /** Större åtgärd som kräver offert. Visas för sig, efter det man kan börja med direkt. */
+  investment?: boolean;
+}
+
+const isElectric = (h: Answers["heating"]) => ["direktel", "elpanna", "bergvarme", "luftvatten", "franluft"].includes(h);
+
+/** Rimligt startvärde tills besökaren fyller i sin egen förbrukning. */
+export function defaultUsage(a: Answers): number {
+  if (isElectric(a.heating)) return ASSUME.electricHeatKwh;
+  return ASSUME.householdKwh + (a.extras.includes("elbil") ? ASSUME.evKwh : 0) + (a.extras.includes("spa") ? ASSUME.spaKwh : 0);
+}
+
+const round = (n: number) => {
+  const step = n >= 10000 ? 500 : n >= 1000 ? 100 : 50;
+  return Math.round(n / step) * step;
+};
+
+/** Gör ett intervall, eller ingenting om summan är för liten för att säga något om. */
+function estimate(low: number, high: number, basis: string): Estimate | undefined {
+  const [l, h] = [round(low), round(high)];
+  return h < 100 ? undefined : { low: Math.max(l, 50), high: h, basis };
 }
 
 const g = (slug: string, label: string): PlanLink => ({ href: `/guider/${slug}`, label, kind: "Guide" });
@@ -83,6 +162,31 @@ export function buildPlan(a: Answers): Step[] {
   const old = ["fore-1960", "60", "70"].includes(a.age);
   const waterPump = ["bergvarme", "luftvatten", "franluft"].includes(a.heating);
   const electricHeat = ["direktel", "elpanna"].includes(a.heating) || waterPump;
+  const usage = a.usage ?? defaultUsage(a);
+  // El till värme och varmvatten: det som blir kvar när hushållsel, elbil och spabad är borträknat.
+  const heatAndWater = isElectric(a.heating)
+    ? Math.max(0, usage - ASSUME.householdKwh - (has("elbil") ? ASSUME.evKwh : 0) - (has("spa") ? ASSUME.spaKwh : 0))
+    : 0;
+  const heat = Math.max(0, heatAndWater - ASSUME.waterKwh);
+  const spread = prisskillnad.areas[a.area];
+  const quarter = a.contract === "kvart";
+  const fmt = (n: number) => Math.round(n).toLocaleString("sv-SE");
+
+  const oneDegree = estimate(
+    heat * ASSUME.perDegree * 0.5 * a.price,
+    heat * ASSUME.perDegree * a.price,
+    `En halv till en grad lägre i snitt, räknat på cirka ${fmt(heat)} kWh el till uppvärmningen.`
+  );
+  // Med månadspris betalar man redan snittet, så då är det bara skillnaden mot snittet som går att vinna.
+  const shift = (kwh: number, [low, high]: number[], now: string) =>
+    estimate(
+      (kwh * low) / 100,
+      (kwh * (quarter ? high : low)) / 100,
+      `${fmt(kwh)} kWh om året på dygnets billigaste timmar i ${a.area}, ${
+        quarter ? `jämfört med snittpriset respektive ${now}` : "jämfört med snittpriset. Kräver kvartspris eller timpris"
+      }.`
+    );
+
   const flexible = has("elbil") || has("beredare") || has("spa") || electricHeat;
   const steps: Step[] = [];
 
@@ -115,19 +219,61 @@ export function buildPlan(a: Answers): Step[] {
       todo: [
         "Sänk i sovrum och rum som sällan används, och använd nattsänkning.",
         "Byter du element – välj uppkopplade element som kan styras efter schema och elpris.",
-        has("luftluft")
-          ? "Låt luft-luft-värmepumpen ta grundvärmen och elementen bara topparna."
-          : "Fundera på en luft-luft-värmepump som grundvärme – den ger flera gånger mer värme per kWh än ett element.",
+        ...(has("luftluft") ? ["Låt luft-luft-värmepumpen ta grundvärmen och elementen bara topparna."] : []),
       ],
+      estimate: oneDegree,
       links: [
         g("adax-wifi-element", "Adax WiFi-element"),
         t("adax-neo-wifi", "Testat hemma: Adax Neo WiFi"),
-        v("/kalkylator", "Räkna på sänkt temperatur"),
+        g("nattsankning-lonar-det-sig", "Lönar sig nattsänkning?"),
       ],
     });
+    if (!has("luftluft")) {
+      steps.push({
+        id: "skaffa-luftluft",
+        priority: 45,
+        investment: true,
+        theme: "Använd mindre",
+        title: "Komplettera elementen med en luft-luft-värmepump",
+        why: "Energimyndigheten kallar luft-luft-värmepumpen ett av få enkla alternativ för hus med direktverkande el. Den tar grundvärmen och elementen hjälper till när det är som kallast. Varmvattnet påverkas inte, och i norra Sverige är den mindre effektiv.",
+        todo: [
+          "Planera för en innedel centralt i huset, så att värmen kan spridas.",
+          "Jämför effektiviteten för nordiskt klimat på energimärkningen.",
+          "Ta in flera offerter och fråga hur mycket pumpen beräknas ge i just ditt hus.",
+        ],
+        links: [g("luft-luft-varmepump-pa-vintern", "Luft-luft-värmepump på vintern"), p("varmepumpsstyrning", "Styrning för luft-luft-värmepumpen")],
+        estimate: estimate(
+          heat * ASSUME.airAirShare[0] * a.price,
+          heat * ASSUME.airAirShare[1] * a.price,
+          `30–50 procent av cirka ${fmt(heat)} kWh uppvärmning, enligt värmepumpstillverkaren CTC.`
+        ),
+      });
+    }
   }
 
   if (a.heating === "elpanna") {
+    steps.push({
+      id: "byt-elpanna",
+      priority: 48,
+      investment: true,
+      theme: "Använd mindre",
+      title: "Byt elpannan mot en värmepump",
+      why: "Det här är den åtgärd som kan sänka elräkningen mest i ett hus med elpanna. Pannan ger ungefär en kWh värme per kWh el, medan en värmepump hämtar det mesta av värmen ur berget, marken eller luften. Du har redan rören och elementen som behövs.",
+      todo: [
+        "Ta reda på hur mycket el pannan drar, gärna från en vintermånad och en sommarmånad.",
+        "Ta in offerter på både bergvärme och luft-vatten, och fråga hur stor del av värmen pumpen klarar utan tillsats.",
+        "Bergvärme ska anmälas till kommunen innan borrningen bokas.",
+      ],
+      links: [
+        g("byta-elpanna-mot-varmepump", "Byta elpanna mot värmepump"),
+        g("bergvarme-eller-luft-vatten", "Bergvärme eller luft-vatten?"),
+      ],
+      estimate: estimate(
+        heatAndWater * (1 - 1 / ASSUME.heatPumpFactor[0]) * a.price,
+        heatAndWater * (1 - 1 / ASSUME.heatPumpFactor[1]) * a.price,
+        `Cirka ${fmt(heatAndWater)} kWh till värme och varmvatten, med en pump som ger 2,5–3,5 kWh värme per kWh el över året.`
+      ),
+    });
     steps.push({
       id: "elpanna",
       priority: 90,
@@ -143,12 +289,42 @@ export function buildPlan(a: Answers): Step[] {
         g("smarta-elementtermostater", "Smarta elementtermostater"),
         p("elementtermostater", "Elementtermostater"),
         p("smarta-relaer", "Smarta reläer för elcentralen"),
-        v("/kalkylator", "Räkna på sänkt temperatur"),
       ],
+      estimate: oneDegree,
     });
   }
 
   if (waterPump) {
+    steps.push({
+      id: "varmekurva",
+      priority: 92,
+      theme: "Använd mindre",
+      title: "Ställ in värmekurvan rätt",
+      why: "Värmekurvan bestämmer hur varmt vatten pumpen skickar ut när det blir kallare. Är den för hög blir huset varmare än det behöver. Enligt Energimyndigheten ger varje grad lägre inomhustemperatur ungefär fem procent mindre energi till uppvärmningen.",
+      todo: [
+        "Öppna termostaterna i de rum där du vill ha full värme.",
+        "Ändra ett steg i taget och vänta minst ett dygn mellan ändringarna.",
+        "Håll koll på hur ofta elpatronen går.",
+      ],
+      links:
+        a.heating === "luftvatten"
+          ? [
+              g("stall-in-varmekurvan-daikin-altherma", "Värmekurvan på Daikin Altherma"),
+              g("stall-in-varmekurvan-panasonic-aquarea", "Värmekurvan på Panasonic Aquarea"),
+              g("stall-in-varmekurvan-nibe", "Värmekurvan på NIBE"),
+              g("avfrostning-varmepump", "Avfrostning – vad är normalt?"),
+            ]
+          : a.heating === "franluft"
+            ? [g("nibe-s735-f750-installningar", "Inställningar på NIBE S735 och F750"), g("elpatron-gar-hela-tiden", "Elpatronen går hela tiden")]
+            : [
+                g("stall-in-varmekurvan-nibe", "Värmekurvan på NIBE"),
+                g("stall-in-varmekurvan-thermia", "Thermia"),
+                g("stall-in-varmekurvan-ivt", "IVT"),
+                g("stall-in-varmekurvan-ctc", "CTC"),
+                g("elpatron-gar-hela-tiden", "Elpatronen går hela tiden"),
+              ],
+      estimate: oneDegree,
+    });
     steps.push({
       id: "varmepump",
       priority: 90,
@@ -157,12 +333,11 @@ export function buildPlan(a: Answers): Step[] {
       why: "Huset är ett värmelager som håller värmen i timmar. Värmepumpen kan värma lite extra när elen är billig och vila när den är dyr – via pumpens egen funktion, elbolaget eller en fristående styrning.",
       todo: [
         "Kontrollera om din pump har inbyggd prisstyrning, till exempel NIBE:s Smart Price Adaption.",
-        "Justera värmekurvan innan du sänker temperaturen – det är där grundinställningen sitter.",
+        "Ställ in värmekurvan först – prisstyrning rättar inte till en kurva som ger för mycket värme.",
         "Välj en styrning, inte två som motarbetar varandra.",
       ],
       links: [
         g("styr-bergvarmepumpen-efter-elpriset", "Styr värmepumpen efter elpriset"),
-        g("stall-in-varmekurvan-nibe", "Ställ in värmekurvan"),
         g("smarta-elementtermostater", "Smarta elementtermostater för enskilda rum"),
       ],
     });
@@ -203,7 +378,11 @@ export function buildPlan(a: Answers): Step[] {
         "Titta på din förbrukning per timme i elhandlarens app.",
         "Jämför vad kvartspris hade kostat med ditt nuvarande avtal.",
       ],
-      links: [g("kvartspris", "Kvartspris – när lönar det sig?"), g("sa-fungerar-tibber", "Så fungerar Tibber")],
+      links: [
+        v("/lonar-sig-kvartspris", "Räkna ut om kvartspris lönar sig"),
+        v("/elavtal", "Jämför elavtal med kvartspris"),
+        g("kvartspris", "Kvartspris – när lönar det sig?"),
+      ],
     });
   }
 
@@ -223,7 +402,26 @@ export function buildPlan(a: Answers): Step[] {
         p("smarta-relaer", "Smarta reläer"),
         t("plejd-golvtermostat-och-rela", "Testat hemma: Plejd-relä på beredaren"),
       ],
+      estimate: shift(ASSUME.waterKwh, spread.water, "att värma direkt efter morgon- och kvällsduscharna"),
     });
+    // Med elpanna eller vattenburen värmepump ingår varmvattnet i stället i den åtgärden.
+    if (!waterPump && a.heating !== "elpanna") {
+      steps.push({
+        id: "varmepumpsberedare",
+        priority: 35,
+        investment: true,
+        theme: "Använd mindre",
+        title: "Byt till en varmvattenberedare med värmepump",
+        why: "En värmepumpsberedare hämtar en del av värmen ur luften i rummet där den står. Den lönar sig bäst när den gamla beredaren ändå ska bytas och det finns ett utrymme som inte behöver vara varmt.",
+        todo: ["Kontrollera att rummet är stort nog och håller den temperatur tillverkaren kräver.", "Räkna av värmen om den tas från ett uppvärmt rum."],
+        links: [g("varmepumpsberedare-lonar-det-sig", "Värmepumpsberedare – lönar det sig?")],
+        estimate: estimate(
+          ASSUME.waterKwh * (1 - 1 / ASSUME.waterPumpFactor[0]) * a.price,
+          ASSUME.waterKwh * (1 - 1 / ASSUME.waterPumpFactor[1]) * a.price,
+          "3 000 kWh varmvatten om året och 2–3 kWh värme per kWh el. Lägre om luften tas från ett uppvärmt rum."
+        ),
+      });
+    }
   }
 
   if (has("elbil")) {
@@ -238,11 +436,16 @@ export function buildPlan(a: Answers): Step[] {
         "Ladda med lägre effekt under fler timmar om ditt nätbolag har effektavgift.",
       ],
       links: [
-        g("smart-laddning-elbil-tibber", "Smart laddning av elbilen"),
+        uses("tibber")
+          ? g("smart-laddning-elbil-tibber", "Smart laddning med Tibber")
+          : g("ladda-elbilen-smart-utan-tibber", "Smart laddning utan Tibber"),
+        g("valj-laddbox", "Välj rätt laddbox"),
+        g("lastbalansering-och-effektvakt", "Lastbalansering"),
         v("/elpris", "Billigaste laddtiden i dag och i morgon"),
         g("effektavgift", "Har ditt nätbolag effektavgift?"),
         ...(uses("tibber") ? [g("tibber-grid-rewards", "Tibber Grid Rewards")] : []),
       ],
+      estimate: shift(ASSUME.evKwh, spread.ev, "att börja ladda klockan 17"),
     });
   }
 
@@ -254,7 +457,7 @@ export function buildPlan(a: Answers): Step[] {
       title: "Sänk spabadets elkostnad",
       why: "Ett spabad som står varmt året runt drar mycket el. Med schemalagd värme och lägre temperatur under dyra timmar går det att få ner kostnaden utan att badet blir kallt när du vill bada.",
       todo: ["Sänk temperaturen när badet inte används.", "Värm under billiga timmar – eller med solel på sommaren."],
-      links: [g("controlmyspa-spabad", "Styr spabadet med ControlMySpa"), t("controlmyspa", "Testat hemma: ControlMySpa")],
+      links: [g("spabad-elkostnad", "Så mycket el drar ett spabad"), g("controlmyspa-spabad", "Styr spabadet med ControlMySpa"), t("controlmyspa", "Testat hemma: ControlMySpa")],
     });
   }
 
@@ -291,15 +494,23 @@ export function buildPlan(a: Answers): Step[] {
     });
   }
 
-  if (old && a.heating !== "fjarrvarme" && a.heating !== "annat") {
+  if (old) {
     steps.push({
       id: "aldre-hus",
-      priority: 55,
+      priority: 40,
+      investment: true,
       theme: "Använd mindre",
-      title: "Ett äldre hus – börja med temperaturen",
-      why: "Hus från 70-talet och tidigare är byggda före de skärpta energikraven efter oljekrisen och har ofta mindre isolering än dagens hus. Värmen är därför en extra stor del av elräkningen, och varje grad lägre ger mer.",
-      todo: ["Sänk en grad i taget och se hur det känns.", "Täta drag runt fönster och dörrar – det är billigt och märks direkt."],
-      links: [v("/kalkylator", "Räkna på sänkt temperatur")],
+      title: "Täta och isolera det äldre huset",
+      why: "Hus från 70-talet och tidigare är byggda före de skärpta energikraven efter oljekrisen och har ofta mindre isolering än dagens hus. Ju mindre värme som läcker ut, desto mindre behöver du köpa. Vad det ger beror på hur huset ser ut i dag, så här visar vi ingen summa.",
+      todo: [
+        "Börja med att täta drag runt fönster och dörrar – det är billigt och märks direkt.",
+        "Be kommunens energi- och klimatrådgivare om hjälp att välja åtgärd.",
+        "Räkna på fönster när de ändå behöver bytas eller renoveras.",
+      ],
+      links: [
+        g("tata-fonster-och-dorrar-mot-drag", "Täta fönster och dörrar"),
+        g("byta-fonster-lonar-det-sig", "Byta fönster – lönar det sig?"),
+      ],
     });
   }
 
@@ -338,6 +549,9 @@ export function toQuery(a: Answers): string {
   if (a.extras.length) q.set("har", a.extras.join(","));
   if (a.contract) q.set("avtal", a.contract);
   if (a.systems.length) q.set("system", a.systems.join(","));
+  if (a.usage !== null) q.set("kwh", String(a.usage));
+  if (a.area !== EMPTY.area) q.set("omr", a.area);
+  if (a.price !== EMPTY.price) q.set("pris", String(a.price));
   return q.toString();
 }
 
@@ -347,11 +561,24 @@ export function fromQuery(search: string): Answers {
     (list.some((x) => x.id === v) ? v : "") as Id<T> | "";
   const many = <T extends readonly { id: string }[]>(list: T, v: string | null) =>
     (v ?? "").split(",").filter((x) => list.some((y) => y.id === x)) as Id<T>[];
+  const number = (v: string | null, [min, max]: readonly [number, number]) => {
+    const n = v ? Number(v) : NaN;
+    return Number.isFinite(n) ? Math.min(max, Math.max(min, n)) : null;
+  };
   return {
     age: pick(AGES, q.get("bygg")),
     heating: pick(HEATING, q.get("varme")),
     extras: many(EXTRAS, q.get("har")),
     contract: pick(CONTRACTS, q.get("avtal")),
     systems: many(SYSTEMS, q.get("system")),
+    usage: number(q.get("kwh"), LIMITS.usage),
+    area: pick(AREA_OPTIONS, q.get("omr")) || EMPTY.area,
+    price: number(q.get("pris"), LIMITS.price) ?? EMPTY.price,
   };
 }
+
+/** Länk till planen med några svar redan ifyllda. */
+export const planHref = (a: Partial<Answers>) => {
+  const q = toQuery({ ...EMPTY, ...a });
+  return q ? `/ditt-hus?${q}` : "/ditt-hus";
+};
