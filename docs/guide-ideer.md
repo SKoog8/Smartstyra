@@ -34,7 +34,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Motorvärmare: styr den smart och spara el – motorvarmare-styr-smart
 - [x] Gammal frysbox eller kyl – lönar det sig att byta? – byta-gammal-frys-eller-kyl
 - [x] Standby-förbrukning: så mycket drar apparaterna när de är avstängda – standby-forbrukning
-- [ ] Torktumlare: värmepumpstorktumlare jämfört med kondens
+- [x] Torktumlare: värmepumpstorktumlare jämfört med kondens – torktumlare-varmepump-eller-kondens
 - [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4
 - [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
 - [ ] Energideklaration: vad den säger om ditt hus och vad du kan göra

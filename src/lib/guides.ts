@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "torktumlare-varmepump-eller-kondens",
+    art: "matare",
+    related: ["vad-kostar-en-dusch-och-en-tvatt", "vad-drar-mest-el-hemma", "byta-gammal-frys-eller-kyl"],
+    title: "Torktumlare: värmepump eller kondens – vad drar minst el?",
+    seoTitle: "Värmepumpstorktumlare eller kondens?",
+    description:
+      "En värmepumpstorktumlare drar runt 1 kWh per torkning, en kondenstumlare 2,7 kWh. Så räknar du på bytet, läser energimärkningen och torkar billigare.",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    minutes: 6,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "standby-forbrukning",
     art: "effekt",
     related: ["mat-din-elforbrukning", "vad-drar-mest-el-hemma", "normal-elforbrukning-villa"],
