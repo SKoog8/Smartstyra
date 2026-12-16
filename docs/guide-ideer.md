@@ -37,7 +37,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Torktumlare: värmepumpstorktumlare jämfört med kondens – torktumlare-varmepump-eller-kondens
 - [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4
 - [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
-- [ ] Energideklaration: vad den säger om ditt hus och vad du kan göra
+- [x] Energideklaration: vad den säger om ditt hus och vad du kan göra – energideklaration-villa
 - [ ] Tilläggsisolera vinden: när lönar det sig?
 - [ ] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust
 - [ ] Ventilation och värmeåtervinning (FTX) i villa

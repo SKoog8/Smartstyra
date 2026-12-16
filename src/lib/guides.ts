@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "energideklaration-villa",
+    art: "hus",
+    related: ["normal-elforbrukning-villa", "varfor-ar-elrakningen-sa-hog", "tata-fonster-och-dorrar-mot-drag"],
+    title: "Energideklaration: vad den säger om ditt hus och vad du kan göra",
+    seoTitle: "Energideklaration för villa – så läser du den",
+    description:
+      "Energideklarationen visar husets energiklass, förbrukning och förslag på åtgärder. Så läser du den, jämför med elräkningen och vet när du måste ha en.",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    minutes: 7,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "torktumlare-varmepump-eller-kondens",
     art: "matare",
     related: ["vad-kostar-en-dusch-och-en-tvatt", "vad-drar-mest-el-hemma", "byta-gammal-frys-eller-kyl"],
