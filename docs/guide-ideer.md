@@ -38,7 +38,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Elområde SE1–SE4: varför elpriset skiljer sig i Sverige – elomraden-se1-se4
 - [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
 - [x] Energideklaration: vad den säger om ditt hus och vad du kan göra – energideklaration-villa
-- [ ] Tilläggsisolera vinden: när lönar det sig?
+- [x] Tilläggsisolera vinden: när lönar det sig? – tillaggsisolera-vinden
 - [ ] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust
 - [ ] Ventilation och värmeåtervinning (FTX) i villa
 - [ ] Frånluftsvärmepump: så får du ut mest av den

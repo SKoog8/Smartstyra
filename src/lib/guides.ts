@@ -28,6 +28,19 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "tillaggsisolera-vinden",
+    art: "hus",
+    related: ["energideklaration-villa", "tata-fonster-och-dorrar-mot-drag", "byta-fonster-lonar-det-sig"],
+    title: "Tilläggsisolera vinden: när lönar det sig?",
+    description:
+      "Är vindsisoleringen tunnare än 20 cm kan mer isolering minska värmebehovet med tusentals kWh. Så mäter du, räknar på vinsten, undviker fukt och får rotavdrag.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    minutes: 7,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
     slug: "energideklaration-villa",
     art: "hus",
     related: ["normal-elforbrukning-villa", "varfor-ar-elrakningen-sa-hog", "tata-fonster-och-dorrar-mot-drag"],
