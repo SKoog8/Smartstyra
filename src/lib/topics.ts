@@ -113,6 +113,7 @@ export const TOPICS: Topic[] = [
       "motorvarmare-styr-smart",
       "uppkopplade-golvtermostater",
       "smart-styrning-hembatteri",
+      "fusionsolar-blir-energyorb",
     ],
     tests: ["home-assistant", "plejd-golvtermostat-och-rela", "controlmyspa"],
     categories: ["smarta-uttag", "smarta-relaer", "energimatare"],

@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "fusionsolar-blir-energyorb",
+    art: "app",
+    related: ["solceller-och-batteri-jamforelse", "smart-styrning-hembatteri", "sank-effektavgiften-tibber-hembatteri"],
+    title: "FusionSolar blir EnergyOrb Europe: det här gäller dig med Huawei-solceller",
+    seoTitle: "FusionSolar blir EnergyOrb – nya appen för Huawei",
+    description:
+      "Huawei lämnar över FusionSolar i Europa till Energy Orb och en ny app. Bytet är uppskjutet. Så påverkas din anläggning, dina data och dina integrationer.",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    minutes: 6,
+    tone: "sky",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "tillaggsisolera-vinden",
     art: "hus",
     related: ["energideklaration-villa", "tata-fonster-och-dorrar-mot-drag", "byta-fonster-lonar-det-sig"],
