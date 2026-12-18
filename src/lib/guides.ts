@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "ftx-ventilation-villa",
+    art: "hus",
+    related: ["tata-fonster-och-dorrar-mot-drag", "tillaggsisolera-vinden", "nibe-s735-f750-installningar"],
+    title: "FTX-ventilation i villa: när lönar sig värmeåtervinning?",
+    seoTitle: "FTX-ventilation i villa – lönar det sig?",
+    description:
+      "FTX tar tillbaka värmen ur ventilationsluften. Så räknar du på vinsten, ser om ditt hus passar, väljer aggregat och får bidrag och rotavdrag.",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    minutes: 6,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "fusionsolar-blir-energyorb",
     art: "app",
     related: ["solceller-och-batteri-jamforelse", "smart-styrning-hembatteri", "sank-effektavgiften-tibber-hembatteri"],

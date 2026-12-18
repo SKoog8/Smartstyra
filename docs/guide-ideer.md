@@ -39,8 +39,8 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Fast eller rörligt elpris – vilket passar en villa? – fast-eller-rorligt-elpris
 - [x] Energideklaration: vad den säger om ditt hus och vad du kan göra – energideklaration-villa
 - [x] Tilläggsisolera vinden: när lönar det sig? – tillaggsisolera-vinden
-- [ ] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust
-- [ ] Ventilation och värmeåtervinning (FTX) i villa
+- [x] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust – redan täckt av tata-fonster-och-dorrar-mot-drag
+- [x] Ventilation och värmeåtervinning (FTX) i villa – ftx-ventilation-villa
 - [ ] Frånluftsvärmepump: så får du ut mest av den
 - [ ] Ackumulatortank och elpatron: styr dem efter elpriset
 - [ ] Bastu och spa: så håller du nere elkostnaden
