@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-17",
+  "checkedAt": "2026-12-18",
   "note": "Påslag anges inklusive moms där bolaget anger det exklusive moms. Kontrollera alltid aktuellt pris hos bolaget innan du byter.",
   "providers": [
     {
@@ -17,25 +17,25 @@
         "elbil": "Smartladdning av elbilen",
         "varme": "Styr värmepumpar, termostater och element",
         "batteri": "Styr hembatteri",
-        "stodtjanster": "Grid Rewards – betalt när elbilen eller batteriet hjälper elnätet",
-        "matare": "Tibber Pulse"
+        "stodtjanster": "Grid Rewards – betalt när elbilen hjälper elnätet",
+        "matare": "Tibber Pulse (köps separat)"
       },
       "guide": "/guider/sa-fungerar-tibber"
     },
     {
       "id": "greenely",
       "name": "Greenely",
-      "url": "https://greenely.se/sv/smart-elavtal/",
+      "url": "https://www.greenely.com/elavtal",
       "monthlyFee": 69,
-      "markup": 0,
-      "markupNote": "Inget påslag, små avgifter för elcertifikat och miljömärkning tillkommer",
+      "markup": null,
+      "markupNote": "Inget fast påslag anges i prisuppdelningen, men elcertifikat, ursprungsgarantier, balansavgifter och omkostnader för inköp tillkommer",
       "variable": null,
       "binding": "Ingen",
       "campaign": "Fri månadsavgift i 18 månader för nya kunder",
       "features": {
         "elbil": "Smart elbilsladdning",
-        "varme": "",
-        "batteri": "",
+        "varme": "Värmestyrning",
+        "batteri": "Koppla in hembatteriet i det virtuella kraftverket",
         "stodtjanster": "Betalt för att balansera elnätet",
         "matare": "Realtidsmätare",
         "solel": "5 öre extra per kWh för såld solel i 12 månader"
@@ -47,7 +47,7 @@
       "url": "https://bixia.se/privat/elavtal/kvartspris",
       "monthlyFee": 59,
       "markup": 2,
-      "markupNote": "Enligt Bixia (det framgår inte om moms ingår), rörliga kostnader för inköp och förnybar el tillkommer",
+      "markupNote": "1,60 öre exkl. moms, rörliga kostnader för inköp och förnybar el tillkommer",
       "variable": null,
       "binding": "Ingen",
       "campaign": "",
@@ -56,7 +56,7 @@
         "varme": "",
         "batteri": "",
         "stodtjanster": "",
-        "matare": "Realtidsmätare med lastbalansering"
+        "matare": "Realtidsmätare med lastbalansering (698 kr)"
       }
     },
     {
@@ -66,15 +66,15 @@
       "monthlyFee": 55,
       "monthlyFeeNote": "Årsavgift 660 kr",
       "markup": 8.75,
-      "markupNote": "7 öre exkl. moms, rörliga kostnader för inköp tillkommer",
+      "markupNote": "7 öre exkl. moms. Rörliga kostnader för inköp tillkommer, 4,45 öre exkl. moms i november",
       "variable": null,
       "binding": "Ingen",
       "campaign": "",
       "features": {
-        "elbil": "",
+        "elbil": "Smartladdning",
         "varme": "",
-        "batteri": "",
-        "stodtjanster": "",
+        "batteri": "Nätverka Batteri",
+        "stodtjanster": "Nätverka Batteri – betalt för att hjälpa elnätet",
         "matare": ""
       }
     },
@@ -82,17 +82,18 @@
       "id": "eon",
       "name": "E.ON",
       "url": "https://www.eon.se/el/elpriser/kvartspris",
-      "monthlyFee": null,
+      "monthlyFee": 69,
       "markup": null,
       "binding": "Ingen",
-      "campaign": "",
+      "campaign": "Fri månadsavgift i 4 månader (till och med 31 december 2026)",
       "features": {
         "elbil": "Smartladdning",
         "varme": "Smart värmestyrning",
-        "batteri": "",
+        "batteri": "Styr hembatteriet efter elpriset",
         "stodtjanster": "",
         "matare": ""
-      }
+      },
+      "monthlyFeeNote": "Årsavgift 828 kr"
     },
     {
       "id": "fortum",
@@ -100,10 +101,10 @@
       "url": "https://www.fortum.com/se/el/teckna-elavtal/kvartspris",
       "monthlyFee": null,
       "markup": null,
-      "binding": "",
+      "binding": "Ingen",
       "campaign": "",
       "features": {
-        "elbil": "Smartladdning",
+        "elbil": "Smartladdning, 49 kr/mån extra",
         "varme": "",
         "batteri": "",
         "stodtjanster": "",

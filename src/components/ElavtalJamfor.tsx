@@ -82,8 +82,8 @@ export default function ElavtalJamfor() {
         </div>
         <p className="mt-4 text-sm text-ink/60">
           * Månadsavgift och fast påslag, inklusive moms, utan kampanjer. Rörliga kostnader för inköp (handel, balans,
-          elcertifikat) tillkommer hos alla, men bara Tibber anger dem i förväg: cirka {ore(PROVIDERS[0].variable ?? 0)}{" "}
-          öre/kWh inklusive moms. Elpriset, elnätet och energiskatten är desamma oavsett elbolag och ingår inte.
+          elcertifikat) tillkommer hos alla. Tibber anger dem till cirka {ore(PROVIDERS[0].variable ?? 0)} öre/kWh
+          inklusive moms. Elpriset, elnätet och energiskatten är desamma oavsett elbolag och ingår inte.
         </p>
         {unpriced.length > 0 && (
           <p className="mt-2 text-sm text-ink/60">
