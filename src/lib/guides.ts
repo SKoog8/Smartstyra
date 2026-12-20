@@ -28,6 +28,62 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "natavgift-solceller-2027",
+    art: "sol",
+    related: ["inmatningsavgift-natbolag-2027", "salja-solel-2027", "anvand-solelen-sjalv"],
+    title: "Nätavgift för solceller 2027: undantaget för såld el försvinner 1 januari",
+    seoTitle: "Nätavgift solceller 2027 – vad ändras 1 januari?",
+    description:
+      "Från 1 januari 2027 får nätbolaget ta betalt när dina solceller matar in el. Vem som berörs, vad det kan kosta och vad Vattenfall, Ellevio och E.ON tar.",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    minutes: 6,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "inmatningsavgift-natbolag-2027",
+    art: "natet",
+    related: ["natavgift-solceller-2027", "salja-solel-2027", "effektavgift-natbolag"],
+    title: "Inmatningsavgift 2027: vad tar Vattenfall, Ellevio och E.ON för din solel?",
+    seoTitle: "Inmatningsavgift 2027: Vattenfall, Ellevio, E.ON",
+    description:
+      "Vi har läst nätbolagens prislistor för 2027. Så mycket tar och betalar Vattenfall, Ellevio och E.ON när dina solceller matar in el, och så kollar du ditt bolag.",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    minutes: 5,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "salja-solel-2027",
+    art: "pris",
+    related: ["anvand-solelen-sjalv", "natavgift-solceller-2027", "solceller-och-batteri"],
+    title: "Sälja solel 2027: så mycket får du betalt för överskottet",
+    seoTitle: "Sälja solel 2027 – vad får du betalt?",
+    description:
+      "Utan 60-öringen och med nya regler för nätavgiften är såld solel värd mindre. Så räknar du ut vad överskottet ger 2027, och vad det är värt att använda själv.",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    minutes: 6,
+    tone: "clay",
+    theme: "Flytta i tid",
+  },
+  {
+    slug: "anvand-solelen-sjalv",
+    art: "batteri",
+    related: ["salja-solel-2027", "smart-styrning-hembatteri", "styr-varmvattenberedaren-med-shelly"],
+    title: "Använd solelen själv: fem sätt att sälja mindre och spara mer",
+    seoTitle: "Använd solelen själv – fem sätt att spara mer",
+    description:
+      "En kWh du använder själv är värd ungefär dubbelt så mycket som en du säljer. Fem sätt att flytta förbrukningen till soltimmarna, från tvätten till batteriet.",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    minutes: 6,
+    tone: "sky",
+    theme: "Flytta i tid",
+  },
+  {
     slug: "ftx-ventilation-villa",
     art: "hus",
     related: ["tata-fonster-och-dorrar-mot-drag", "tillaggsisolera-vinden", "nibe-s735-f750-installningar"],

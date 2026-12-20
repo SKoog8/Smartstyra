@@ -17,6 +17,8 @@ export default function Page() {
         Kalkylen för solceller har ändrats. Skattereduktionen på 60 öre för såld solel är borta sedan 1 januari 2026,
         och det gröna avdraget för själva solcellerna är lägre än tidigare. Det gör det mindre lönsamt att sälja
         överskottet – och mer värt att använda solelen själv.
+        Från 1 januari 2027 får nätbolaget dessutom ta betalt för inmatningen, se{" "}
+        <Link href="/guider/natavgift-solceller-2027">nätavgift för solceller 2027</Link>.
       </p>
 
       <h2>Det här gäller 2026</h2>
