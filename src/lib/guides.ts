@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "ackumulatortank-elpatron-elpris",
+    art: "beredare",
+    related: ["styr-varmvattenberedaren-med-kontaktor", "vedeldning-vad-kostar-det", "elpatron-gar-hela-tiden"],
+    title: "Ackumulatortank och elpatron: så styr du dem efter elpriset",
+    seoTitle: "Ackumulatortank och elpatron – styr efter elpriset",
+    description:
+      "Så mycket värme rymmer ackumulatortanken, så styr du elpatronen till billiga timmar med kontaktor och relä – och tänk på legionella och värmeförluster.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    minutes: 7,
+    tone: "butter",
+    theme: "Flytta i tid",
+  },
+  {
     slug: "natavgift-solceller-2027",
     art: "sol",
     related: ["inmatningsavgift-natbolag-2027", "salja-solel-2027", "anvand-solelen-sjalv"],

@@ -47,6 +47,7 @@ export const TOPICS: Topic[] = [
       "stall-in-varmekurvan-panasonic-aquarea",
       "nibe-s735-f750-installningar",
       "elpatron-gar-hela-tiden",
+      "ackumulatortank-elpatron-elpris",
       "avfrostning-varmepump",
       "rengora-luftvarmepump",
       "installningar-luftvarmepump-mitsubishi-panasonic-daikin",

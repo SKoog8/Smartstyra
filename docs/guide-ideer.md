@@ -41,8 +41,8 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Tilläggsisolera vinden: när lönar det sig? – tillaggsisolera-vinden
 - [x] Täta fönster och dörrar: enkla åtgärder mot drag och värmeförlust – redan täckt av tata-fonster-och-dorrar-mot-drag
 - [x] Ventilation och värmeåtervinning (FTX) i villa – ftx-ventilation-villa
-- [ ] Frånluftsvärmepump: så får du ut mest av den
-- [ ] Ackumulatortank och elpatron: styr dem efter elpriset
+- [x] Frånluftsvärmepump: så får du ut mest av den – redan täckt av nibe-s735-f750-installningar
+- [x] Ackumulatortank och elpatron: styr dem efter elpriset – ackumulatortank-elpatron-elpris
 - [ ] Bastu och spa: så håller du nere elkostnaden
 - [ ] Poolpump och poolvärme: styr efter elpriset och solen
 - [ ] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet
