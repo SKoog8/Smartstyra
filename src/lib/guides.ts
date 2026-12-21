@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "smarta-vattenmatare",
+    art: "matare",
+    related: ["home-assistant-for-elstyrning", "vad-kostar-en-dusch-och-en-tvatt", "mat-din-elforbrukning"],
+    title: "Smarta vattenmätare: Quandify, HomeWizard och kommunens digitala mätare",
+    seoTitle: "Smarta vattenmätare – jämförelse för villan",
+    description:
+      "Läckagelarm på röret, en läsare på den gamla mätaren eller kommunens fjärravlästa mätare. Så skiljer sig Quandify, HomeWizard och de digitala VA-mätarna åt.",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    minutes: 6,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "ackumulatortank-elpatron-elpris",
     art: "beredare",
     related: ["styr-varmvattenberedaren-med-kontaktor", "vedeldning-vad-kostar-det", "elpatron-gar-hela-tiden"],
