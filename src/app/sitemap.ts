@@ -6,6 +6,7 @@ import { TESTS } from "@/lib/tests";
 import { TOPICS } from "@/lib/topics";
 import { AREAS, areaPath } from "@/lib/elpris";
 import elavtal from "../../data/elavtal.json";
+import solBatteri from "../../data/sol-batteri-laddbox.json";
 
 // Senaste ändringsdatum för sidor som inte har ett eget datum i data. Uppdatera när sidan ändras.
 const PAGE_UPDATED = {
@@ -63,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...AREAS.map((a) => ({ url: `${SITE_URL}${areaPath(a.id)}`, lastModified: today, changeFrequency: "daily" as const, priority: 0.8 })),
     { url: `${SITE_URL}/ditt-hus`, lastModified: PAGE_UPDATED.dittHus, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/elavtal`, lastModified: elavtal.checkedAt, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/solceller-batteri-laddbox`, lastModified: solBatteri.checkedAt, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/lonar-sig-kvartspris`, lastModified: PAGE_UPDATED.kvartsKalkyl, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/kalkylator`, lastModified: PAGE_UPDATED.kalkylator, changeFrequency: "yearly", priority: 0.6 },
     { url: `${SITE_URL}/om`, lastModified: PAGE_UPDATED.om, changeFrequency: "yearly", priority: 0.3 },

@@ -8,6 +8,7 @@ const NAV = [
   ["/produkter", "Produkter"],
   ["/tester", "Tester"],
   ["/elavtal", "Elavtal"],
+  ["/solceller-batteri-laddbox", "Solceller, batteri och laddbox"],
   ["/lonar-sig-kvartspris", "Räkna kvartspris"],
   ["/om", "Om oss"],
 ];
@@ -20,7 +21,7 @@ export default function Header() {
         <Link href="/" aria-label="Smartstyra – till startsidan" className="self-start lg:self-auto">
           <Logo />
         </Link>
-        <nav className="flex flex-wrap items-center gap-x-5 xl:gap-x-6 gap-y-2 text-[0.95rem] font-medium">
+        <nav className="flex flex-wrap items-center gap-x-5 lg:gap-x-4 xl:gap-x-6 gap-y-2 text-[0.95rem] font-medium">
           {NAV.map(([href, label]) => (
             <Link key={href} href={href} className="font-semibold text-ink/80 hover:text-leaf transition-colors">
               {label}

@@ -1,0 +1,319 @@
+{
+  "checkedAt": "2026-12-21",
+  "categories": [
+    {
+      "id": "solpaneler",
+      "name": "Solpaneler",
+      "intro": "Fyra vanliga paneler för svenska villatak, jämförda med tillverkarnas datablad. Effekt och verkningsgrad gäller den starkaste varianten i serien.",
+      "guide": { "href": "/guider/solceller-och-batteri", "label": "Lönar sig solceller 2026?" },
+      "columns": [
+        ["effekt", "Effekt per panel"],
+        ["verkningsgrad", "Max verkningsgrad"],
+        ["teknik", "Celltyp"],
+        ["glas", "Glas-glas"],
+        ["produktgaranti", "Produktgaranti"],
+        ["effektgaranti", "Effekt kvar efter 30 år"],
+        ["temp", "Effektförlust per grad"],
+        ["vikt", "Vikt"]
+      ],
+      "filters": [
+        ["glasglas", "Bara glas-glas"],
+        ["garanti25", "Minst 25 års produktgaranti"]
+      ],
+      "sorts": [
+        ["verkningsgradNum", "Högst verkningsgrad"],
+        ["effektgarantiNum", "Mest effekt kvar efter 30 år"]
+      ],
+      "items": [
+        {
+          "id": "aiko-neostar-54",
+          "name": "AIKO Neostar 54",
+          "model": "A-MCE54Dw",
+          "source": "https://aikosolar.com/wp-content/uploads/2026/06/G4-54Dw-1762_AIKO-A-MCE54Dw_480-505W1762%C3%971134%C3%9730_202605_V5.1_EN.pdf",
+          "values": {
+            "effekt": "480–505 W",
+            "verkningsgrad": "25,3 %",
+            "teknik": "N-typ, bakre kontakt (ABC)",
+            "glas": "Ja",
+            "produktgaranti": "Kan förlängas till 25 år",
+            "effektgaranti": "88,85 %",
+            "temp": "−0,26 %/°C",
+            "vikt": "24,2 kg"
+          },
+          "flags": { "glasglas": true, "garanti25": false },
+          "num": { "verkningsgradNum": 25.3, "effektgarantiNum": 88.85 },
+          "bestFor": "Litet tak där du vill få ut mest effekt per kvadratmeter."
+        },
+        {
+          "id": "longi-hi-mo-x10",
+          "name": "LONGi Hi-MO X10 Explorer",
+          "model": "LR7-54HVH",
+          "source": "https://aurinkosahkotukku.fi/wp-content/uploads/2025/03/LONGI-HI-MO-X10.pdf",
+          "values": {
+            "effekt": "475–490 W",
+            "verkningsgrad": "24,0 %",
+            "teknik": "N-typ, bakre kontakt (BC)",
+            "glas": "Nej, enkelglas",
+            "produktgaranti": "15 år",
+            "effektgaranti": "88,85 %",
+            "temp": "−0,26 %/°C",
+            "vikt": "21,6 kg"
+          },
+          "flags": { "glasglas": false, "garanti25": false },
+          "num": { "verkningsgradNum": 24.0, "effektgarantiNum": 88.85 },
+          "bestFor": "Hög verkningsgrad och låg vikt, om taket inte tål tunga paneler."
+        },
+        {
+          "id": "trina-vertex-s-plus",
+          "name": "Trina Vertex S+",
+          "model": "TSM-NEG9R.28",
+          "source": "https://www-cdn.trinasolar.com/wwwstorage/sites/7/eu-260224-datasheet-vertex-s-neg9r.28-en-2026-a-web-260224-datasheet-vertex-s-neg9r.28-en-2026-a-web.pdf",
+          "values": {
+            "effekt": "450–475 W",
+            "verkningsgrad": "23,8 %",
+            "teknik": "N-typ, TOPCon",
+            "glas": "Ja",
+            "produktgaranti": "Upp till 25 år",
+            "effektgaranti": "87,4 %",
+            "temp": "−0,29 %/°C",
+            "vikt": "21,0 kg"
+          },
+          "flags": { "glasglas": true, "garanti25": true },
+          "num": { "verkningsgradNum": 23.8, "effektgarantiNum": 87.4 },
+          "bestFor": "Lång produktgaranti och glas-glas till ett lägre pris per watt."
+        },
+        {
+          "id": "qcells-q-tron-blk",
+          "name": "Qcells Q.TRON BLK",
+          "model": "S-G3R.12+/BFG",
+          "source": "https://www.vicoexport.com/wp-content/uploads/2026/03/Qcells_Data_sheet_Q.TRON_BLK_S-G3R.12-BFG_435-450_2025-08_Rev04_EN-440w.pdf",
+          "values": {
+            "effekt": "435–450 W",
+            "verkningsgrad": "22,5 %",
+            "teknik": "N-typ (Q.ANTUM NEO)",
+            "glas": "Ja",
+            "produktgaranti": "25 år",
+            "effektgaranti": "88,93 %",
+            "temp": "−0,28 %/°C",
+            "vikt": "20,9 kg"
+          },
+          "flags": { "glasglas": true, "garanti25": true },
+          "num": { "verkningsgradNum": 22.5, "effektgarantiNum": 88.93 },
+          "bestFor": "Helsvart glas-glas-panel med 25 års produktgaranti och lägst vikt."
+        }
+      ],
+      "note": "Garantierna gäller enligt tillverkarens villkor, och produktgarantin kan vara kortare om panelen köps av en installatör som inte är certifierad. Fråga vem som ansvarar för garantin i Sverige."
+    },
+    {
+      "id": "hembatterier",
+      "name": "Hembatterier",
+      "intro": "Fem vanliga system med batteri och hybridväxelriktare. Batteriet går oftast bara att använda med samma tillverkares växelriktare, så du väljer i praktiken system.",
+      "guide": { "href": "/guider/solceller-och-batteri-jamforelse", "label": "Jämförelsen av solcellssystemen" },
+      "columns": [
+        ["kapacitet", "Kapacitet"],
+        ["moduler", "Byggs ut med"],
+        ["kemi", "Kemi"],
+        ["reserv", "Reservkraft vid strömavbrott"],
+        ["garanti", "Batterigaranti"],
+        ["tibber", "Tibber"]
+      ],
+      "filters": [
+        ["lfp", "Bara LFP-batterier"],
+        ["tibber", "Kan styras av Tibber"]
+      ],
+      "sorts": [],
+      "items": [
+        {
+          "id": "huawei-luna2000",
+          "name": "Huawei LUNA2000-S1",
+          "model": "med SUN2000-MAP0",
+          "source": "https://solar.huawei.com/en/products/luna2000-7-14-21-s1/",
+          "values": {
+            "kapacitet": "5–21 kWh per växelriktare",
+            "moduler": "Moduler om 5 eller 7 kWh",
+            "kemi": "LFP",
+            "reserv": "Med tillbehöret SmartGuard",
+            "garanti": "Upp till 15 år enligt Huawei",
+            "tibber": "Ja, direkt"
+          },
+          "flags": { "lfp": true, "tibber": true },
+          "bestFor": "Vanligt i Sverige, med inbyggd peak shaving och direkt koppling till Tibber."
+        },
+        {
+          "id": "sungrow-sbr",
+          "name": "Sungrow SBR",
+          "model": "med SH-T",
+          "source": "https://www.sungrowpower.com/en/products/Residential-Energy-Storage-System/B-SBR064-096-128-160-192-224-256",
+          "values": {
+            "kapacitet": "6,4–25,6 kWh",
+            "moduler": "Moduler om 3,2 kWh",
+            "kemi": "LFP",
+            "reserv": "Inbyggd växling till ödrift",
+            "garanti": "Se Sungrows villkor",
+            "tibber": "I beta"
+          },
+          "flags": { "lfp": true, "tibber": false },
+          "bestFor": "Batteri som byggs ut i små steg, och reservkraft utan tillbehör."
+        },
+        {
+          "id": "ferroamp-eso",
+          "name": "Ferroamp ESO",
+          "model": "med EnergyHub",
+          "source": "https://ferroamp.com/produkter/batteri/",
+          "values": {
+            "kapacitet": "10–30 kWh för villa",
+            "moduler": "Batteri via optimeraren ESO",
+            "kemi": "LFP",
+            "reserv": "Separat reservkraftprodukt",
+            "garanti": "5–10 år beroende på batteri",
+            "tibber": "–"
+          },
+          "flags": { "lfp": true, "tibber": false },
+          "bestFor": "Svenskt system som balanserar faserna och kan kapa effekttoppar."
+        },
+        {
+          "id": "solaredge-home-battery",
+          "name": "SolarEdge Home Battery 48V",
+          "model": "med Home Hub",
+          "source": "https://knowledge-center.solaredge.com/sites/kc/files/solarEdge-home-battery-48v-brochure_swe.pdf",
+          "values": {
+            "kapacitet": "Se datablad",
+            "moduler": "Moduler om cirka 4,6 kWh",
+            "kemi": "Se datablad",
+            "reserv": "I Home Hub med backup",
+            "garanti": "10 år, kräver uppkoppling",
+            "tibber": "Ja, direkt"
+          },
+          "flags": { "lfp": false, "tibber": true },
+          "bestFor": "Tak med skugga, eftersom varje panel får en egen optimerare."
+        },
+        {
+          "id": "tesla-powerwall-3",
+          "name": "Tesla Powerwall 3",
+          "model": "inbyggd växelriktare",
+          "source": "https://www.tesla.com/sv_SE/powerwall/design",
+          "values": {
+            "kapacitet": "13,5 kWh per enhet",
+            "moduler": "Fler enheter",
+            "kemi": "Se datablad",
+            "reserv": "Ja",
+            "garanti": "10 år, kräver uppkoppling",
+            "tibber": "–"
+          },
+          "flags": { "lfp": false, "tibber": false },
+          "bestFor": "Allt i en enhet. Den första versionen är enfasig, kontrollera om trefasvarianten finns i Sverige."
+        }
+      ],
+      "note": "Ett streck betyder att vi inte hittade uppgiften hos tillverkaren eller Tibber, inte att det säkert saknas. Garantin gäller ofta på villkor, till exempel att batteriet är uppkopplat."
+    },
+    {
+      "id": "laddboxar",
+      "name": "Laddboxar",
+      "intro": "Fem laddboxar som är vanliga i svenska villor. Alla fem finns bland Tibbers integrerade laddare för smart laddning.",
+      "guide": { "href": "/guider/basta-laddboxen-jamforelse", "label": "Bästa laddboxen – hela jämförelsen" },
+      "columns": [
+        ["effekt", "Max effekt"],
+        ["kabel", "Kabel eller uttag"],
+        ["last", "Lastbalansering"],
+        ["mid", "MID-mätare"],
+        ["jfb", "Jordfelsskydd"],
+        ["uppkoppling", "Uppkoppling"],
+        ["garanti", "Garanti"]
+      ],
+      "filters": [
+        ["mid", "MID-mätare (förmånsbil)"],
+        ["kabel", "Finns med fast kabel"],
+        ["iso15118", "Förberedd för ISO 15118"]
+      ],
+      "sorts": [],
+      "items": [
+        {
+          "id": "easee-charge-up",
+          "name": "Easee Charge Up",
+          "model": "",
+          "source": "https://easee.com/en/products/ev-chargers/charge-up/",
+          "values": {
+            "effekt": "22 kW (3-fas), 7,4 kW (1-fas)",
+            "kabel": "Typ 2-uttag",
+            "last": "Tillbehöret Equalizer",
+            "mid": "–",
+            "jfb": "Typ A och likströmsskydd inbyggt",
+            "uppkoppling": "Wifi, Bluetooth, LTE",
+            "garanti": "5 år"
+          },
+          "flags": { "mid": false, "kabel": false, "iso15118": false },
+          "bestFor": "Kompakt box med allt inbyggt, 1,5 kilo."
+        },
+        {
+          "id": "zaptec-go-2",
+          "name": "Zaptec Go 2",
+          "model": "",
+          "source": "https://www.zaptec.com/charging-solutions/zaptec-sense",
+          "values": {
+            "effekt": "22 kW (3-fas), 7,4 kW (1-fas)",
+            "kabel": "Typ 2-uttag",
+            "last": "Tillbehöret Sense (P1-porten)",
+            "mid": "Ja",
+            "jfb": "Likströmsskydd inbyggt",
+            "uppkoppling": "Wifi, 4G",
+            "garanti": "Se Zaptecs villkor"
+          },
+          "flags": { "mid": true, "kabel": false, "iso15118": true },
+          "bestFor": "Framtidssäkrad box med MID-mätare och öppet API."
+        },
+        {
+          "id": "garo-entity-pro",
+          "name": "GARO Entity Pro",
+          "model": "",
+          "source": "https://www.garo.se/en/products/wallbox/entity-pro",
+          "values": {
+            "effekt": "Upp till 32 A per fas",
+            "kabel": "Uttag eller fast kabel (5 eller 8 m)",
+            "last": "Inbyggd, kräver mätning",
+            "mid": "Tillval",
+            "jfb": "–",
+            "uppkoppling": "Wifi, 4G, Ethernet",
+            "garanti": "5 år"
+          },
+          "flags": { "mid": true, "kabel": true, "iso15118": false },
+          "bestFor": "Svensk box med valfri kabel och nätverkskabel om wifi är svagt."
+        },
+        {
+          "id": "charge-amps-dawn",
+          "name": "Charge Amps Dawn",
+          "model": "",
+          "source": "https://www.chargeamps.com/product/charge-amps-dawn/",
+          "values": {
+            "effekt": "22 kW",
+            "kabel": "Typ 2-uttag",
+            "last": "Tillbehöret Amp Guard (strömtänger)",
+            "mid": "Ja",
+            "jfb": "Typ B inbyggd",
+            "uppkoppling": "Wifi, 4G, Ethernet",
+            "garanti": "5 år"
+          },
+          "flags": { "mid": true, "kabel": false, "iso15118": true },
+          "bestFor": "Jordfelsbrytare typ B inbyggd, och lastbalansering utan P1-port."
+        },
+        {
+          "id": "wallbox-pulsar-max",
+          "name": "Wallbox Pulsar Max",
+          "model": "",
+          "source": "https://support.wallbox.com/en/knowledge-base/pulsar-max-products-overview/",
+          "values": {
+            "effekt": "7,4, 11 eller 22 kW",
+            "kabel": "Fast kabel (5 m, 7 m som tillval)",
+            "last": "Tillbehöret Power Boost",
+            "mid": "–",
+            "jfb": "Likströmsskydd, extern typ A krävs",
+            "uppkoppling": "Wifi, Bluetooth",
+            "garanti": "5 år vid köp från oktober 2025"
+          },
+          "flags": { "mid": false, "kabel": true, "iso15118": false },
+          "bestFor": "Minst i jämförelsen, 1,3 kilo, med fast kabel."
+        }
+      ],
+      "note": "Effekten är vad boxen klarar. Bilen och din huvudsäkring sätter ofta en lägre gräns. Ett streck betyder att vi inte hittade uppgiften hos tillverkaren."
+    }
+  ]
+}
