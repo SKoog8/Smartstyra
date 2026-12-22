@@ -1,14 +1,14 @@
 {
-  "week": 51,
-  "from": "2026-12-14",
-  "to": "2026-12-20",
+  "week": 52,
+  "from": "2026-12-21",
+  "to": "2026-12-27",
   "source": "https://tibber.com/se/elprisprognos",
-  "checkedAt": "2026-12-15",
-  "summary": "Måndagen blir veckans dyraste dag i hela landet. I norr är det kyla och lite vind som drar upp priset, i söder kärnkraften och en begränsad överföring mellan elområdena. Priset sjunker en bit in i veckan, stiger igen mot slutet och blir billigare till helgen.",
+  "checkedAt": "2026-12-22",
+  "summary": "Dyrast i början av veckan i hela landet, sedan nedåt. Mer vind och låg förbrukning under julen drar ner priset, och i söder väntas den stora nedgången komma från torsdagen. Kan du skjuta upp något som drar mycket el är juldagarna bäst.",
   "areas": {
-    "SE1": { "avg": 110, "note": "Kallt och stilla i början av veckan, och is på vindkraftverken minskar produktionen ytterligare. Billigare tisdag och onsdag när vinden ökar, dyrare igen senare i veckan och lägre mot helgen." },
-    "SE2": { "avg": 110, "note": "Samma bild som i SE1: temperaturen och vindkraften avgör, med måndagen som dyraste dag." },
-    "SE3": { "avg": 170, "note": "En reaktor som stått still efter ett oplanerat stopp startar på måndag och väntas gå med full effekt från tisdag, vilket pressar priset. En annan reaktor är borta till slutet av december, och höga gaspriser i Europa håller emot." },
-    "SE4": { "avg": 205, "note": "Mindre el än vanligt kan föras över från SE3, men mer vind på kontinenten ger billigare import. Dyrast på måndagen och igen senare i veckan när det blir kallare och vindstilla." }
+    "SE1": { "avg": 75, "note": "Kyla och bara måttligt med vind gör måndag och tisdag dyrast. Sedan väntas mildare väder och mer vindkraft, och lägst blir priset under julhelgen." },
+    "SE2": { "avg": 75, "note": "Samma mönster som i SE1: dyrast måndag och tisdag, lägst under julhelgen." },
+    "SE3": { "avg": 115, "note": "En reaktor i Ringhals står stilla för underhåll till strax efter jul, och gaspriserna i Europa håller uppe priset. Blåsigare väder på kontinenten och låg julförbrukning ger billigare el från torsdagen, med lägsta priset runt den 26 december." },
+    "SE4": { "avg": 135, "note": "Begränsad överföring från SE3 gör elen dyrare här, mest i början av veckan. Skillnaden mot SE3 krymper när importen blir billigare och förbrukningen sjunker inför jul." }
   }
 }
