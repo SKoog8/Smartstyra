@@ -70,6 +70,7 @@ export const TOPICS: Topic[] = [
       "varmepumpsberedare-lonar-det-sig",
       "controlmyspa-spabad",
       "spabad-elkostnad",
+      "bastu-elkostnad",
     ],
     tests: ["sensibo-sky", "adax-neo-wifi", "plejd-golvtermostat-och-rela", "controlmyspa"],
     categories: ["varmepumpsstyrning", "elementtermostater", "golvtermostater", "smarta-relaer"],

@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "bastu-elkostnad",
+    art: "spa",
+    related: ["spabad-elkostnad", "effektavgift", "vad-drar-mest-el-hemma"],
+    title: "Bastu och spa: så håller du nere elkostnaden",
+    seoTitle: "Bastuns elkostnad – så mycket el drar den",
+    description:
+      "Så mycket el drar en elbastu per gång och per år, vad ett bastubad kostar och hur du sänker kostnaden med rätt tid, temperatur och effekt.",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    minutes: 7,
+    tone: "clay",
+    theme: "Använd mindre",
+  },
+  {
     slug: "smarta-vattenmatare",
     art: "matare",
     related: ["home-assistant-for-elstyrning", "vad-kostar-en-dusch-och-en-tvatt", "mat-din-elforbrukning"],
