@@ -44,7 +44,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Frånluftsvärmepump: så får du ut mest av den – redan täckt av nibe-s735-f750-installningar
 - [x] Ackumulatortank och elpatron: styr dem efter elpriset – ackumulatortank-elpatron-elpris
 - [x] Bastu och spa: så håller du nere elkostnaden – bastu-elkostnad
-- [ ] Poolpump och poolvärme: styr efter elpriset och solen
+- [x] Poolpump och poolvärme: styr efter elpriset och solen – poolpump-poolvarme-elpris
 - [ ] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet
 - [ ] Vehicle-to-home: kan elbilen bli husets batteri?
 - [ ] Smarta termostater för direktverkande el

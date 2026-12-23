@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "poolpump-poolvarme-elpris",
+    art: "sol",
+    related: ["anvand-solelen-sjalv", "spabad-elkostnad", "shelly-elpris-utan-home-assistant"],
+    title: "Poolpump och poolvärme: styr efter elpriset och solen",
+    seoTitle: "Poolpump och poolvärme – styr efter elpriset",
+    description:
+      "Så mycket el drar poolpumpen, så värmer du poolen billigast och därför är natten inte alltid bäst. Med räkneexempel för pump och värmepump.",
+    published: "2026-12-23",
+    updated: "2026-12-23",
+    minutes: 8,
+    tone: "sky",
+    theme: "Flytta i tid",
+  },
+  {
     slug: "bastu-elkostnad",
     art: "spa",
     related: ["spabad-elkostnad", "effektavgift", "vad-drar-mest-el-hemma"],

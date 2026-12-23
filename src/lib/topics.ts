@@ -71,6 +71,7 @@ export const TOPICS: Topic[] = [
       "controlmyspa-spabad",
       "spabad-elkostnad",
       "bastu-elkostnad",
+      "poolpump-poolvarme-elpris",
     ],
     tests: ["sensibo-sky", "adax-neo-wifi", "plejd-golvtermostat-och-rela", "controlmyspa"],
     categories: ["varmepumpsstyrning", "elementtermostater", "golvtermostater", "smarta-relaer"],
