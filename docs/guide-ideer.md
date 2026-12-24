@@ -45,7 +45,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Ackumulatortank och elpatron: styr dem efter elpriset – ackumulatortank-elpatron-elpris
 - [x] Bastu och spa: så håller du nere elkostnaden – bastu-elkostnad
 - [x] Poolpump och poolvärme: styr efter elpriset och solen – poolpump-poolvarme-elpris
-- [ ] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet
+- [x] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet – stodtjanster-hushall
 - [ ] Vehicle-to-home: kan elbilen bli husets batteri?
 - [ ] Smarta termostater för direktverkande el
 - [ ] Vattenburen golvvärme: styr rum för rum

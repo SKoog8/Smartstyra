@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stodtjanster-hushall",
+    art: "batteri",
+    related: ["tibber-grid-rewards", "smart-styrning-hembatteri", "sank-effektavgiften-tibber-hembatteri"],
+    title: "Stödtjänster och flexibilitet: så får hushåll betalt för att hjälpa elnätet",
+    seoTitle: "Stödtjänster – så får hushåll betalt",
+    description:
+      "Hembatteriet och elbilen kan ge ersättning när elnätet behöver hjälp. Så går det till, så lite betalar det i dag och så beskattas pengarna.",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    minutes: 7,
+    tone: "butter",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "poolpump-poolvarme-elpris",
     art: "sol",
     related: ["anvand-solelen-sjalv", "spabad-elkostnad", "shelly-elpris-utan-home-assistant"],
