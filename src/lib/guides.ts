@@ -28,6 +28,34 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-mitsubishi-ecodan",
+    art: "kurva",
+    related: ["stall-in-varmekurvan-daikin-altherma", "stall-in-varmekurvan-panasonic-aquarea", "styr-bergvarmepumpen-efter-elpriset"],
+    title: "Ställ in värmekurvan på Mitsubishi Ecodan – punkter, fabriksvärden och förskjutning",
+    seoTitle: "Ställ in värmekurvan på Mitsubishi Ecodan",
+    description:
+      "Så fungerar kompensationskurvan på Mitsubishi Ecodan: kurvans punkter, fabriksvärdena, förskjutningen −9 till +9 och hur du justerar steg för steg.",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 6,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "aktivera-han-porten",
+    art: "matare",
+    related: ["tibber-pulse", "tibber-pulse-i-home-assistant", "home-assistant-for-elstyrning"],
+    title: "Aktivera HAN-porten på elmätaren – Ellevio, Vattenfall och E.ON steg för steg",
+    seoTitle: "Aktivera HAN-porten: Ellevio, Vattenfall, E.ON",
+    description:
+      "Så slår du på HAN-porten på elmätaren hos Ellevio, Vattenfall och E.ON, hur länge det tar och vad du gör om läsaren inte får någon data.",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 5,
+    tone: "sky",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "vehicle-to-home-elbil",
     art: "elbil",
     related: ["smart-laddning-elbil-tibber", "stodtjanster-hushall", "smart-styrning-hembatteri"],

@@ -47,6 +47,16 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Poolpump och poolvärme: styr efter elpriset och solen – poolpump-poolvarme-elpris
 - [x] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet – stodtjanster-hushall
 - [x] Vehicle-to-home: kan elbilen bli husets batteri? – vehicle-to-home-elbil
+- [ ] Larm och felkoder på NIBE-värmepumpen: vanligaste larmen och vad du gör (sökord: "NIBE larm", "NIBE felkod") – källa: NIBE:s larmkodslista nibe.eu/sv-se/support/larmkoder (laddas med JavaScript, läs i webbläsare) och installatörshandböckerna
+- [ ] Larm och felkoder på Thermia och IVT (sökord: "Thermia larm", "IVT larmkod") – bara från tillverkarnas manualer
+- [ ] Ställ in värmekurvan på Bosch Compress (sökord: "Bosch värmekurva") – Bosch användarhandledning
+- [ ] Ställ in värmekurvan på Vaillant aroTHERM, Samsung EHS, LG Therma V och Toshiba Estia – en guide per märke, bara där en manual går att hitta
+- [ ] Easee och Zaptec: vad lamporna betyder, ändra laddström och starta om laddboxen (sökord: "Easee lampa blinkar", "Zaptec lampa") – tillverkarnas supportsidor
+- [ ] FTX-aggregatet larmar för filter: Flexit, Systemair och Swegon (sökord: "Flexit filterlarm") – byt filter, nollställ larm, ventilationslägen
+- [ ] Golvvärmetermostater: Ebeco, Danfoss och Heatit – lägen, nattsänkning och felkoder (sökord: "Ebeco felkod")
+- [ ] Växelriktarens lampor, felkoder och exportbegränsning: Huawei, SolarEdge och Sungrow (sökord: "Huawei växelriktare röd lampa")
+- [ ] Varmvattentemperatur och legionella på NIBE, Thermia och IVT (sökord: "NIBE varmvatten temperatur")
+- [ ] Inställningar luft-luft per märke: en guide var för Mitsubishi, Panasonic, Daikin, Toshiba, LG, Samsung och Fujitsu (komplettera installningar-luftvarmepump-mitsubishi-panasonic-daikin, inte dubblera)
 - [ ] Smarta termostater för direktverkande el
 - [ ] Vattenburen golvvärme: styr rum för rum
 - [ ] Belysning: LED, närvarostyrning och hur mycket det sparar
@@ -80,3 +90,5 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Rengör luftvärmepumpen (på Martins begäran) – rengora-luftvarmepump
 - [x] Ställ in värmekurvan på Panasonic Aquarea (på Martins begäran) – stall-in-varmekurvan-panasonic-aquarea
 - [x] NIBE S735 och F750: inställningar (på Martins begäran) – nibe-s735-f750-installningar
+- [x] Ställ in värmekurvan på Mitsubishi Ecodan (på Martins begäran) – stall-in-varmekurvan-mitsubishi-ecodan
+- [x] Aktivera HAN-porten hos Ellevio, Vattenfall och E.ON (på Martins begäran) – aktivera-han-porten
