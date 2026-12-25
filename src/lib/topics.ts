@@ -106,6 +106,7 @@ export const TOPICS: Topic[] = [
       "smarta-vattenmatare",
       "lastbalansering-och-effektvakt",
       "ladda-elbilen-smart-utan-tibber",
+      "vehicle-to-home-elbil",
       "elbil-i-kyla",
       "nord-pool-elpris-i-home-assistant",
       "tibber-pulse-i-home-assistant",

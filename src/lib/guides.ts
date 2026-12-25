@@ -28,6 +28,19 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "vehicle-to-home-elbil",
+    art: "elbil",
+    related: ["smart-laddning-elbil-tibber", "stodtjanster-hushall", "smart-styrning-hembatteri"],
+    title: "Vehicle-to-home: kan elbilen bli husets batteri?",
+    description:
+      "Elbilen kan driva huset när elen är dyr. Här är bilarna som klarar det, vad laddboxen kostar och ett räkneexempel som visar om det lönar sig.",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 8,
+    tone: "mint",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "stodtjanster-hushall",
     art: "batteri",
     related: ["tibber-grid-rewards", "smart-styrning-hembatteri", "sank-effektavgiften-tibber-hembatteri"],

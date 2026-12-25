@@ -46,7 +46,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Bastu och spa: så håller du nere elkostnaden – bastu-elkostnad
 - [x] Poolpump och poolvärme: styr efter elpriset och solen – poolpump-poolvarme-elpris
 - [x] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet – stodtjanster-hushall
-- [ ] Vehicle-to-home: kan elbilen bli husets batteri?
+- [x] Vehicle-to-home: kan elbilen bli husets batteri? – vehicle-to-home-elbil
 - [ ] Smarta termostater för direktverkande el
 - [ ] Vattenburen golvvärme: styr rum för rum
 - [ ] Belysning: LED, närvarostyrning och hur mycket det sparar
