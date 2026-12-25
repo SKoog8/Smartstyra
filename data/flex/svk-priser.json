@@ -1,0 +1,358 @@
+{
+  "source": "Svenska kraftnät, Mimer (mimer.svk.se): Primärreglering (FCR), aFRR och mFRR kapacitetsmarknad",
+  "unit": "EUR/MW per timme, månadsmedel",
+  "note": "FCR: pris för Sverige, upphandling Totalt. aFRR/mFRR: elområde SE3, perioder med upphandlad volym. FFR ingår inte.",
+  "fetched": "2026-12-25",
+  "months": [
+    {
+      "month": "2024-01",
+      "fcrN": 45.3,
+      "fcrDUpp": 15.6,
+      "fcrDNed": 28,
+      "afrrUpp": 37.1,
+      "afrrNed": 28.6,
+      "mfrrUpp": 35.2,
+      "mfrrNed": 25.8
+    },
+    {
+      "month": "2024-02",
+      "fcrN": 48.2,
+      "fcrDUpp": 19,
+      "fcrDNed": 41.2,
+      "afrrUpp": 16,
+      "afrrNed": 34.3,
+      "mfrrUpp": 39.5,
+      "mfrrNed": 23.5
+    },
+    {
+      "month": "2024-03",
+      "fcrN": 42.1,
+      "fcrDUpp": 11.7,
+      "fcrDNed": 33.3,
+      "afrrUpp": null,
+      "afrrNed": 26.6,
+      "mfrrUpp": 26.3,
+      "mfrrNed": 10.8
+    },
+    {
+      "month": "2024-04",
+      "fcrN": 120.8,
+      "fcrDUpp": 18.9,
+      "fcrDNed": 140.2,
+      "afrrUpp": null,
+      "afrrNed": null,
+      "mfrrUpp": 35.5,
+      "mfrrNed": 58.4
+    },
+    {
+      "month": "2024-05",
+      "fcrN": 72.5,
+      "fcrDUpp": 20.3,
+      "fcrDNed": 29.8,
+      "afrrUpp": null,
+      "afrrNed": 81,
+      "mfrrUpp": 15.9,
+      "mfrrNed": 35.1
+    },
+    {
+      "month": "2024-06",
+      "fcrN": 62.6,
+      "fcrDUpp": 9.1,
+      "fcrDNed": 25.7,
+      "afrrUpp": null,
+      "afrrNed": 37.1,
+      "mfrrUpp": 8.1,
+      "mfrrNed": 55.1
+    },
+    {
+      "month": "2024-07",
+      "fcrN": 60.4,
+      "fcrDUpp": 6.1,
+      "fcrDNed": 9.6,
+      "afrrUpp": null,
+      "afrrNed": 31.4,
+      "mfrrUpp": 4.9,
+      "mfrrNed": 22.4
+    },
+    {
+      "month": "2024-08",
+      "fcrN": 37.4,
+      "fcrDUpp": 3.9,
+      "fcrDNed": 5.4,
+      "afrrUpp": null,
+      "afrrNed": 29,
+      "mfrrUpp": 4.5,
+      "mfrrNed": 14.2
+    },
+    {
+      "month": "2024-09",
+      "fcrN": 19,
+      "fcrDUpp": 4.8,
+      "fcrDNed": 2.8,
+      "afrrUpp": 20.8,
+      "afrrNed": 19.7,
+      "mfrrUpp": 10.4,
+      "mfrrNed": 6.9
+    },
+    {
+      "month": "2024-10",
+      "fcrN": 21.1,
+      "fcrDUpp": 6,
+      "fcrDNed": 4.9,
+      "afrrUpp": 19.6,
+      "afrrNed": 18.3,
+      "mfrrUpp": 11.9,
+      "mfrrNed": 9.5
+    },
+    {
+      "month": "2024-11",
+      "fcrN": 23.5,
+      "fcrDUpp": 6.4,
+      "fcrDNed": 2.7,
+      "afrrUpp": 86.5,
+      "afrrNed": 19.5,
+      "mfrrUpp": 27.9,
+      "mfrrNed": 9.3
+    },
+    {
+      "month": "2024-12",
+      "fcrN": 19.4,
+      "fcrDUpp": 4.3,
+      "fcrDNed": 3.2,
+      "afrrUpp": 13.9,
+      "afrrNed": 16.6,
+      "mfrrUpp": 25.7,
+      "mfrrNed": 12.4
+    },
+    {
+      "month": "2025-01",
+      "fcrN": 21.1,
+      "fcrDUpp": 6,
+      "fcrDNed": 4.1,
+      "afrrUpp": 13.7,
+      "afrrNed": 14,
+      "mfrrUpp": 14.6,
+      "mfrrNed": 5.9
+    },
+    {
+      "month": "2025-02",
+      "fcrN": 14.9,
+      "fcrDUpp": 2.7,
+      "fcrDNed": 2.9,
+      "afrrUpp": 24.3,
+      "afrrNed": 10.8,
+      "mfrrUpp": 49.5,
+      "mfrrNed": 3.7
+    },
+    {
+      "month": "2025-03",
+      "fcrN": 24.5,
+      "fcrDUpp": 5.9,
+      "fcrDNed": 7.4,
+      "afrrUpp": 19.7,
+      "afrrNed": 27.1,
+      "mfrrUpp": 92,
+      "mfrrNed": 40
+    },
+    {
+      "month": "2025-04",
+      "fcrN": 37.4,
+      "fcrDUpp": 8.9,
+      "fcrDNed": 11.4,
+      "afrrUpp": null,
+      "afrrNed": null,
+      "mfrrUpp": 40.9,
+      "mfrrNed": 41.7
+    },
+    {
+      "month": "2025-05",
+      "fcrN": 34.9,
+      "fcrDUpp": 5.5,
+      "fcrDNed": 14.7,
+      "afrrUpp": null,
+      "afrrNed": 21.4,
+      "mfrrUpp": 36.3,
+      "mfrrNed": 31.5
+    },
+    {
+      "month": "2025-06",
+      "fcrN": 31.3,
+      "fcrDUpp": 4.7,
+      "fcrDNed": 6.4,
+      "afrrUpp": null,
+      "afrrNed": 29.8,
+      "mfrrUpp": 48.6,
+      "mfrrNed": 49
+    },
+    {
+      "month": "2025-07",
+      "fcrN": 20.9,
+      "fcrDUpp": 5.2,
+      "fcrDNed": 2.4,
+      "afrrUpp": null,
+      "afrrNed": 24,
+      "mfrrUpp": 40,
+      "mfrrNed": 24.7
+    },
+    {
+      "month": "2025-08",
+      "fcrN": 31.8,
+      "fcrDUpp": 7.2,
+      "fcrDNed": 4.8,
+      "afrrUpp": 22.7,
+      "afrrNed": 18.8,
+      "mfrrUpp": 39.9,
+      "mfrrNed": 9.8
+    },
+    {
+      "month": "2025-09",
+      "fcrN": 31.9,
+      "fcrDUpp": 6.3,
+      "fcrDNed": 8,
+      "afrrUpp": 20.2,
+      "afrrNed": 18.3,
+      "mfrrUpp": 39.5,
+      "mfrrNed": 11
+    },
+    {
+      "month": "2025-10",
+      "fcrN": 29.9,
+      "fcrDUpp": 6.9,
+      "fcrDNed": 4.1,
+      "afrrUpp": 9,
+      "afrrNed": 19.5,
+      "mfrrUpp": 48.1,
+      "mfrrNed": 6.9
+    },
+    {
+      "month": "2025-11",
+      "fcrN": 27.3,
+      "fcrDUpp": 8.5,
+      "fcrDNed": 2.8,
+      "afrrUpp": null,
+      "afrrNed": 17.1,
+      "mfrrUpp": 28.2,
+      "mfrrNed": 4.6
+    },
+    {
+      "month": "2025-12",
+      "fcrN": 16.3,
+      "fcrDUpp": 5,
+      "fcrDNed": 1.8,
+      "afrrUpp": 16,
+      "afrrNed": 13.3,
+      "mfrrUpp": 13,
+      "mfrrNed": 3
+    },
+    {
+      "month": "2026-01",
+      "fcrN": 23.3,
+      "fcrDUpp": 6.8,
+      "fcrDNed": 1.2,
+      "afrrUpp": null,
+      "afrrNed": 12.4,
+      "mfrrUpp": 20.9,
+      "mfrrNed": 1.8
+    },
+    {
+      "month": "2026-02",
+      "fcrN": 30.9,
+      "fcrDUpp": 8.4,
+      "fcrDNed": 2.1,
+      "afrrUpp": null,
+      "afrrNed": 13.1,
+      "mfrrUpp": 19.3,
+      "mfrrNed": 2.4
+    },
+    {
+      "month": "2026-03",
+      "fcrN": 20.3,
+      "fcrDUpp": 3.7,
+      "fcrDNed": 4.8,
+      "afrrUpp": null,
+      "afrrNed": 18.2,
+      "mfrrUpp": 6.3,
+      "mfrrNed": 2.5
+    },
+    {
+      "month": "2026-04",
+      "fcrN": 18.7,
+      "fcrDUpp": 3.8,
+      "fcrDNed": 2.9,
+      "afrrUpp": null,
+      "afrrNed": 20.9,
+      "mfrrUpp": 4.9,
+      "mfrrNed": 2.4
+    },
+    {
+      "month": "2026-05",
+      "fcrN": 22,
+      "fcrDUpp": 4.2,
+      "fcrDNed": 3.2,
+      "afrrUpp": null,
+      "afrrNed": 15.7,
+      "mfrrUpp": 14.6,
+      "mfrrNed": 5.6
+    },
+    {
+      "month": "2026-06",
+      "fcrN": 25.6,
+      "fcrDUpp": 5.9,
+      "fcrDNed": 5.6,
+      "afrrUpp": null,
+      "afrrNed": 15.4,
+      "mfrrUpp": 11.9,
+      "mfrrNed": 2.4
+    },
+    {
+      "month": "2026-07",
+      "fcrN": 17.2,
+      "fcrDUpp": 3.7,
+      "fcrDNed": 2.9,
+      "afrrUpp": null,
+      "afrrNed": 11.5,
+      "mfrrUpp": 7.9,
+      "mfrrNed": 3.1
+    },
+    {
+      "month": "2026-08",
+      "fcrN": 18.6,
+      "fcrDUpp": 8.5,
+      "fcrDNed": 2.6,
+      "afrrUpp": 30.4,
+      "afrrNed": 21.8,
+      "mfrrUpp": 4.7,
+      "mfrrNed": 3.2
+    },
+    {
+      "month": "2026-09",
+      "fcrN": 14.9,
+      "fcrDUpp": 2.7,
+      "fcrDNed": 2.1,
+      "afrrUpp": 9.5,
+      "afrrNed": 18.6,
+      "mfrrUpp": 5.1,
+      "mfrrNed": 1.7
+    },
+    {
+      "month": "2026-10",
+      "fcrN": 15.9,
+      "fcrDUpp": 2.7,
+      "fcrDNed": 2.6,
+      "afrrUpp": 20,
+      "afrrNed": 14,
+      "mfrrUpp": 3,
+      "mfrrNed": 1.4
+    },
+    {
+      "month": "2026-11",
+      "fcrN": 15.6,
+      "fcrDUpp": 2.8,
+      "fcrDNed": 1.9,
+      "afrrUpp": 45.2,
+      "afrrNed": 22.8,
+      "mfrrUpp": 5.4,
+      "mfrrNed": 1
+    }
+  ]
+}

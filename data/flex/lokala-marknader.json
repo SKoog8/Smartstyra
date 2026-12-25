@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-12-25",
+  "note": "Lokala flexibilitetsmarknader där elnätsbolag köper effekt. Hushåll deltar via en aggregator, eftersom minsta bud är 0,1 MW. Postnummer är de första siffrorna som brukar höra till området, men elnätsbolaget avgör: kontrollera namnet på din elnätsfaktura.",
+  "marknader": [
+    {
+      "slug": "effekthandel-vast",
+      "namn": "Effekthandel Väst",
+      "status": "aktiv",
+      "kopare": [
+        "Göteborg Energi Nät",
+        "Mölndal Energi Nät"
+      ],
+      "orter": [
+        "Göteborg",
+        "Mölndal"
+      ],
+      "postnummer": [
+        "40",
+        "41",
+        "431"
+      ],
+      "sasong": "1 november–31 mars",
+      "timmar": "Oftast vardagar 07–09 och 17–19",
+      "plattform": "NODES",
+      "minstaBud": "0,1 MW (100 kW)",
+      "aggregatorer": [
+        "CheckWatt",
+        "Ambidex",
+        "inCharge",
+        "Peak Energy",
+        "Kraftbalans",
+        "Laddboxbolaget"
+      ],
+      "fakta": "Säsongen 2025/26 fanns 70 MW tillgänglig flexibilitet och 1 209 MWh upphandlades. Över 1 500 resurser deltog. Ungefär 500 av CheckWatts kunder deltog vintern 2024/25.",
+      "kallor": [
+        {
+          "titel": "Göteborg Energi: Effekthandel Väst",
+          "url": "https://www.goteborgenergi.se/foretag/elnat/effekthandel-vast"
+        },
+        {
+          "titel": "Göteborg Energi: Kraftfull tillväxt för flexibilitetshandel",
+          "url": "https://www.goteborgenergi.se/i-var-stad/artikelbank/kraftfull-tillvaxt-for-flexibilitetshandel"
+        }
+      ]
+    },
+    {
+      "slug": "sthlmflex",
+      "namn": "sthlmflex",
+      "status": "forsok",
+      "kopare": [
+        "Ellevio",
+        "Vattenfall Eldistribution"
+      ],
+      "orter": [
+        "Stockholm",
+        "Storstockholm"
+      ],
+      "postnummer": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "sasong": "Vintersäsong. Datum för säsongen 2026/27 har vi inte kunnat bekräfta.",
+      "timmar": "Behovet har bedömts vara störst vardagar 07–11 och 15–21",
+      "plattform": null,
+      "minstaBud": null,
+      "aggregatorer": [
+        "Tibber (berättade om sitt deltagande som flexleverantör 2022)"
+      ],
+      "fakta": "Forsknings- och testprojekt som drivs av Svenska kraftnät, Ellevio och Vattenfall Eldistribution. Målet är att marknaden ska bli permanent.",
+      "kallor": [
+        {
+          "titel": "Vattenfall Eldistribution: sthlmflex",
+          "url": "https://www.vattenfalleldistribution.se/var-verksamhet/vart-arbete/innovation/stockholm-flex/"
+        },
+        {
+          "titel": "Svenska kraftnät: sthlmflex",
+          "url": "https://www.svk.se/sthlmflex"
+        }
+      ]
+    }
+  ]
+}

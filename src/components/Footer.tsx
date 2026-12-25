@@ -22,6 +22,7 @@ const COLUMNS: [string, [string, string][]][] = [
       ["/ditt-hus", "Elplan för ditt hus"],
       ["/elavtal", "Jämför elavtal med kvartspris"],
       ["/solceller-batteri-laddbox", "Jämför solceller, batteri och laddbox"],
+      ["/flexmarknaden", "Flexmarknaden: jämför aggregatorer"],
       ["/lonar-sig-kvartspris", "Lönar sig kvartspris för dig?"],
       ["/produkter", "Produkter vi rekommenderar"],
       ["/tester", "Testat hemma"],

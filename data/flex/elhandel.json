@@ -1,0 +1,1002 @@
+{
+  "checkedAt": "2026-12-25",
+  "kalla": "https://checkwatt.se/pdf/KP_elhandelsbolag_kompatibilitet.pdf",
+  "note": "Elhandelsbolag och deras balansansvariga (BRP) enligt CheckWatts lista Kompatibla elhandelsbolag 2026-11-17. checkwatt = elområden där bolaget fungerar med CheckWatt. Greenely och Svea Solar finns inte på CheckWatts lista men är med för att de kräver sitt eget elavtal. Två rader i PDF:en gick inte att läsa ut säkert och är inte med.",
+  "bolag": [
+    {
+      "namn": "7H Kraft Energiförmedling AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Affärsverken Energi i Karlskrona AB",
+      "brp": "Bixia AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Ale El Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Alingsås Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Almnäs Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Arvika Kraft AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Bengtsfors Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "BestEl AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Billinge Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Bixia AB",
+      "brp": "Bixia AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Bodens Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Borås Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "C4 Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Dalakraft AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "E.ON Energilösningar AB",
+      "brp": "E.ON Sverige AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Eksjö Energi ELIT AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Elklart AB",
+      "brp": "Bixia AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Elkraft Sverige AB",
+      "brp": "Elkraft Sverige AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Eneas Services AB",
+      "brp": "Mind Energy AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Enkla Elbolaget i Sverige AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Eskilstuna Energi och Miljö Försäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "ETC Elproduktion i Stockholm AB",
+      "brp": "Volue Market Services",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Falkenberg Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Finspång Tekniska Verk AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Fortum Sverige AB",
+      "brp": "Fortum Sverige AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Gislaved Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "GodEl i Sverige AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Gotlands Elförsäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Greenely",
+      "brp": null,
+      "checkwatt": []
+    },
+    {
+      "namn": "Grästorp Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Gävle Energisystem AB",
+      "brp": "Axpo Sverige AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Göteborg Energi Din El AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Habo Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Hallstaviks Elverk AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Hedemora Elhandel AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "HEMAB Elförsäljning AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Herrljunga Kraft Energiförmedling AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Hjo Energi Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Härryda Energi Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Jukkasjärvi Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Jämtkraft AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Jönköping Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Kalmar Energi Försäljning AB",
+      "brp": "Bixia AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Karlsborgs Energi Försäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Karlskoga Energi & Miljö AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Karlstads Energi AB",
+      "brp": "Axpo Sverige AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Kinnekulle Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Kraftringen Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Kristinehamns Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Kungälv Närenergi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Kvänum Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Lerum Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Linde Energi Försäljning AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Ljungby Energi AB",
+      "brp": "E.ON Sverige AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Luleå Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Lysekils Energi Vind AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Mellanskånes Kraft AB",
+      "brp": "E.ON Sverige AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Mer Sverige AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Mind Energy AB",
+      "brp": "Mind Energy AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Modity Energy Trading AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Mälarenergi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Mölndal Energi AB",
+      "brp": "Volue Market Services",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ],
+      "notis": "Kräver ett tilläggsavtal med Mölndal Energi, som betalar ut intäkterna på elhandelsfakturan."
+    },
+    {
+      "namn": "Njudung Energi Vetlanda AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Norrtälje Energi Försäljnings AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Nossebro Energi Försäljnings AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Nybro Energi AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Olseröd Energi",
+      "brp": "E.ON Sverige AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Oskarshamn Energi AB",
+      "brp": "E.ON Sverige AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Rebel Elhandel AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Rödeby Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Sala-Heby Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Sandhult-Sandareds Elektriska AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "SEVAB Energiförsäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Sjogerstads Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Skurups Energihandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Skyllberg Energi AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Skyllbergskraft AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Skånska Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Soldags i Sverige AB",
+      "brp": "Bixia AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Solfolket AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Sundsvall Energi AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Svea Solar",
+      "brp": null,
+      "checkwatt": []
+    },
+    {
+      "namn": "Södra Hallands Kraft Försäljning AB",
+      "brp": "E.ON Sverige AB",
+      "checkwatt": [
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Södra Medlemsel AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Telge Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Tibber AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Tibro Energi Försäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Trelleborgs Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Trollhättan Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Töre Elförsäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Uddevalla Energi AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Umeå Energi Elhandel AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Upplands Energi AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Vaggeryds Energi AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Vallebygdens Elhandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Varbergsortens Elförsäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Vattenfall AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ],
+      "notis": "Hos CheckWatt bara för företagskunder."
+    },
+    {
+      "namn": "Vimmerby Energiförsäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "VänerEl AB",
+      "brp": "Mälarenergi AB",
+      "checkwatt": [
+        "SE3"
+      ]
+    },
+    {
+      "namn": "Värnamo Energi AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Västerbergslagens Elförsäljning AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Västervik Miljö & Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Ystad Energihandel AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Årsunda Eldistribution AB",
+      "brp": "Jämtkraft AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Åsele Kraft",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Öresundskraft Marknad AB",
+      "brp": "Modity Energy Trading AB",
+      "checkwatt": [
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Österlens Kraft AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Östra Kinds Elkraft AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    },
+    {
+      "namn": "Övik Energi AB",
+      "brp": "Vattenfall AB",
+      "checkwatt": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ]
+    }
+  ]
+}

@@ -92,3 +92,15 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] NIBE S735 och F750: inställningar (på Martins begäran) – nibe-s735-f750-installningar
 - [x] Ställ in värmekurvan på Mitsubishi Ecodan (på Martins begäran) – stall-in-varmekurvan-mitsubishi-ecodan
 - [x] Aktivera HAN-porten hos Ellevio, Vattenfall och E.ON (på Martins begäran) – aktivera-han-porten
+
+## Kunskapsbank för flexmarknaden
+
+Länka varje guide till `/flexmarknaden` och till relevant leverantörs- eller kompatibilitetssida. Upprepa inte
+`stodtjanster-hushall` eller `tibber-grid-rewards`, utan fördjupa. Belopp bara från leverantörens egen sida eller Svenska kraftnät.
+
+- [ ] Vad är en aggregator? Så fungerar ett virtuellt kraftverk för villor (sökord: "aggregator stödtjänster")
+- [ ] FCR-D upp och ned förklarat för villaägare: vad batteriet faktiskt gör (sökord: "FCR-D batteri")
+- [ ] Byta elavtal för stödtjänster: vilka elbolag godkänner CheckWatt, Flower och de andra (sökord: "CheckWatt elhandelsbolag")
+- [ ] Skatt på ersättning för frekvensreglering: schablonavdraget steg för steg (sökord: "skatt frekvensreglering")
+- [ ] Varför har ersättningen för stödtjänster sjunkit? (sökord: "stödtjänster ersättning sjunkit")
+- [ ] Lokal flexibilitet: så tjänar villor på Effekthandel Väst och sthlmflex (sökord: "effekthandel väst villa")

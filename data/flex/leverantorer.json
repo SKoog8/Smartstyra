@@ -1,0 +1,720 @@
+{
+  "checkedAt": "2026-12-25",
+  "note": "Endast poster med status \"publicerad\" visas på sajten. Varje uppgift ska gå att spåra till en källa i posten. Saknas uppgiften skrivs null, och sajten visar då \"Uppgift saknas\". \"Ej offentliggjort\" används när leverantören själv säger att uppgiften bara lämnas vid beställning.",
+  "leverantorer": [
+    {
+      "slug": "checkwatt",
+      "namn": "CheckWatt",
+      "status": "publicerad",
+      "typ": "aggregator",
+      "tjanst": "Virtuellt kraftverk via CM10-dosan",
+      "kortText": "Svensk aggregator som säljer stödtjänster med hembatterier. Installeras av ett partnerföretag och fungerar med många växelriktare, men elhandelsbolaget måste finnas på CheckWatts lista.",
+      "url": "https://checkwatt.com/sv/",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "nej",
+        "varmepump": "nej"
+      },
+      "laddboxar": null,
+      "elavtal": {
+        "krav": "Elhandelsbolaget måste finnas på CheckWatts lista för ditt elområde. Annars behöver du byta.",
+        "bolagLista": true,
+        "egetAvtal": false
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Följer priserna på stödtjänstmarknaderna. Avgifterna dras från ersättningen. Första utbetalningen kommer cirka 60 dagar efter månadens slut."
+      },
+      "avgifter": {
+        "manad": "60 kr/mån inkl. moms",
+        "provision": "20 % av ersättningen (10 % till CheckWatt, 10 % till partnerföretaget). Den balansansvariga tar enligt CheckWatt i regel ytterligare 5–10 %.",
+        "start": null,
+        "hardvara": "CM10-dosa som installeras av partnerföretaget. Pris sätts av partnern."
+      },
+      "bindningstid": "Ingen för villor",
+      "uppsagningstid": "Upp till en vecka",
+      "elomraden": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ],
+      "stodtjanster": [
+        "FCR-N",
+        "FCR-D upp",
+        "FCR-D ned",
+        "mFRR",
+        "FFR"
+      ],
+      "funktioner": {
+        "arbitrage": {
+          "varde": "ja",
+          "text": "I läget Optimized, bara med timpris eller kvartspris."
+        },
+        "effekttopp": {
+          "varde": "delvis",
+          "text": "Pilot under 2025, inte en färdig funktion."
+        },
+        "solel": {
+          "varde": "ja",
+          "text": "CheckWatt AI använder 20–45 % av batteriets energi lokalt."
+        },
+        "lokalFlex": {
+          "varde": "ja",
+          "text": "Där elnätet köper flexibilitet, cirka 10 % av kunderna."
+        },
+        "egenStyrning": {
+          "varde": "nej",
+          "text": "Du kan inte styra batteriet själv medan det deltar."
+        }
+      },
+      "begransningar": [
+        "FCR-D-bud får vara högst 83 % av batteriets tillgängliga effekt.",
+        "FFR lönar sig inte för villor eftersom det kräver en extra mätare.",
+        "aFRR ingår inte."
+      ],
+      "historik": [
+        {
+          "period": "juli–september 2025",
+          "belopp": "482 kr/mån",
+          "slag": "exempel",
+          "text": "Exempelberäkning för en villa med 10 kW / 10 kWh efter avgifter, med antagna 25 % avgifter, 15 % säkerhetsmarginal, 60 kr/mån och 50 kr/mån i besparing. Inte en faktisk utbetalning.",
+          "kalla": "https://checkwatt.com/sv/tjanster/"
+        },
+        {
+          "period": "tidigare vintrar",
+          "belopp": "knappt 1 000 kr per vinter",
+          "slag": "exempel",
+          "text": "Lokal flexibilitet för ett system med 10 kW / 10 kWh, enligt CheckWatt.",
+          "kalla": "https://checkwatt.com/sv/faq-vanliga-fragor/"
+        }
+      ],
+      "kallor": [
+        {
+          "titel": "CheckWatt: Vanliga frågor",
+          "url": "https://checkwatt.com/sv/faq-vanliga-fragor/"
+        },
+        {
+          "titel": "CheckWatt: Tjänster",
+          "url": "https://checkwatt.com/sv/tjanster/"
+        },
+        {
+          "titel": "CheckWatt: Kompatibla växelriktare (PDF)",
+          "url": "https://checkwatt.se/pdf/KP_checkwatt_CM10_kompatibilitet.pdf"
+        },
+        {
+          "titel": "CheckWatt: Kompatibla elhandelsbolag, 2026-11-17 (PDF)",
+          "url": "https://checkwatt.se/pdf/KP_elhandelsbolag_kompatibilitet.pdf"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    },
+    {
+      "slug": "flower",
+      "namn": "Flower Hub",
+      "status": "publicerad",
+      "typ": "aggregator",
+      "tjanst": "Flower Hub",
+      "kortText": "Aggregator med fast ersättning per kW och månad. Kräver en egen hub och ett visst elavtal, och fungerar i dag med tre växelriktarmärken.",
+      "url": "https://www.flower.se/hub/",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "nej",
+        "varmepump": "nej"
+      },
+      "laddboxar": null,
+      "elavtal": {
+        "krav": "Elavtalet Rebel Flex med timpris för både köpt och såld el (krav från september 2026). Solcellsanläggningen ska vara godkänd som produktionsanläggning.",
+        "bolagLista": false,
+        "egetAvtal": false
+      },
+      "ersattning": {
+        "modell": "fast",
+        "text": "Fast belopp per kW och månad, samma i alla elområden. Effekten räknas som det lägsta av batteriets och växelriktarens effekt. Betalas på elfakturan cirka två månader i efterskott."
+      },
+      "avgifter": {
+        "manad": null,
+        "provision": null,
+        "start": "Installation tillkommer, pris sätts av installatören",
+        "hardvara": "Flower Hub, rekommenderat pris 13 125 kr inkl. moms (10 500 kr exkl. moms)"
+      },
+      "bindningstid": "Ingen",
+      "uppsagningstid": null,
+      "elomraden": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ],
+      "stodtjanster": null,
+      "funktioner": {
+        "arbitrage": {
+          "varde": "nej",
+          "text": "Inte i dag enligt Flower."
+        },
+        "effekttopp": {
+          "varde": "nej",
+          "text": "Inte i dag enligt Flower."
+        },
+        "solel": {
+          "varde": "nej",
+          "text": "Batteriet hålls kring 50 % laddning för stödtjänster."
+        },
+        "lokalFlex": {
+          "varde": "saknas",
+          "text": null
+        },
+        "egenStyrning": {
+          "varde": "nej",
+          "text": "Du kan inte styra batteriet själv."
+        }
+      },
+      "begransningar": [
+        "Bara en växelriktare och ett batteri per hub.",
+        "Kräver rätt wifi-dongel och mjukvara i växelriktaren.",
+        "Bara för privatpersoner."
+      ],
+      "historik": [
+        {
+          "period": "oktober 2026",
+          "belopp": "60 kr/kW/mån",
+          "slag": "kundersattning",
+          "text": "Flowers publicerade ersättningsnivå per kW.",
+          "kalla": "https://www.flower.se/hub/faq/"
+        },
+        {
+          "period": "november 2026",
+          "belopp": "88 kr/kW/mån",
+          "slag": "kundersattning",
+          "text": "Flowers publicerade ersättningsnivå per kW.",
+          "kalla": "https://www.flower.se/hub/faq/"
+        }
+      ],
+      "kallor": [
+        {
+          "titel": "Flower Hub",
+          "url": "https://www.flower.se/hub/"
+        },
+        {
+          "titel": "Flower Hub: Vanliga frågor",
+          "url": "https://www.flower.se/hub/faq/"
+        },
+        {
+          "titel": "Flower Hub: Kompatibilitet",
+          "url": "https://www.flower.se/hub/kompatibilitet/"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": {
+        "krPerKw": 88,
+        "period": "november 2026",
+        "kalla": "https://www.flower.se/hub/faq/"
+      }
+    },
+    {
+      "slug": "tibber",
+      "namn": "Tibber Grid Rewards",
+      "status": "publicerad",
+      "typ": "elhandlare",
+      "tjanst": "Grid Rewards",
+      "kortText": "Elhandlarens eget virtuella kraftverk för elbil och hembatteri. Gratis, men kräver Tibbers elavtal, och ersättningen dras av på elräkningen.",
+      "url": "https://tibber.com/se/grid-rewards",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "ja",
+        "varmepump": "planerat"
+      },
+      "laddboxar": "Laddboxar som går att integrera i Tibber-appen. Tesla och Ford kan anslutas direkt via bilen.",
+      "elavtal": {
+        "krav": "Elavtal hos Tibber.",
+        "bolagLista": false,
+        "egetAvtal": true,
+        "bolag": [
+          "Tibber"
+        ]
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Beror på hur mycket elnätet behöver flexibilitet. Ersättningen dras av på elräkningen."
+      },
+      "avgifter": {
+        "manad": "0 kr",
+        "provision": null,
+        "start": "0 kr",
+        "hardvara": "Ingen utöver en laddbox eller ett batteri som går att koppla till Tibber"
+      },
+      "bindningstid": null,
+      "uppsagningstid": null,
+      "elomraden": null,
+      "stodtjanster": null,
+      "funktioner": {
+        "arbitrage": {
+          "varde": "saknas",
+          "text": null
+        },
+        "effekttopp": {
+          "varde": "saknas",
+          "text": null
+        },
+        "solel": {
+          "varde": "saknas",
+          "text": null
+        },
+        "lokalFlex": {
+          "varde": "ja",
+          "text": "Tibber anger att intäkterna kommer från Svenska kraftnät, lokala elnät och elbörsen."
+        },
+        "egenStyrning": {
+          "varde": "saknas",
+          "text": null
+        }
+      },
+      "begransningar": [
+        "Laddningen kan pausas 0–5 gånger per laddning, cirka 10 minuter åt gången.",
+        "Batterier stöds bara om tillverkarens integration har funktionen."
+      ],
+      "historik": [
+        {
+          "period": "förväntan per år",
+          "belopp": "cirka 1 000 kr/år per elbil",
+          "slag": "uppskattning",
+          "text": "Tibbers egen uppskattning, kan variera betydligt.",
+          "kalla": "https://tibber.com/se/grid-rewards"
+        }
+      ],
+      "kallor": [
+        {
+          "titel": "Tibber: Grid Rewards",
+          "url": "https://tibber.com/se/grid-rewards"
+        },
+        {
+          "titel": "Tibber Support: Grid Rewards for smart batteries",
+          "url": "https://support.tibber.com/hc/en-us/articles/48376506129937-Grid-Rewards-for-smart-batteries"
+        },
+        {
+          "titel": "Tibber Support: Supported smart batteries",
+          "url": "https://support.tibber.com/hc/en-us/articles/48376513853969-Supported-smart-batteries"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    },
+    {
+      "slug": "greenely",
+      "namn": "Greenely",
+      "status": "publicerad",
+      "typ": "elhandlare",
+      "tjanst": "Virtuella kraftverk",
+      "kortText": "Elhandlare med app och virtuellt kraftverk för laddbox och hembatteri. Gratis att ansluta för elkunder i SE3 och SE4.",
+      "url": "https://www.greenely.com/virtuella-kraftverk",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "ja",
+        "varmepump": "nej"
+      },
+      "laddboxar": "Alla laddboxar från Zaptec och Easee.",
+      "elavtal": {
+        "krav": "Elavtal hos Greenely.",
+        "bolagLista": false,
+        "egetAvtal": true,
+        "bolag": [
+          "Greenely"
+        ]
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Delar av ersättningen från Svenska kraftnät. Krediteras på elräkningen med två månaders fördröjning. Vid 5 000 kr i kredit kan du begära utbetalning till bankkonto."
+      },
+      "avgifter": {
+        "manad": "0 kr",
+        "provision": null,
+        "start": "0 kr",
+        "hardvara": "Ingen utöver enheten"
+      },
+      "bindningstid": null,
+      "uppsagningstid": null,
+      "elomraden": [
+        "SE3",
+        "SE4"
+      ],
+      "stodtjanster": null,
+      "funktioner": {
+        "arbitrage": {
+          "varde": "saknas",
+          "text": null
+        },
+        "effekttopp": {
+          "varde": "saknas",
+          "text": null
+        },
+        "solel": {
+          "varde": "saknas",
+          "text": null
+        },
+        "lokalFlex": {
+          "varde": "saknas",
+          "text": null
+        },
+        "egenStyrning": {
+          "varde": "saknas",
+          "text": null
+        }
+      },
+      "begransningar": [
+        "Pixii Home är enligt Greenelys support det enda batteri som kan anslutas fullt ut i dag.",
+        "Huawei, Sigenergy, Sungrow och GoodWe ingår i ett pilotprojekt i SE3 och SE4."
+      ],
+      "historik": [
+        {
+          "period": "maj–juli 2026",
+          "belopp": "600 kr/mån i snitt",
+          "slag": "kundsnitt",
+          "text": "Sparat och tjänat för ett uppkopplat batteri i Greenely Mode, alltså inklusive besparing och inte bara stödtjänster. Greenely räknar om det till cirka 7 200 kr per år och skriver att det inte är garanterat.",
+          "kalla": "https://www.greenely.com/virtuella-kraftverk"
+        }
+      ],
+      "kallor": [
+        {
+          "titel": "Greenely: Virtuella kraftverk",
+          "url": "https://www.greenely.com/virtuella-kraftverk"
+        },
+        {
+          "titel": "Greenely Support: Vilka batterier kan jag koppla upp?",
+          "url": "https://support.greenely.com/sv/articles/10242624-vilka-batterier-kan-jag-koppla-upp-till-greenelys-app-och-virtuella-kraftverk"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    },
+    {
+      "slug": "svea-solar",
+      "namn": "Svea Solar Sunbeam",
+      "status": "publicerad",
+      "typ": "elhandlare",
+      "tjanst": "Stödtjänster via Sunbeam",
+      "kortText": "Stödtjänster ingår i Svea Solars elavtal med kvartspris. Fungerar med batterier från Huawei, Homevolt och SAJ, oavsett vem som installerade dem.",
+      "url": "https://sveasolar.se/sunbeam/stodtjanster/",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "nej",
+        "varmepump": "nej"
+      },
+      "laddboxar": null,
+      "elavtal": {
+        "krav": "Elavtal hos Svea Solar. Byter du elavtal upphör stödtjänsterna.",
+        "bolagLista": false,
+        "egetAvtal": true,
+        "bolag": [
+          "Svea Solar"
+        ]
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Dras av på elräkningen två månader senare. Blir ersättningen större än elkostnaden flyttas resten till nästa räkning."
+      },
+      "avgifter": {
+        "manad": "0 kr för stödtjänsterna",
+        "provision": null,
+        "start": null,
+        "hardvara": "Ingen extra hårdvara"
+      },
+      "bindningstid": null,
+      "uppsagningstid": null,
+      "elomraden": null,
+      "stodtjanster": null,
+      "funktioner": {
+        "arbitrage": {
+          "varde": "ja",
+          "text": "Sunbeam väljer mellan stödtjänster och energioptimering, inte båda samtidigt."
+        },
+        "effekttopp": {
+          "varde": "saknas",
+          "text": null
+        },
+        "solel": {
+          "varde": "ja",
+          "text": "Batteriet kan spara solel till senare."
+        },
+        "lokalFlex": {
+          "varde": "saknas",
+          "text": null
+        },
+        "egenStyrning": {
+          "varde": "nej",
+          "text": "Sunbeam väljer automatiskt."
+        }
+      },
+      "begransningar": [
+        "Saknas ledig kapacitet i ditt elområde får du vänta tills Svenska kraftnät godkänner fler anslutningar.",
+        "Svea Solar beskriver alla Svks stödtjänster men anger inte exakt vilka varje batteri säljs i."
+      ],
+      "historik": [],
+      "kallor": [
+        {
+          "titel": "Svea Solar: Stödtjänster",
+          "url": "https://sveasolar.se/sunbeam/stodtjanster/"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    },
+    {
+      "slug": "vattenfall",
+      "namn": "Vattenfall Nätverka Batteri",
+      "status": "publicerad",
+      "typ": "elhandlare",
+      "tjanst": "Nätverka Batteri",
+      "kortText": "Styrtjänst som kombinerar stödtjänster, spotprisoptimering och effekttoppskapning. Kostar en startavgift och en månadsavgift, och kräver Vattenfalls elavtal.",
+      "url": "https://www.vattenfall.se/smart-styrning/natverka-batteri/",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "nej",
+        "varmepump": "nej"
+      },
+      "laddboxar": null,
+      "elavtal": {
+        "krav": "Elavtal hos Vattenfall. Spotprisoptimering kräver kvartsprisavtal.",
+        "bolagLista": false,
+        "egetAvtal": true,
+        "bolag": [
+          "Vattenfall"
+        ]
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Baseras på Svenska kraftnäts priser för stödtjänster och hur mycket batteriet bidrar. Syns på fakturan, på Mina sidor och i appen."
+      },
+      "avgifter": {
+        "manad": "59 kr/mån",
+        "provision": null,
+        "start": "1 995 kr",
+        "hardvara": "Ingen med vissa växelriktare (aktiveras via molnet), annars från 6 800 kr inkl. installation"
+      },
+      "bindningstid": "Ingen",
+      "uppsagningstid": "Tre veckor",
+      "elomraden": [
+        "SE1",
+        "SE2",
+        "SE3",
+        "SE4"
+      ],
+      "stodtjanster": null,
+      "funktioner": {
+        "arbitrage": {
+          "varde": "ja",
+          "text": "Spotprisoptimering med kvartsprisavtal."
+        },
+        "effekttopp": {
+          "varde": "ja",
+          "text": "Om elnätet har effekttariff."
+        },
+        "solel": {
+          "varde": "ja",
+          "text": "Styrningen räknar med solcellernas produktion."
+        },
+        "lokalFlex": {
+          "varde": "saknas",
+          "text": null
+        },
+        "egenStyrning": {
+          "varde": "nej",
+          "text": "Kan inte kombineras med andra styrtjänster."
+        }
+      },
+      "begransningar": [
+        "Finns i hela landet utom på Gotland.",
+        "Vilka växelriktare och batterier som fungerar visas bara i beställningsformuläret.",
+        "Styr inte laddningen av elbilen."
+      ],
+      "historik": [
+        {
+          "period": "2025",
+          "belopp": "16 406 kr/år mot 13 709 kr/år utan Nätverka",
+          "slag": "exempel",
+          "text": "Vattenfalls lönsamhetsexempel för en villa i SE3 med 20 000 kWh om året, solceller på cirka 7 000 kWh om året och ett batteri på 15 kWh / 9 kW. Summan omfattar all nytta av solceller och batteri, inte bara stödtjänster.",
+          "kalla": "https://www.vattenfall.se/smart-styrning/natverka-batteri/pris-och-lonsamhet/"
+        }
+      ],
+      "kallor": [
+        {
+          "titel": "Vattenfall: Nätverka Batteri",
+          "url": "https://www.vattenfall.se/smart-styrning/natverka-batteri/"
+        },
+        {
+          "titel": "Vattenfall: Priser på Nätverka Batteri",
+          "url": "https://www.vattenfall.se/smart-styrning/natverka-batteri/pris-och-lonsamhet/"
+        },
+        {
+          "titel": "Vattenfall: Checklista för Nätverka Batteri",
+          "url": "https://www.vattenfall.se/smart-styrning/natverka-batteri/installera-natverka/checklista/"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    },
+    {
+      "slug": "enequi",
+      "namn": "ENEQUI",
+      "status": "publicerad",
+      "typ": "partner",
+      "tjanst": "ENEQUI Core och Smart Saver",
+      "kortText": "Energistyrning för hus med batteri, solceller, värmepump och laddbox. Stödtjänster går att ansöka om i appen QuiPower, men kräver Bixia som balansansvarig.",
+      "url": "https://enequi.se/",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "ja",
+        "varmepump": "ja"
+      },
+      "laddboxar": null,
+      "elavtal": {
+        "krav": "Bixia som balansansvarig, alltså ett elhandelsbolag som har Bixia som balansansvarig part.",
+        "bolagLista": false,
+        "egetAvtal": false,
+        "brp": "Bixia"
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Prenumerationen Smart Saver dras av från intäkterna. Utbetalningen sker med två månaders eftersläpning."
+      },
+      "avgifter": {
+        "manad": "Smart Saver-prenumeration, pris inte angivet på sidan vi har kontrollerat",
+        "provision": null,
+        "start": null,
+        "hardvara": "ENEQUI Core"
+      },
+      "bindningstid": null,
+      "uppsagningstid": null,
+      "elomraden": null,
+      "stodtjanster": [
+        "mFRR",
+        "FCR-D upp",
+        "FCR-D ned",
+        "FCR-N"
+      ],
+      "funktioner": {
+        "arbitrage": {
+          "varde": "ja",
+          "text": "Laddar batteriet när elpriset är lågt."
+        },
+        "effekttopp": {
+          "varde": "ja",
+          "text": "Optimerar mot effekt- och tidstariffer."
+        },
+        "solel": {
+          "varde": "ja",
+          "text": "Lagrar och använder egen solel."
+        },
+        "lokalFlex": {
+          "varde": "saknas",
+          "text": null
+        },
+        "egenStyrning": {
+          "varde": "saknas",
+          "text": null
+        }
+      },
+      "begransningar": [
+        "Ansökan prövas och kan ta några veckor. Systemet måste kvalificera sig, bland annat efter storlek.",
+        "Vissa begränsningar beroende på land och elområde, enligt ENEQUI."
+      ],
+      "historik": [],
+      "kallor": [
+        {
+          "titel": "ENEQUI: Högst utbetalda månaden hittills för stödtjänster (2026-05-06)",
+          "url": "https://enequi.se/blogg/hogst-utbetalda-manaden-hittills-for-stodtjanster"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    },
+    {
+      "slug": "emaldo",
+      "namn": "Emaldo Grid Rewards",
+      "status": "publicerad",
+      "typ": "batteritillverkare",
+      "tjanst": "Flexible Grid Rewards",
+      "kortText": "Batteritillverkarens eget program för Emaldo-batterier. I Sverige startar samarbetet med Bixia den 1 januari 2027, och de första batterierna väntas aktiveras cirka åtta veckor senare.",
+      "url": "https://emaldo.com/sv/home/grid-rewards",
+      "enheter": {
+        "batteri": "ja",
+        "elbil": "nej",
+        "varmepump": "nej"
+      },
+      "laddboxar": null,
+      "elavtal": {
+        "krav": "Bixia eller ett godkänt elhandelsbolag som är anslutet till Bixia.",
+        "bolagLista": false,
+        "egetAvtal": false,
+        "brp": "Bixia"
+      },
+      "ersattning": {
+        "modell": "rorlig",
+        "text": "Följer marknaden och varierar från månad till månad. Emaldo betalar för beredskap och igen när kapaciteten används."
+      },
+      "avgifter": {
+        "manad": null,
+        "provision": null,
+        "start": null,
+        "hardvara": "Emaldo-batteri"
+      },
+      "bindningstid": null,
+      "uppsagningstid": null,
+      "elomraden": null,
+      "stodtjanster": null,
+      "funktioner": {
+        "arbitrage": {
+          "varde": "saknas",
+          "text": null
+        },
+        "effekttopp": {
+          "varde": "saknas",
+          "text": null
+        },
+        "solel": {
+          "varde": "saknas",
+          "text": null
+        },
+        "lokalFlex": {
+          "varde": "saknas",
+          "text": null
+        },
+        "egenStyrning": {
+          "varde": "nej",
+          "text": "Systemet måste vara i AI Mode."
+        }
+      },
+      "begransningar": [
+        "Bara Emaldo-batterier.",
+        "Startdatum i Sverige är inte garanterat för det enskilda batteriet.",
+        "Emaldo sköter förkvalificeringen hos Svenska kraftnät."
+      ],
+      "historik": [],
+      "kallor": [
+        {
+          "titel": "Emaldo: Grid Rewards",
+          "url": "https://emaldo.com/sv/home/grid-rewards"
+        }
+      ],
+      "verifierad": "2026-12-25",
+      "fastNiva": null
+    }
+  ],
+  "kontrolleradeUtanErbjudande": [
+    {
+      "namn": "Bixia",
+      "text": "Balansansvarig för bland annat CheckWatt (mFRR), ENEQUI och Emaldo. Vi har inte hittat ett eget erbjudande om stödtjänster till privatpersoner.",
+      "kalla": "https://checkwatt.com/sv/news/forsta-avtalet-kring-mfrr-signerat-med-bixia-och-fler-balansansvariga-pa-gang/"
+    },
+    {
+      "namn": "E.ON",
+      "text": "E.ON:s elhandel finns på CheckWatts lista över kompatibla elhandelsbolag i SE3 och SE4. Vi har inte hittat ett eget virtuellt kraftverk för privatpersoner.",
+      "kalla": "https://checkwatt.se/pdf/KP_elhandelsbolag_kompatibilitet.pdf"
+    },
+    {
+      "namn": "Ntricity",
+      "text": "Mjukvaruföretag som enligt branschnyheter levererar stödtjänster åt bland andra Ferroamp. Säljer inte direkt till hushåll.",
+      "kalla": "https://ferroamp.com/om-ferroamp/nyheter/ferroamp-lamnar-in-ansokan-for-stodtjanster-i-sydsverige/"
+    }
+  ]
+}

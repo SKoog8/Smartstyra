@@ -88,6 +88,11 @@ export default function Page() {
         </li>
       </ul>
 
+      <p>
+        Vill du jämföra alla tjänster? I <Link href="/flexmarknaden">flexmarknaden</Link> ser du vilka som fungerar med ditt
+        batteri och elavtal, och vad de kostar.
+      </p>
+
       <h2>Källor</h2>
       <ul>
         <li>

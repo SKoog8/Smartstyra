@@ -31,6 +31,20 @@ funktioner på varje elbolags egen sida (länkarna finns i filen). Uppdatera bar
 sida, lämna `null` eller tom sträng annars, och sätt `checkedAt` till i dag. Committa separat
 ("Elavtal kontrollerade ÅÅÅÅ-MM-DD").
 
+## 1d. Flexmarknaden (en gång i månaden)
+
+Efter den 5:e varje månad: kör `node scripts/flex-prishistorik.mjs`, som hämtar förra månadens priser från Svenska
+kraftnäts Mimer till `data/flex/svk-priser.json`. Jämför en siffra med Svenska kraftnäts månadsrapport innan du committar
+("Svk-priser ÅÅÅÅ-MM").
+
+Om `checkedAt` i `data/flex/leverantorer.json` är mer än 30 dagar gammalt: kontrollera avgifter, krav och publicerade
+belopp på varje leverantörs egen sida (länkarna står under `kallor`), och kompatibilitetslistorna i
+`data/flex/kompatibilitet.json`. Flowers fasta nivå (`fastNiva` och `historik`) publiceras varje månad. Lägg bara in det du
+kan bekräfta. Saknas uppgiften blir den `null`, som visas som "Uppgift saknas". Hitta aldrig på ersättningar, och blanda
+inte ihop leverantörernas belopp med Svenska kraftnäts priser. En ny leverantör läggs in med `"status": "utkast"` och visas
+inte förrän Martin har godkänt den. Sätt `checkedAt` och `verifierad` till i dag och committa separat
+("Flexmarknaden kontrollerad ÅÅÅÅ-MM-DD").
+
 ## 2. Välj ämne
 
 Ta den första punkten i `docs/guide-ideer.md` som inte är avbockad. Kontrollera i `src/lib/guides.ts` att

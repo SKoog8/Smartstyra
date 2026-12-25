@@ -9,6 +9,7 @@ const NAV = [
   ["/tester", "Tester"],
   ["/elavtal", "Elavtal"],
   ["/solceller-batteri-laddbox", "Solceller, batteri och laddbox"],
+  ["/flexmarknaden", "Flexmarknaden"],
   ["/lonar-sig-kvartspris", "Räkna kvartspris"],
   ["/om", "Om oss"],
 ];

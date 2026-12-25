@@ -1,0 +1,254 @@
+{
+  "checkedAt": "2026-12-25",
+  "note": "En post gäller en modell (id) eller ett helt märke (marke). Saknas post används leverantörens standard: \"ej\" om leverantören har publicerat en fullständig lista, annars \"ej-verifierad\". Status: bekraftad, villkor, ej, ej-verifierad.",
+  "leverantorer": {
+    "checkwatt": {
+      "komplettLista": true,
+      "listarBatterier": false,
+      "kalla": "https://checkwatt.se/pdf/KP_checkwatt_CM10_kompatibilitet.pdf",
+      "notis": "CheckWatts lista utgår från växelriktaren. Batteriet styrs via växelriktaren."
+    },
+    "flower": {
+      "komplettLista": true,
+      "listarBatterier": true,
+      "kalla": "https://www.flower.se/hub/kompatibilitet/",
+      "notis": "Flower stöder i dag bara en hub, en växelriktare och ett batteri."
+    },
+    "svea-solar": {
+      "komplettLista": true,
+      "listarBatterier": false,
+      "kalla": "https://sveasolar.se/sunbeam/stodtjanster/",
+      "notis": "Svea Solar anger märken men inte modeller."
+    },
+    "greenely": {
+      "komplettLista": true,
+      "listarBatterier": false,
+      "kalla": "https://support.greenely.com/sv/articles/10242624-vilka-batterier-kan-jag-koppla-upp-till-greenelys-app-och-virtuella-kraftverk",
+      "notis": "Greenely skriver att Pixii Home är det enda batteri som kan anslutas i dag. Fyra märken finns i ett pilotprojekt."
+    },
+    "emaldo": {
+      "komplettLista": true,
+      "listarBatterier": false,
+      "kalla": "https://emaldo.com/sv/home/grid-rewards",
+      "notis": "Programmet gäller bara Emaldos egna batterier."
+    },
+    "tibber": {
+      "komplettLista": false,
+      "listarBatterier": false,
+      "kalla": "https://support.tibber.com/hc/en-us/articles/48376513853969-Supported-smart-batteries",
+      "notis": "Tibber hänvisar till listan i appen under Power-ups. Vilka funktioner som finns beror på märke och modell."
+    },
+    "vattenfall": {
+      "komplettLista": false,
+      "listarBatterier": false,
+      "kalla": "https://www.vattenfall.se/smart-styrning/natverka-batteri/installera-natverka/checklista/",
+      "notis": "Vattenfall visar vilka växelriktare och batterier som fungerar först i beställningsformuläret."
+    },
+    "enequi": {
+      "komplettLista": false,
+      "listarBatterier": false,
+      "kalla": "https://enequi.se/",
+      "notis": "ENEQUI har inte publicerat en lista som vi har kunnat kontrollera."
+    }
+  },
+  "marken": [
+    {
+      "slug": "huawei",
+      "namn": "Huawei",
+      "sida": true,
+      "modeller": [
+        { "id": "huawei-ktl-m0", "namn": "SUN2000 KTL-M0 (3–10 kW)", "typ": "vaxelriktare" },
+        { "id": "huawei-ktl-m1", "namn": "SUN2000 KTL-M1 (3–10 kW)", "typ": "vaxelriktare" },
+        { "id": "huawei-mb0", "namn": "SUN2000 MB0 (12–25 kW)", "typ": "vaxelriktare" },
+        { "id": "huawei-map0", "namn": "SUN2000 MAP0 (5–12 kW)", "typ": "vaxelriktare" },
+        { "id": "huawei-luna-s0", "namn": "LUNA2000 S0", "typ": "batteri" },
+        { "id": "huawei-luna-s1", "namn": "LUNA2000 S1", "typ": "batteri" }
+      ]
+    },
+    {
+      "slug": "sungrow",
+      "namn": "Sungrow",
+      "sida": true,
+      "modeller": [
+        { "id": "sungrow-sh-rt", "namn": "SH-RT (5–10 kW)", "typ": "vaxelriktare" },
+        { "id": "sungrow-sh-t", "namn": "SH-T", "typ": "vaxelriktare" },
+        { "id": "sungrow-sbr", "namn": "SBR", "typ": "batteri" },
+        { "id": "sungrow-sbh", "namn": "SBH", "typ": "batteri" }
+      ]
+    },
+    {
+      "slug": "saj",
+      "namn": "SAJ",
+      "sida": true,
+      "modeller": [
+        { "id": "saj-h2", "namn": "H2", "typ": "vaxelriktare" },
+        { "id": "saj-hs2", "namn": "HS2", "typ": "vaxelriktare" },
+        { "id": "saj-hs3", "namn": "HS3", "typ": "system" },
+        { "id": "saj-b2", "namn": "B2", "typ": "batteri" }
+      ]
+    },
+    {
+      "slug": "goodwe",
+      "namn": "GoodWe",
+      "sida": false,
+      "modeller": [
+        { "id": "goodwe-et", "namn": "ET (5–10 kW)", "typ": "vaxelriktare" },
+        { "id": "goodwe-et-plus", "namn": "ET Plus+", "typ": "vaxelriktare" },
+        { "id": "goodwe-et-15-30", "namn": "ET (15–30 kW)", "typ": "vaxelriktare" },
+        { "id": "goodwe-bt", "namn": "BT", "typ": "vaxelriktare" }
+      ]
+    },
+    {
+      "slug": "solax",
+      "namn": "SolaX",
+      "sida": false,
+      "modeller": [
+        { "id": "solax-powerall", "namn": "PowerAll", "typ": "system" },
+        { "id": "solax-x3-g4", "namn": "X3 Hybrid G4", "typ": "vaxelriktare" },
+        { "id": "solax-x3-ultra", "namn": "X3-ULTRA", "typ": "vaxelriktare" },
+        { "id": "solax-x3-ies", "namn": "X3-IES", "typ": "vaxelriktare" }
+      ]
+    },
+    {
+      "slug": "sigenergy",
+      "namn": "Sigenergy",
+      "sida": false,
+      "modeller": [{ "id": "sigenergy-sigenstor", "namn": "SigenStor", "typ": "system" }]
+    },
+    {
+      "slug": "fronius",
+      "namn": "Fronius",
+      "sida": false,
+      "modeller": [{ "id": "fronius-gen24", "namn": "Primo/Symo GEN24 och GEN24 Plus", "typ": "vaxelriktare" }]
+    },
+    {
+      "slug": "solaredge",
+      "namn": "SolarEdge",
+      "sida": false,
+      "modeller": [
+        { "id": "solaredge-rwb48", "namn": "SE5K–SE10K-RWB48", "typ": "vaxelriktare" },
+        { "id": "solaredge-rws", "namn": "SE5K–SE10K-RWS", "typ": "vaxelriktare" }
+      ]
+    },
+    {
+      "slug": "foxess",
+      "namn": "FoxESS",
+      "sida": false,
+      "modeller": [
+        { "id": "foxess-h3-e", "namn": "H3-E (5–12 kW)", "typ": "vaxelriktare" },
+        { "id": "foxess-ac3-e", "namn": "AC3-E (5–10 kW)", "typ": "vaxelriktare" },
+        { "id": "foxess-h3-smart", "namn": "H3-Smart", "typ": "vaxelriktare" }
+      ]
+    },
+    {
+      "slug": "deye",
+      "namn": "Deye",
+      "sida": false,
+      "modeller": [
+        { "id": "deye-sg04lp3", "namn": "SUN-SG04LP3 (5–12 kW)", "typ": "vaxelriktare" },
+        { "id": "deye-sg01hp3", "namn": "SUN-SG01HP3 (5–50 kW)", "typ": "vaxelriktare" }
+      ]
+    },
+    {
+      "slug": "growatt",
+      "namn": "Growatt",
+      "sida": false,
+      "modeller": [
+        { "id": "growatt-mod-xh", "namn": "MOD 3–10KTL3-XH", "typ": "vaxelriktare" },
+        { "id": "growatt-mid-xh", "namn": "MID 11–30KTL3-XH", "typ": "vaxelriktare" }
+      ]
+    },
+    {
+      "slug": "byd",
+      "namn": "BYD",
+      "sida": false,
+      "modeller": [{ "id": "byd-hvs", "namn": "Battery-Box HVS", "typ": "batteri" }]
+    },
+    {
+      "slug": "pylontech",
+      "namn": "Pylontech",
+      "sida": false,
+      "modeller": [{ "id": "pylontech", "namn": "Pylontech-batterier", "typ": "batteri" }]
+    },
+    {
+      "slug": "tesla",
+      "namn": "Tesla",
+      "sida": false,
+      "modeller": [{ "id": "tesla-powerwall", "namn": "Powerwall", "typ": "system" }]
+    },
+    {
+      "slug": "pixii",
+      "namn": "Pixii",
+      "sida": false,
+      "modeller": [{ "id": "pixii-home", "namn": "Pixii Home", "typ": "system" }]
+    },
+    {
+      "slug": "homevolt",
+      "namn": "Homevolt",
+      "sida": false,
+      "modeller": [{ "id": "homevolt", "namn": "Homevolt", "typ": "system" }]
+    },
+    {
+      "slug": "emaldo",
+      "namn": "Emaldo",
+      "sida": false,
+      "modeller": [{ "id": "emaldo", "namn": "Emaldo-batteri", "typ": "system" }]
+    }
+  ],
+  "poster": [
+    { "lev": "checkwatt", "id": "huawei-ktl-m0", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "huawei-ktl-m1", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "huawei-mb0", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "huawei-map0", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "sungrow-sh-rt", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "goodwe-et", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "goodwe-et-plus", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "goodwe-et-15-30", "status": "villkor", "text": "Kräver Wifi+LAN-dongle 2.0." },
+    { "lev": "checkwatt", "id": "goodwe-bt", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "solax-powerall", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "solax-x3-g4", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "solax-x3-ultra", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "solax-x3-ies", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "sigenergy-sigenstor", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "saj-hs3", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "saj-hs2", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "saj-h2", "status": "villkor", "text": "Kräver dongeln Wifi+LAN+Cloud AIO3." },
+    { "lev": "checkwatt", "id": "fronius-gen24", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "solaredge-rwb48", "status": "villkor", "text": "I pilotfas för villor." },
+    { "lev": "checkwatt", "id": "solaredge-rws", "status": "villkor", "text": "I pilotfas för villor." },
+    { "lev": "checkwatt", "id": "foxess-h3-e", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "foxess-ac3-e", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "foxess-h3-smart", "status": "villkor", "text": "I pilotfas för villor." },
+    { "lev": "checkwatt", "id": "deye-sg04lp3", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "deye-sg01hp3", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "growatt-mod-xh", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "growatt-mid-xh", "status": "bekraftad" },
+    { "lev": "checkwatt", "id": "pixii-home", "status": "bekraftad" },
+
+    { "lev": "flower", "id": "huawei-ktl-m1", "status": "villkor", "text": "Kräver rätt wifi-dongel och mjukvara." },
+    { "lev": "flower", "id": "huawei-mb0", "status": "villkor", "text": "Kräver rätt wifi-dongel och mjukvara." },
+    { "lev": "flower", "id": "huawei-luna-s0", "status": "bekraftad" },
+    { "lev": "flower", "id": "huawei-luna-s1", "status": "bekraftad" },
+    { "lev": "flower", "id": "saj-h2", "status": "villkor", "text": "Kräver rätt wifi-dongel och mjukvara." },
+    { "lev": "flower", "id": "saj-hs2", "status": "villkor", "text": "Kräver rätt wifi-dongel och mjukvara." },
+    { "lev": "flower", "id": "saj-b2", "status": "bekraftad" },
+    { "lev": "flower", "id": "sungrow-sh-rt", "status": "villkor", "text": "Kräver rätt wifi-dongel och mjukvara." },
+    { "lev": "flower", "id": "sungrow-sh-t", "status": "villkor", "text": "Kräver rätt wifi-dongel och mjukvara." },
+    { "lev": "flower", "id": "sungrow-sbr", "status": "bekraftad" },
+    { "lev": "flower", "id": "sungrow-sbh", "status": "bekraftad" },
+    { "lev": "flower", "id": "byd-hvs", "status": "bekraftad", "text": "Tillsammans med Sungrow SH-RT eller SH-T." },
+
+    { "lev": "svea-solar", "marke": "huawei", "status": "villkor", "text": "Svea Solar anger märket men inte vilka modeller. Fråga om just din modell." },
+    { "lev": "svea-solar", "marke": "saj", "status": "villkor", "text": "Svea Solar anger märket men inte vilka modeller. Fråga om just din modell." },
+    { "lev": "svea-solar", "marke": "homevolt", "status": "villkor", "text": "Svea Solar anger märket men inte vilka modeller. Fråga om just din modell." },
+
+    { "lev": "greenely", "id": "pixii-home", "status": "bekraftad" },
+    { "lev": "greenely", "marke": "huawei", "status": "villkor", "text": "Pilotprojekt i SE3 och SE4. Intresseanmälan hos Greenely." },
+    { "lev": "greenely", "marke": "sigenergy", "status": "villkor", "text": "Pilotprojekt i SE3 och SE4. Intresseanmälan hos Greenely." },
+    { "lev": "greenely", "marke": "sungrow", "status": "villkor", "text": "Pilotprojekt i SE3 och SE4. Intresseanmälan hos Greenely." },
+    { "lev": "greenely", "marke": "goodwe", "status": "villkor", "text": "Pilotprojekt i SE3 och SE4. Intresseanmälan hos Greenely." },
+    { "lev": "greenely", "id": "saj-hs3", "status": "ej", "text": "Styrs i SAJ:s app och blir tillgängligt i Greenely-appen under 2027 enligt Greenely." },
+
+    { "lev": "emaldo", "marke": "emaldo", "status": "villkor", "text": "Systemet ska vara i AI Mode och elavtalet ska vara anslutet till Bixia. Start i Sverige tidigast i början av 2027." }
+  ]
+}

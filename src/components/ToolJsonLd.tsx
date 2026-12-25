@@ -2,8 +2,20 @@ import JsonLd from "@/components/JsonLd";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 // Strukturerad data för sajtens verktyg: en gratis webbapp utan inloggning, och var den ligger på sajten.
-export default function ToolJsonLd({ name, description, path }: { name: string; description: string; path: string }) {
+export default function ToolJsonLd({
+  name,
+  description,
+  path,
+  crumbs,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  // Sidans plats på sajten, utan Start. Standard är bara sidan själv.
+  crumbs?: { name: string; path: string }[];
+}) {
   const url = `${SITE_URL}${path}`;
+  const steg = crumbs ?? [{ name, path }];
   return (
     <JsonLd
       data={{
@@ -26,7 +38,7 @@ export default function ToolJsonLd({ name, description, path }: { name: string; 
             "@type": "BreadcrumbList",
             itemListElement: [
               { "@type": "ListItem", position: 1, name: "Start", item: `${SITE_URL}/` },
-              { "@type": "ListItem", position: 2, name, item: url },
+              ...steg.map((c, i) => ({ "@type": "ListItem", position: i + 2, name: c.name, item: `${SITE_URL}${c.path}` })),
             ],
           },
         ],

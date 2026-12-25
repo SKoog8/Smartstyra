@@ -7,6 +7,7 @@ import { TOPICS } from "@/lib/topics";
 import { AREAS, areaPath } from "@/lib/elpris";
 import elavtal from "../../data/elavtal.json";
 import solBatteri from "../../data/sol-batteri-laddbox.json";
+import { FLEX_CHECKED, KOMP_CHECKED, LEVERANTORER, LOKALA_CHECKED, MARKEN, SVK } from "@/lib/flex";
 
 // Senaste ändringsdatum för sidor som inte har ett eget datum i data. Uppdatera när sidan ändras.
 const PAGE_UPDATED = {
@@ -65,6 +66,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/ditt-hus`, lastModified: PAGE_UPDATED.dittHus, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/elavtal`, lastModified: elavtal.checkedAt, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/solceller-batteri-laddbox`, lastModified: solBatteri.checkedAt, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/flexmarknaden`, lastModified: FLEX_CHECKED, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/flexmarknaden/jamfor`, lastModified: FLEX_CHECKED, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/flexmarknaden/aggregatorer`, lastModified: FLEX_CHECKED, changeFrequency: "monthly", priority: 0.7 },
+    ...LEVERANTORER.map((l) => ({
+      url: `${SITE_URL}/flexmarknaden/aggregatorer/${l.slug}`,
+      lastModified: l.verifierad,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+    { url: `${SITE_URL}/flexmarknaden/kompatibilitet`, lastModified: KOMP_CHECKED, changeFrequency: "monthly", priority: 0.7 },
+    ...MARKEN.filter((m) => m.sida).map((m) => ({
+      url: `${SITE_URL}/flexmarknaden/kompatibilitet/${m.slug}`,
+      lastModified: KOMP_CHECKED,
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
+    { url: `${SITE_URL}/flexmarknaden/kalkylator`, lastModified: SVK.fetched, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/flexmarknaden/prishistorik`, lastModified: SVK.fetched, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/flexmarknaden/lokala-flexmarknader`, lastModified: LOKALA_CHECKED, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/flexmarknaden/checkwatt-vs-flower`, lastModified: FLEX_CHECKED, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}/lonar-sig-kvartspris`, lastModified: PAGE_UPDATED.kvartsKalkyl, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/kalkylator`, lastModified: PAGE_UPDATED.kalkylator, changeFrequency: "yearly", priority: 0.6 },
     { url: `${SITE_URL}/om`, lastModified: PAGE_UPDATED.om, changeFrequency: "yearly", priority: 0.3 },
