@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ToolJsonLd from "@/components/ToolJsonLd";
 import PageIntro from "@/components/PageIntro";
 import SavingsCalculator from "@/components/SavingsCalculator";
 import Faq from "@/components/Faq";
@@ -108,6 +109,7 @@ export default function CalculatorPage() {
           />
         </section>
       </main>
+      <ToolJsonLd name="Kalkylator: vad kan du spara på elräkningen?" description="Räkna på vad lägre inomhustemperatur, flyttad förbrukning och mindre standby kan spara i just ditt hus." path="/kalkylator" />
       <Footer />
     </div>
   );

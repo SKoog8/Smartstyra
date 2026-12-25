@@ -117,6 +117,14 @@ git push origin main
 
 Om pushen misslyckas för att main har ändrats: `git pull --rebase origin main`, bygg igen och pusha.
 
+När sidan är live (Vercel tar ungefär 90 sekunder) meddelar du Bing och andra sökmotorer via IndexNow:
+
+```
+node scripts/indexnow.mjs /guider/<slug>
+```
+
+Går anropet inte fram från miljön du kör i gör det inget. Sitemapen läses ändå av sökmotorerna.
+
 ## 7. Sammanfatta
 
 Avsluta med en kort sammanfattning på svenska till Martin:

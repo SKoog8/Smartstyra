@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "smart-elstyrning-villa",
+    art: "app",
+    related: ["flytta-elforbrukningen-till-billiga-timmar", "kvartspris", "home-assistant-for-elstyrning"],
+    title: "Smart elstyrning i villan: vad lönar sig att styra och hur mycket sparar du?",
+    seoTitle: "Smart elstyrning i villan – vad lönar sig?",
+    description:
+      "Vad smart elstyrning är, vilka prylar som lönar sig mest att styra efter elpriset och hur mycket det gav per elområde det senaste året, med system jämförda.",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    minutes: 8,
+    tone: "clay",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "stall-in-varmekurvan-mitsubishi-ecodan",
     art: "kurva",
     related: ["stall-in-varmekurvan-daikin-altherma", "stall-in-varmekurvan-panasonic-aquarea", "styr-bergvarmepumpen-efter-elpriset"],

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ToolJsonLd from "@/components/ToolJsonLd";
 import PageIntro from "@/components/PageIntro";
 import HusPlan from "@/components/HusPlan";
 import Faq from "@/components/Faq";
@@ -98,6 +99,7 @@ export default function DittHusPage() {
           />
         </section>
       </main>
+      <ToolJsonLd name="Elplan för ditt hus" description="Svara på fem frågor om huset och få en plan för hur du sänker elräkningen, med ungefärlig besparing i kronor för varje åtgärd." path="/ditt-hus" />
       <Footer />
     </div>
   );

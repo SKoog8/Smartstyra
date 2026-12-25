@@ -14,7 +14,16 @@ import { CATEGORIES } from "@/lib/products";
 import { TESTS } from "@/lib/tests";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+const HOME_TITLE = "Smartstyra – Smart elstyrning som sänker elräkningen i villan";
+const HOME_DESCRIPTION =
+  "Smartstyra hjälper villaägare att sänka elräkningen med smart elstyrning, kvartspris och rätt inställningar – med guider, tester och kalkylatorer.";
+
+export const metadata: Metadata = {
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: { type: "website", siteName: "Smartstyra", locale: "sv_SE", title: HOME_TITLE, description: HOME_DESCRIPTION, url: "/" },
+};
 
 const WAYS = [
   {
@@ -219,8 +228,25 @@ export default function Home() {
         data={{
           "@context": "https://schema.org",
           "@graph": [
-            { "@type": "WebSite", name: SITE_NAME, url: SITE_URL, inLanguage: "sv-SE" },
-            { "@type": "Organization", name: SITE_NAME, url: SITE_URL, logo: `${SITE_URL}/apple-icon` },
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_URL}/#website`,
+              name: SITE_NAME,
+              url: SITE_URL,
+              inLanguage: "sv-SE",
+              description: HOME_DESCRIPTION,
+              publisher: { "@id": `${SITE_URL}/#organization` },
+            },
+            {
+              "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
+              name: SITE_NAME,
+              url: SITE_URL,
+              logo: `${SITE_URL}/apple-icon`,
+              description: HOME_DESCRIPTION,
+              founder: { "@id": `${SITE_URL}/om/martin#person` },
+              knowsAbout: ["Smart elstyrning", "Kvartspris", "Värmepumpar", "Elbilsladdning", "Solceller", "Hembatterier", "Effektavgift", "Home Assistant"],
+            },
           ],
         }}
       />

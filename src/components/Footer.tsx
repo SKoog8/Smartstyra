@@ -10,6 +10,8 @@ const COLUMNS: [string, [string, string][]][] = [
       ["/amnen/varme", "Värme och värmepumpar"],
       ["/amnen/elavtal-och-elnat", "Elavtal och elnät"],
       ["/amnen/smarta-hem", "Smarta hem"],
+      ["/amnen/elbil-och-laddning", "Elbil och laddning"],
+      ["/amnen/solceller-och-batteri", "Solceller och batteri"],
     ],
   ],
   [

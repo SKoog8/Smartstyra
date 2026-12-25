@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ToolJsonLd from "@/components/ToolJsonLd";
 import PageIntro from "@/components/PageIntro";
 import KvartsKalkyl from "@/components/KvartsKalkyl";
 import Faq from "@/components/Faq";
@@ -74,6 +75,7 @@ export default function Page() {
           />
         </section>
       </main>
+      <ToolJsonLd name="Lönar sig kvartspris? Kalkylator med riktiga elpriser" description="Jämför vad kvartspris hade kostat mot rörligt månadspris, med din egen förbrukning eller uppladdad timförbrukning från nätbolaget." path="/lonar-sig-kvartspris" />
       <Footer />
     </div>
   );
