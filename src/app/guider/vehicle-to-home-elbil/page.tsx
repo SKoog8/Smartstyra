@@ -134,6 +134,11 @@ export default function Page() {
         själv. Det kostar extra och kan behöva nätbolagets godkännande. Är reservkraft ditt skäl att köpa, få
         funktionen skriftligt i offerten.
       </p>
+      <p>
+        Vill du bara ha ström till lampor, router och kyl under ett avbrott finns enklare lösningar. Beredskapshyllan
+        går igenom dem i guiden om{" "}
+        <a href="https://www.beredskapshyllan.se/guider/valj-portabel-kraftstation">portabel kraftstation som reservkraft</a>.
+      </p>
 
       <h2>Sliter det på bilens batteri?</h2>
       <p>

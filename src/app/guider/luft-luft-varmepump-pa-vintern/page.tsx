@@ -182,6 +182,11 @@ export default function Page() {
           </tbody>
         </table>
       </div>
+      <p>
+        Värmepumpen stannar om strömmen går. Hur länge huset håller värmen och vad du kan göra då står i
+        Beredskapshyllans guide om{" "}
+        <a href="https://www.beredskapshyllan.se/guider/hall-varmen-vid-stromavbrott">att hålla värmen vid strömavbrott</a>.
+      </p>
 
       <h2>Källor</h2>
       <ul>

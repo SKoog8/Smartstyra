@@ -151,6 +151,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Vill du ha reservkraft:</strong> kontrollera vilka tillbehör som krävs och att de ingår i offerten.
+          Vad solceller och batteri klarar vid ett strömavbrott står i Beredskapshyllans guide om{" "}
+          <a href="https://www.beredskapshyllan.se/guider/solceller-och-batteri-som-reservkraft">solceller och batteri som reservkraft</a>.
         </li>
         <li>
           <strong>Vill du låta batteriet styras efter elpriset:</strong> kontrollera att systemet fungerar med den
