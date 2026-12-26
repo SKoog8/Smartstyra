@@ -14,9 +14,13 @@ export default function Page() {
   return (
     <ArticlePage title={meta.title} subtitle={meta.description} path={path} guide={meta}>
       <p>
-        <strong>Kort svar: något elstöd för 2027 är inte beslutat.</strong> Regeringens högkostnadsskydd gäller bara
-        2026. Stöd för oktober, november och eventuellt december 2026 betalas däremot ut under vårvintern 2027. Här är vad
-        som gäller, och vad du kan göra medan du väntar.
+        <strong>Elstödet för oktober, november och eventuellt december 2026 betalas ut under vårvintern 2027.</strong>{" "}
+        Något exakt datum är inte bestämt, enligt Försäkringskassan. Du behöver inte ansöka. I elområde 3 är stödet 35 öre
+        per kWh för november, och i elområde 4 är det 7 öre för oktober och 1,14 kr för november.
+      </p>
+      <p>
+        För elpriserna under själva 2027 har riksdagen avsatt två miljarder kronor, så att regeringen ska kunna aktivera ett
+        fortsatt elstöd under första halvåret. Hur det stödet ska se ut är inte klart.
       </p>
 
       <h2>Vad är beslutat?</h2>
@@ -33,9 +37,9 @@ export default function Page() {
           blir det stöd även för december.
         </li>
         <li>
-          <strong>2027:</strong> regeringen skriver att ett högkostnadsskydd är beslutat för 2026 och att det saknas ett
-          sådant beslut för 2027. Energimarknadsbyrån skriver att det därför är oklart om det kommer att finnas något
-          motsvarande skydd om elpriserna blir höga efter årsskiftet.
+          <strong>Januari–juni 2027:</strong> riksdagen beslutade den 16 december 2026 att skjuta till två miljarder
+          kronor. Syftet är att regeringen ska kunna aktivera ett fortsatt elstöd under första halvåret. Vi har inte hittat
+          något beslut om prisgräns, belopp eller utbetalning.
         </li>
       </ul>
       <p>
@@ -43,7 +47,7 @@ export default function Page() {
         <Link href="/guider/hogkostnadsskydd-el">guiden om högkostnadsskyddet</Link>.
       </p>
 
-      <h2>Hur mycket blev stödet per kWh?</h2>
+      <h2>Hur mycket elstöd får du i elområde 3 och 4?</h2>
       <div className="table-wrap">
         <table>
           <thead>
@@ -62,8 +66,7 @@ export default function Page() {
         </table>
       </div>
       <p>
-        Siffrorna kommer från regeringens frågor och svar. För elområde 3 i november har vi räknat stödet från det
-        medelpris regeringen anger, cirka 1,85 kr, minus gränsen 1,50 kr.
+        Siffrorna kommer från regeringens frågor och svar. Elområde 1 och 2 får inget stöd för oktober eller november.
       </p>
       <Callout title="Räkneexempel: november i elområde 3" tone="butter">
         <p>
@@ -73,20 +76,36 @@ export default function Page() {
         </p>
       </Callout>
 
-      <h2>När och hur betalas elstödet ut?</h2>
+      <h2>När betalas elstödet ut 2027?</h2>
       <p>
-        Försäkringskassan betalar ut stödet. Stöd för oktober, november och december 2026 betalas ut samlat under
-        vårvintern 2027. Har du anmält kontouppgifter till Försäkringskassan vid tidigare elstöd behöver du inte göra
-        något. Annars bör du anmäla dem när Försäkringskassan meddelar att det går – stödet betalas ut ändå, men det tar
-        längre tid. Har du flera bostäder, till exempel ett fritidshus, får du stöd för båda om de ligger i ett elområde
-        som får stöd.
+        Försäkringskassan betalar ut stödet för oktober, november och eventuellt december 2026 samlat under vårvintern
+        2027. Exakt dag är inte bestämd. Du får ett beslutsbrev med posten eller i din digitala brevlåda, och brevet kan
+        komma före pengarna.
       </p>
 
-      <h2>Räkna inte med stöd i januari</h2>
+      <h2>Vad behöver du göra?</h2>
       <p>
-        Eftersom inget skydd är beslutat för 2027 bör du räkna med att betala hela elpriset i januari och februari om
-        priserna fortsätter vara höga. Det som skyddar dig oavsett politiska beslut är att använda mindre el och flytta
-        det som går till billiga timmar.
+        Du behöver inte ansöka. Försäkringskassan får uppgifter om din förbrukning från elnätsföretaget. Pengarna sätts in
+        på det konto du har anmält till <a href="https://www.swedbank.se/privat/betala-och-overfora/konton/anmal-konto-till-swedbanks-kontoregister.html">Swedbanks
+        kontoregister</a>, även om du har en annan bank. Har du inte anmält något konto, eller vill byta, är det där du gör
+        det. Finns inget konto där letar Försäkringskassan efter ett konto hos sig själva eller Pensionsmyndigheten. Annars
+        får du en utbetalningsavi.
+      </p>
+      <p>
+        Har du flera bostäder, till exempel ett fritidshus, får du stöd för båda om de ligger i ett elområde som får stöd.
+      </p>
+      <Callout title="Se upp för bedragare" tone="clay">
+        <p>
+          Försäkringskassan varnar för falska mejl, sms och samtal. Klicka aldrig på en länk som ber dig fylla i
+          bankuppgifter. Skriv själv in adressen till Försäkringskassan eller Swedbank.
+        </p>
+      </Callout>
+
+      <h2>Räkna inte med stöd i januari än</h2>
+      <p>
+        Det finns pengar avsatta för första halvåret 2027, men inget beslut som talar om vad du får. Räkna därför med att
+        betala hela elpriset tills regeringen har gett besked. Det som skyddar dig oavsett politiska beslut är att använda
+        mindre el och flytta det som går till billiga timmar.
       </p>
       <ul>
         <li>
@@ -109,10 +128,15 @@ export default function Page() {
           </a>
         </li>
         <li>
-          Energimarknadsbyrån:{" "}
-          <a href="https://www.energimarknadsbyran.se/nyheter/nyhetsarkiv/2026/hogkostnadsskyddet-for-el-aktiveras-sa-fungerar-det/">
-            Högkostnadsskyddet för el aktiveras – så fungerar det
-          </a>
+          Regeringen:{" "}
+          <a href="https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-har-beslutat-om-utbetalningarna-av-elstodet/">
+            Regeringen har beslutat om utbetalningarna av elstödet
+          </a>{" "}
+          (17 december 2026)
+        </li>
+        <li>
+          Försäkringskassan:{" "}
+          <a href="https://www.forsakringskassan.se/privatperson/utbetalning-av-elstod-2027">Utbetalning av elstöd 2027</a>
         </li>
       </ul>
 
@@ -120,12 +144,16 @@ export default function Page() {
         title="Vanliga frågor"
         items={[
           {
-            q: "Blir det elstöd 2027?",
-            a: "Inget är beslutat. Regeringens högkostnadsskydd gäller bara 2026, och för 2027 saknas ett sådant beslut.",
+            q: "När betalas elstödet ut 2027?",
+            a: "Under vårvintern 2027, enligt Försäkringskassan. Någon exakt dag är inte bestämd. Stödet för oktober, november och eventuellt december 2026 betalas ut samlat.",
           },
           {
-            q: "När betalas elstödet för november ut?",
-            a: "Stödet för oktober, november och eventuellt december 2026 betalas ut samlat av Försäkringskassan under vårvintern 2027.",
+            q: "Blir det elstöd för 2027?",
+            a: "Riksdagen har avsatt två miljarder kronor så att regeringen ska kunna aktivera ett fortsatt elstöd under första halvåret 2027. Hur stort det blir och vad som krävs är inte klart.",
+          },
+          {
+            q: "Får man elstöd om man har fast pris?",
+            a: "Ja. Alla hushåll med avtal hos ett elnätsföretag omfattas, och stödet räknas på medelpriset i elområdet, inte på ditt eget elavtal.",
           },
           {
             q: "Får jag elstöd för december?",

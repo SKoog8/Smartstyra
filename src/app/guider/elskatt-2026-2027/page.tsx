@@ -15,8 +15,8 @@ export default function Page() {
     <ArticlePage title={meta.title} subtitle={meta.description} path={path} guide={meta}>
       <p>
         <strong>Elskatten – egentligen energiskatt på el – är 36,0 öre per kilowattimme 2026 och blir 36,2 öre per
-        kilowattimme 2027.</strong> Båda beloppen är utan moms. Med 25 procent moms blir det 45,0 öre 2026 och 45,25 öre
-        2027. Skatten tas ut på varje kilowattimme du använder, oavsett vad elen kostar.
+        kilowattimme den 1 januari 2027. Regeringen föreslår att den sänks tillbaka till 36,0 öre den 1 februari.</strong> Beloppen är utan moms. Med 25 procent moms blir det 45,0 respektive 45,25 öre. Den 26 december 2026 hade
+        riksdagen inte beslutat om förslaget. Skatten tas ut på varje kilowattimme du använder, oavsett vad elen kostar.
       </p>
 
       <h2>Elskatten år för år</h2>
@@ -38,7 +38,8 @@ export default function Page() {
             <tr><td>2024</td><td>42,8</td><td>53,5</td></tr>
             <tr><td>2025</td><td>43,9</td><td>54,9</td></tr>
             <tr><td>2026</td><td>36,0</td><td>45,0</td></tr>
-            <tr><td>2027</td><td>36,2</td><td>45,25</td></tr>
+            <tr><td>2027 (från 1 januari)</td><td>36,2</td><td>45,25</td></tr>
+            <tr><td>2027 (från 1 februari, förslag)</td><td>36,0</td><td>45,0</td></tr>
           </tbody>
         </table>
       </div>
@@ -47,23 +48,27 @@ export default function Page() {
         öre, en sänkning med 7,9 öre per kWh utan moms – knappt 10 öre med moms.
       </p>
 
-      <h2>Varför höjs elskatten 2027?</h2>
+      <h2>Höjs elskatten 2027?</h2>
       <p>
         Energiskatten räknas om varje år efter inflationen. Regeringen har genom en förordning från november 2026
-        fastställt det omräknade beloppet för 2027 till 36,2 öre per kWh. En promemoria från Finansdepartementet i mars
-        2026 föreslog att indexeringen skulle slopas och skatten låsas på 36,0 öre 2027. Den sänkningen är inte det som
-        gäller i dag – förordningen säger 36,2 öre. Ändras det dyker det upp hos Skatteverket.
+        fastställt det omräknade beloppet för 2027 till 36,2 öre per kWh. Det är det som gäller från den 1 januari.
+      </p>
+      <p>
+        Den 21 december 2026 lämnade regeringen en extra ändringsbudget till riksdagen, där skatten sänks till 36,0 öre från
+        den 1 februari 2027. Säger riksdagen ja gäller det högre beloppet alltså bara i januari. Vi uppdaterar guiden när
+        beslutet finns.
       </p>
 
       <h2>Vad betyder det för dig?</h2>
       <p>
-        Skillnaden mellan 2026 och 2027 är 0,2 öre utan moms, 0,25 öre med moms. För en villa med elvärme som använder
-        20 000 kWh om året blir det 50 kronor mer under 2027. Det märks knappt jämfört med hur elpriset svänger.
+        Skillnaden mellan 36,0 och 36,2 öre är 0,25 öre per kWh med moms. För en villa med elvärme som använder 20 000 kWh
+        om året blir det 50 kronor mer om det högre beloppet gäller hela 2027. Går förslaget igenom blir det bara några
+        kronor: använder huset 2 500 kWh i januari kostar höjningen drygt 6 kronor. Det märks knappt jämfört med hur elpriset svänger.
       </p>
       <Callout title="Räkneexempel: elskatten för en villa" tone="butter">
         <p>
-          Antag att huset använder 20 000 kWh om året. 2027 blir energiskatten 20 000 × 0,362 kr = 7 240 kr utan moms,
-          eller 9 050 kr med moms. Med 2025 års skatt hade samma förbrukning kostat 20 000 × 0,439 × 1,25 = 10 975 kr.
+          Antag att huset använder 20 000 kWh om året. Med 36,2 öre hela året blir energiskatten 20 000 × 0,362 kr = 7 240 kr utan
+          moms, eller 9 050 kr med moms. Med 36,0 öre blir den 9 000 kr med moms. Med 2025 års skatt hade samma förbrukning kostat 20 000 × 0,439 × 1,25 = 10 975 kr.
           Förbrukningen är ett antagande – byt mot din egen från elnätsfakturan.
         </p>
       </Callout>
@@ -101,8 +106,15 @@ export default function Page() {
         </li>
         <li>
           Regeringen:{" "}
-          <a href="https://www.regeringen.se/rattsliga-dokument/departementsserien-och-promemorior/2026/03/slopad-indexering-av-energiskatten-pa-el/">
-            Slopad indexering av energiskatten på el (promemoria)
+          <a href="https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-foreslar-aterstalld-elskatt-fran-och-med-februari-2027/">
+            Regeringen föreslår återställd elskatt från och med februari 2027
+          </a>{" "}
+          (21 december 2026)
+        </li>
+        <li>
+          Regeringen:{" "}
+          <a href="https://www.regeringen.se/rattsliga-dokument/proposition/2026/12/prop.-20262734">
+            Prop. 2026/27:34 – återställd energiskatt på elektrisk kraft för 2027
           </a>
         </li>
       </ul>
@@ -112,7 +124,7 @@ export default function Page() {
         items={[
           {
             q: "Hur mycket är elskatten 2027?",
-            a: "36,2 öre per kWh utan moms, eller 45,25 öre med moms, enligt förordningen SFS 2026:1859.",
+            a: "36,2 öre per kWh utan moms från den 1 januari, eller 45,25 öre med moms. Regeringen har föreslagit att den sänks till 36,0 öre, 45 öre med moms, från den 1 februari 2027.",
           },
           {
             q: "Hur mycket är elskatten 2026?",

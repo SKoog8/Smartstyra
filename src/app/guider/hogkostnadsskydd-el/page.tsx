@@ -29,7 +29,7 @@ export default function Page() {
       </p>
 
       <h2>Vilka månader är aktiverade?</h2>
-      <p>Så här såg det ut enligt regeringens frågor och svar i början av december 2026:</p>
+      <p>Så här såg det ut enligt regeringens frågor och svar i slutet av december 2026:</p>
       <div className="table-wrap">
         <table>
           <thead>
@@ -70,8 +70,8 @@ export default function Page() {
       </div>
       <p>
         Elområde 1 och 2 får alltså inget stöd för oktober eller november. December avgörs först när
-        månaden är slut. Med de höga priserna i början av december i södra Sverige är det möjligt att gränsen passeras
-        igen, men det vet ingen än. Följ priset på <Link href="/elpris">elprissidan</Link>.
+        månaden är slut. Med de höga priserna i december i södra Sverige är det möjligt att gränsen passeras
+        igen, men det är inte avgjort än. Följ priset på <Link href="/elpris">elprissidan</Link>.
       </p>
 
       <h2>Hur räknas stödet ut?</h2>
@@ -92,17 +92,18 @@ export default function Page() {
           gränsen. 90 procent av 2 000 kWh är 1 800 kWh. Stödet blir ungefär 1 800 × 0,35 = 630 kr.
         </p>
         <p>
-          Det är ett exempel på hur man räknar, inte ett besked. Det exakta beloppet bestäms i den stödförordning
-          regeringen beslutar och betalas ut av Försäkringskassan.
+          Det är ett exempel på hur man räknar, inte ett besked. Försäkringskassan räknar ut beloppet efter
+          uppgifter från ditt elnätsföretag.
         </p>
       </Callout>
 
       <h2>När och hur betalas det ut?</h2>
       <p>
         Försäkringskassan betalar ut stödet. Regeringen planerar en samlad utbetalning för oktober, november och
-        december 2026 under vårvintern 2027. Du behöver inte ansöka. Har du redan anmält ett konto till
-        Försäkringskassan händer allt automatiskt. Har du inte det, anmäl kontot när Försäkringskassan meddelar att
-        det går – annars tar utbetalningen längre tid.
+        december 2026 under vårvintern 2027. Någon exakt dag är inte bestämd. Du behöver inte ansöka.
+        Pengarna sätts in på det konto du har anmält till{" "}
+        <a href="https://www.swedbank.se/privat/betala-och-overfora/konton/anmal-konto-till-swedbanks-kontoregister.html">Swedbanks kontoregister</a>, även om du har en annan bank. Har du inget konto anmält
+        där går det snabbast om du gör det nu.
       </p>
       <Callout title="Se upp för bedragare" tone="clay">
         <p>
@@ -113,8 +114,10 @@ export default function Page() {
 
       <h2>Gäller det 2027 också?</h2>
       <p>
-        Inte än. Enligt regeringen är högkostnadsskyddet beslutat för 2026, men det finns inget beslut för 2027. Räkna
-        alltså inte med stöd för januari och framåt förrän ett beslut finns.
+        Det finns pengar, men inga färdiga regler. Riksdagen beslutade den 16 december 2026 att skjuta till två miljarder
+        kronor, så att regeringen ska kunna aktivera ett fortsatt elstöd under första halvåret 2027. Vi har inte hittat
+        något beslut om prisgräns eller belopp. Räkna alltså inte med en viss summa för januari och framåt än. Läs mer i{" "}
+        <Link href="/guider/elstod-2027">guiden om elstöd 2027</Link>.
       </p>
 
       <h2>Stödet är bra – men det du gör själv ger mer</h2>
@@ -141,7 +144,15 @@ export default function Page() {
           (30 oktober 2026)
         </li>
         <li>
-          <a href="https://www.forsakringskassan.se/">Försäkringskassan</a>
+          Regeringen:{" "}
+          <a href="https://www.regeringen.se/pressmeddelanden/2026/12/regeringen-har-beslutat-om-utbetalningarna-av-elstodet/">
+            Regeringen har beslutat om utbetalningarna av elstödet
+          </a>{" "}
+          (17 december 2026)
+        </li>
+        <li>
+          Försäkringskassan:{" "}
+          <a href="https://www.forsakringskassan.se/privatperson/utbetalning-av-elstod-2027">Utbetalning av elstöd 2027</a>
         </li>
       </ul>
 
@@ -150,7 +161,7 @@ export default function Page() {
         items={[
           {
             q: "Måste jag ansöka om elstödet?",
-            a: "Nej. Försäkringskassan betalar ut stödet automatiskt. Har du inte anmält ett konto hos Försäkringskassan kan det ta längre tid, så anmäl kontot när de meddelar att det går.",
+            a: "Nej. Försäkringskassan betalar ut stödet automatiskt. Pengarna sätts in på kontot du har anmält till Swedbanks kontoregister. Har du inget anmält konto går det snabbast om du anmäler ett där.",
           },
           {
             q: "Får jag stöd om jag har fast elpris?",

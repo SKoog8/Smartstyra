@@ -22,7 +22,8 @@ export default function Page() {
       <h2>Två skatter på elen</h2>
       <ul>
         <li>
-          <strong>Energiskatt:</strong> 36,0 öre per kWh utan moms 2026 och 36,2 öre 2027. Den är lika stor oavsett
+          <strong>Energiskatt:</strong> 36,0 öre per kWh utan moms 2026 och 36,2 öre från 1 januari
+          2027. Regeringen föreslår 36,0 öre igen från 1 februari 2027. Den är lika stor oavsett
           elpris.{" "}
           <Link href="/guider/elskatt-2026-2027">Elskatten år för år</Link>.
         </li>
