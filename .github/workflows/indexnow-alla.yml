@@ -1,0 +1,36 @@
+# Meddelar Bing med flera via IndexNow om nya och ändrade sidor på alla sajter (se scripts/indexnow-alla.mjs).
+name: IndexNow alla sajter
+
+on:
+  schedule:
+    - cron: "43 8 * * *" # varje dag efter morgonpubliceringen (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/indexnow-alla.mjs", ".github/workflows/indexnow-alla.yml"]
+
+permissions:
+  contents: read
+
+concurrency: indexnow-alla
+
+jobs:
+  skicka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-state.json
+          key: indexnow-state-${{ github.run_id }}
+          restore-keys: indexnow-state-
+      - run: node scripts/indexnow-alla.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .indexnow-state.json
+          key: indexnow-state-${{ github.run_id }}-${{ github.run_attempt }}
