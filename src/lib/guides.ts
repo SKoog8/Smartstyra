@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "nibe-larm-och-felkoder",
+    art: "varmepump",
+    related: ["nibe-s735-f750-installningar", "stall-in-varmekurvan-nibe", "elpatron-gar-hela-tiden"],
+    title: "Larm och felkoder på NIBE-värmepumpen: vad de betyder och vad du gör",
+    seoTitle: "NIBE larm och felkoder – så gör du",
+    description:
+      "Vad betyder larmet på din NIBE? Vanliga larmkoder på S- och F-serien, vad du kan åtgärda själv och varför hjälpdrift kan bli dyrt för elräkningen.",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    minutes: 6,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "smart-elstyrning-villa",
     art: "app",
     related: ["flytta-elforbrukningen-till-billiga-timmar", "kvartspris", "home-assistant-for-elstyrning"],

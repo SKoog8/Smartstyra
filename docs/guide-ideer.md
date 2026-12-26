@@ -47,7 +47,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Poolpump och poolvärme: styr efter elpriset och solen – poolpump-poolvarme-elpris
 - [x] Stödtjänster och flexibilitet: så kan hushåll få betalt för att hjälpa elnätet – stodtjanster-hushall
 - [x] Vehicle-to-home: kan elbilen bli husets batteri? – vehicle-to-home-elbil
-- [ ] Larm och felkoder på NIBE-värmepumpen: vanligaste larmen och vad du gör (sökord: "NIBE larm", "NIBE felkod") – källa: NIBE:s larmkodslista nibe.eu/sv-se/support/larmkoder (laddas med JavaScript, läs i webbläsare) och installatörshandböckerna
+- [x] Larm och felkoder på NIBE-värmepumpen: vanligaste larmen och vad du gör (sökord: "NIBE larm", "NIBE felkod") – källa: NIBE:s larmkodslista nibe.eu/sv-se/support/larmkoder (laddas med JavaScript, läs i webbläsare) och installatörshandböckerna – nibe-larm-och-felkoder
 - [ ] Larm och felkoder på Thermia och IVT (sökord: "Thermia larm", "IVT larmkod") – bara från tillverkarnas manualer
 - [ ] Ställ in värmekurvan på Bosch Compress (sökord: "Bosch värmekurva") – Bosch användarhandledning
 - [ ] Ställ in värmekurvan på Vaillant aroTHERM, Samsung EHS, LG Therma V och Toshiba Estia – en guide per märke, bara där en manual går att hitta
