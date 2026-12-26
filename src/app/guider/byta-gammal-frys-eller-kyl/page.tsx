@@ -153,6 +153,13 @@ export default function Page() {
         hos återförsäljaren. Fråga gärna om butiken tar med sig den gamla när de levererar den nya.
       </p>
 
+      <h2>Om strömmen går</h2>
+      <p>
+        En välfylld frys håller kylan längre än en halvtom, och dörren ska vara stängd så länge det går. Hur länge
+        maten klarar sig och vad du ska kasta står i Beredskapshyllans guide om{" "}
+        <a href="https://www.beredskapshyllan.se/guider/frysen-vid-stromavbrott">frysen vid strömavbrott</a>.
+      </p>
+
       <h2>Källor</h2>
       <ul>
         <li>

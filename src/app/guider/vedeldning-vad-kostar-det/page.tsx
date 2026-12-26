@@ -217,6 +217,11 @@ export default function Page() {
         rekommenderar just den kombinationen. En ackumulatortank kan också ha en elpatron som{" "}
         <Link href="/produkter/smarta-relaer">styrs efter elpriset med ett smart relä</Link>.
       </p>
+      <p>
+        En kamin är också bra att ha om elen går, eftersom den värmer utan el. Hur du använder den säkert vid ett
+        strömavbrott går Beredskapshyllan igenom i guiden om{" "}
+        <a href="https://www.beredskapshyllan.se/guider/braskamin-som-reservvarme">braskamin som reservvärme</a>.
+      </p>
 
       <h2>Räkna på ditt hus</h2>
       <p>
