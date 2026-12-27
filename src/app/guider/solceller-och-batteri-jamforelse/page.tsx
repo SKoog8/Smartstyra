@@ -62,10 +62,10 @@ export default function Page() {
             </tr>
             <tr>
               <td>Ferroamp EnergyHub + ESO</td>
-              <td>10–30 kWh för villa</td>
+              <td>10–30 kWh (Force H3) eller 15–60 kWh (Reef Magic)</td>
               <td>LFP</td>
               <td>Separat reservkraftprodukt</td>
-              <td>5–10 år enligt Ferroamp</td>
+              <td>Se Ferroamps villkor</td>
             </tr>
             <tr>
               <td>SolarEdge Home Hub + Home Battery 48V</td>
@@ -75,8 +75,8 @@ export default function Page() {
               <td>10 år</td>
             </tr>
             <tr>
-              <td>Tesla Powerwall 3</td>
-              <td>13,5 kWh per enhet</td>
+              <td>Tesla Powerwall 3P</td>
+              <td>13,5 kWh per enhet, går att bygga ut</td>
               <td>Se datablad</td>
               <td>Ja</td>
               <td>10 år</td>
@@ -106,8 +106,8 @@ export default function Page() {
         verkningsgrad enligt Sungrow, och klarar dubbelt så mycket panelyta som växelriktarens effekt (200 procent
         DC/AC). Batteriet SBR byggs av moduler på 3,2 kWh, från 6,4 till 25,6 kWh, och går att bygga ut senare.
         Sungrow anger att hela kapaciteten går att använda. Växelriktaren kan gå över till ödrift vid strömavbrott.
-        Garantin framgår inte av produktsidan – fråga installatören och läs Sungrows villkor. I Tibber finns Sungrow
-        än så länge i beta.
+        Garantin framgår inte av produktsidan – fråga installatören och läs Sungrows villkor. Sungrow finns
+        bland de märken som går att koppla till Tibber.
       </p>
 
       <h2>Ferroamp</h2>
@@ -116,7 +116,8 @@ export default function Page() {
         solceller och batteri på likströmssidan, med optimerare för solsträngarna (SSO) och för batteriet (ESO).
         EnergyHub balanserar dessutom aktivt belastningen mellan faserna och kan kapa effekttoppar, vilket kan
         sänka <Link href="/guider/effektavgift">effektavgiften</Link>.
-        Batteriet för villor är 10–30 kWh med LFP-celler, och Ferroamp anger 5–10 års garanti beroende på batteri.
+        Ferroamp säljer två batterier från Pylontech med LFP-celler: Force H3 på 10–30 kWh, som passar mindre hus, och Reef
+        Magic på 15–60 kWh, som har inbyggd uppvärmning och kan stå utomhus. Garantitiden framgår inte av produktsidan.
         För reservkraft har Ferroamp en separat produkt.
       </p>
 
@@ -130,13 +131,13 @@ export default function Page() {
         Tibber.
       </p>
 
-      <h2>Tesla Powerwall 3</h2>
+      <h2>Tesla Powerwall 3P</h2>
       <p>
-        Powerwall 3 är ett batteri på 13,5 kWh med inbyggd växelriktare, och Tesla anger 10 års garanti på sin
-        svenska sida. Garantins längd är kopplad till att batteriet är uppkopplat mot internet. Den första versionen
-        är enfasig. En trefasig variant, Powerwall 3P, har börjat säljas i flera europeiska länder under 2026 – fråga
-        Tesla eller en certifierad installatör om den finns i Sverige när du ska köpa. De flesta svenska villor har
-        trefas, och ett enfasigt batteri kan inte jämna ut effekten på alla tre faserna.
+        Powerwall 3P är Teslas trefasbatteri på 13,5 kWh med inbyggd växelriktare. Det är på väg till Sverige:
+        distributören Sonepar räknar med lansering i början av 2027. Tesla anger upp till 15,4 kW effekt, reservkraft till
+        hela huset vid strömavbrott och 10 års garanti. Fler enheter och expansionsenheter kan läggas till senare. Tesla
+        hade inget svenskt pris på sin sida när vi tittade den 27 december 2026, så jämför offerter när försäljningen har
+        kommit i gång.
       </p>
 
       <h2>Vilket system passar dig?</h2>
@@ -174,7 +175,7 @@ export default function Page() {
       <h2>Installation och grönt avdrag</h2>
       <p>
         Solceller och batteri ska installeras av ett registrerat elinstallationsföretag. Skattereduktionen för grön
-        teknik är 15 procent av arbete och material för solceller och 50 procent för ett batteri som lagrar egen
+        teknik är även 2027 15 procent av arbete och material för solceller och 50 procent för ett batteri som lagrar egen
         solel. Ett batteri utan egen elproduktion ger inte rätt till reduktionen. Läs mer i{" "}
         <Link href="/guider/solceller-och-batteri">guiden om solceller och batteri</Link> och kontrollera
         aktuella regler hos Skatteverket.
@@ -203,7 +204,12 @@ export default function Page() {
           <a href="https://knowledge-center.solaredge.com/sites/kc/files/solarEdge-home-battery-48v-brochure_swe.pdf">Home Battery 48V (broschyr)</a>
         </li>
         <li>
-          Tesla: <a href="https://www.tesla.com/sv_SE/powerwall/design">Powerwall</a>
+          Tesla: <a href="https://www.tesla.com/sv_se/powerwall">Powerwall 3P</a>
+        </li>
+        <li>
+          Sonepar:{" "}
+          <a href="https://www.mynewsdesk.com/se/sonepar/pressreleases/sonepar-sverige-blir-foersta-distributoeren-av-tesla-powerwall-3p-paa-den-svenska-marknaden-3488060">Tesla Powerwall 3P på den svenska marknaden</a>{" "}
+          (14 december 2026)
         </li>
         <li>
           Tibber: <a href="https://tibber.com/se/solcellsbatteri">Solcellsbatteri</a>

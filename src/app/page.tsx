@@ -14,7 +14,7 @@ import { CATEGORIES } from "@/lib/products";
 import { TESTS } from "@/lib/tests";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-const HOME_TITLE = "Smartstyra – Smart elstyrning som sänker elräkningen i villan";
+const HOME_TITLE = "Smartstyra – sänk elräkningen i villan efter elpriset";
 const HOME_DESCRIPTION =
   "Smartstyra hjälper villaägare att sänka elräkningen med smart elstyrning, kvartspris och rätt inställningar – med guider, tester och kalkylatorer.";
 
@@ -50,6 +50,11 @@ const WAYS = [
     link: "Börja med värmen",
     bg: "bg-clay",
   },
+];
+
+const MORE_WAYS = [
+  { href: "/guider/ackumulatortank-elpatron-elpris", text: "Styr ackumulatortanken efter elpriset" },
+  { href: "/guider/smarta-vattenmatare", text: "Jämför smarta vattenmätare för villan" },
 ];
 
 export default function Home() {
@@ -104,6 +109,15 @@ export default function Home() {
               </Link>
             ))}
           </div>
+          <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+            {MORE_WAYS.map((m) => (
+              <li key={m.href}>
+                <Link href={m.href} className="font-semibold text-leaf hover:text-leaf-dark">
+                  {m.text} →
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-20 sm:pt-28">

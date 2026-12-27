@@ -488,7 +488,7 @@ export function buildPlan(a: Answers): Step[] {
         ? ["Låt batteriet ladda när elen är billig och användas när den är dyr.", "Kontrollera att styrningen tar hänsyn till eventuell effektavgift."]
         : ["Flytta förbrukning till mitt på dagen när solen lyser.", "Räkna försiktigt innan du köper batteri."],
       links: [
-        g("solceller-och-batteri", "Solceller och batteri 2026"),
+        g("solceller-och-batteri", "Solceller och batteri 2027"),
         ...(has("batteri") ? [g("smart-styrning-hembatteri", "Smart styrning av hembatteriet")] : []),
       ],
     });

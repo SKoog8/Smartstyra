@@ -185,7 +185,7 @@ export default function Page() {
       <p>
         Laddboxen ska installeras av ett registrerat elinstallationsföretag. Skatteverket ger skattereduktion för
         grön teknik med 50 procent av arbete och material för en laddningspunkt, högst 50 000 kronor per person och
-        år. Be om offerter där samma box och samma tillbehör ingår, så att du jämför lika med lika – tillbehör för
+        år. Nivån är densamma 2027 som 2026. Be om offerter där samma box och samma tillbehör ingår, så att du jämför lika med lika – tillbehör för
         lastbalansering kan stå för en stor del av skillnaden.
       </p>
 
@@ -220,6 +220,9 @@ export default function Page() {
         <li>
           Skatteverket:{" "}
           <a href="https://www.skatteverket.se/privat/fastigheterochbostad/gronteknik.4.676f4884175c97df4192860.html">Grön teknik</a>
+        </li>
+        <li>
+          Regeringen: <a href="https://www.regeringen.se/contentassets/35fc39e95e7745d79f9dd03efaa7a6b6/berakningskonventioner-2027.pdf">Beräkningskonventioner 2027</a>
         </li>
       </ul>
 

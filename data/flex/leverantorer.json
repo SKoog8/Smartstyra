@@ -9,6 +9,7 @@
       "typ": "aggregator",
       "tjanst": "Virtuellt kraftverk via CM10-dosan",
       "kortText": "Svensk aggregator som säljer stödtjänster med hembatterier. Installeras av ett partnerföretag och fungerar med många växelriktare, men elhandelsbolaget måste finnas på CheckWatts lista.",
+      "seoText": "CheckWatt säljer stödtjänster med ditt hembatteri. Se månadsavgift, provision och vilka växelriktare och elhandelsbolag som fungerar.",
       "url": "https://checkwatt.com/sv/",
       "enheter": {
         "batteri": "ja",
@@ -466,6 +467,7 @@
       "typ": "elhandlare",
       "tjanst": "Nätverka Batteri",
       "kortText": "Styrtjänst som kombinerar stödtjänster, spotprisoptimering och effekttoppskapning. Kostar en startavgift och en månadsavgift, och kräver Vattenfalls elavtal.",
+      "seoTitel": "Vattenfall Nätverka Batteri – avgifter",
       "url": "https://www.vattenfall.se/smart-styrning/natverka-batteri/",
       "enheter": {
         "batteri": "ja",
@@ -635,6 +637,7 @@
       "typ": "batteritillverkare",
       "tjanst": "Flexible Grid Rewards",
       "kortText": "Batteritillverkarens eget program för Emaldo-batterier. I Sverige startar samarbetet med Bixia den 1 januari 2027, och de första batterierna väntas aktiveras cirka åtta veckor senare.",
+      "seoText": "Emaldo Grid Rewards är för Emaldo-batterier. Samarbetet med Bixia i Sverige startar den 1 januari 2027. Se krav på elavtal och ersättning.",
       "url": "https://emaldo.com/sv/home/grid-rewards",
       "enheter": {
         "batteri": "ja",

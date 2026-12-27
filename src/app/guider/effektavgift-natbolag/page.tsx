@@ -24,7 +24,7 @@ export default function Page() {
       </p>
       <p>
         Vill du veta vad som hände med kravet och hur effektavgiften fungerar i grunden? Läs först{" "}
-        <Link href="/guider/effektavgift">guiden om effektavgiften 2026</Link>.
+        <Link href="/guider/effektavgift">guiden om effektavgiften 2027</Link>.
       </p>
 
       <h2>Nätbolagen som har kvar effektavgiften</h2>
@@ -154,13 +154,13 @@ export default function Page() {
           <tbody>
             <tr>
               <td>
-                <a href="https://www.ellevio.se/abonnemang/prismodell-utan-effektavgift/">Ellevio</a>
+                <a href="https://www.ellevio.se/nyheter/pressmeddelanden/ellevio-aterinfor-en-prismodell-utan-effektavgift/">Ellevio</a>
               </td>
               <td>Borttagen från 1 juni 2026</td>
             </tr>
             <tr>
               <td>
-                <a href="https://www.malarenergi.se/elnat/effektsmart/prismodellen/">Mälarenergi Elnät</a>
+                <a href="https://www.malarenergi.se/elnat/prismodellen/">Mälarenergi Elnät</a>
               </td>
               <td>Borttagen från 1 juli 2026</td>
             </tr>

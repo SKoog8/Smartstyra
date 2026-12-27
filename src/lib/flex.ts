@@ -23,6 +23,9 @@ export type Leverantor = {
   typ: "aggregator" | "elhandlare" | "batteritillverkare" | "partner" | string;
   tjanst: string;
   kortText: string;
+  /** Egen titel och beskrivning i sökresultaten, när standardtiteln eller kortText är för lång. */
+  seoTitel?: string;
+  seoText?: string;
   url: string;
   enheter: { batteri: string; elbil: string; varmepump: string };
   laddboxar: string | null;

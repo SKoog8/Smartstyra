@@ -38,8 +38,10 @@ export interface Product {
   test?: string;
 }
 
-// Året i titlar som "Bästa smarta uttagen 2026". Sidorna byggs om vid varje driftsättning.
-export const YEAR = new Date().getFullYear();
+// Året i titlar som "Bästa smarta uttagen 2027". Sidorna byggs om vid varje driftsättning.
+// I december visas nästa år, så att titlarna hinner in hos Google före årsskiftet.
+const now = new Date();
+export const YEAR = now.getFullYear() + (now.getMonth() === 11 ? 1 : 0);
 
 export const amazonTag: string = data.amazonTag;
 export const CATEGORIES: Category[] = data.categories;

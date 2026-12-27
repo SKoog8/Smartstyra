@@ -16,8 +16,8 @@ export default function Page() {
       <p>
         <strong>En effektavgift är en del av elnätsavgiften där nätbolaget tar betalt för din högsta effekt</strong> –
         hur många kilowatt huset drar på en gång – och inte bara för hur många kilowattimmar du använder totalt.
-        Kravet på att alla elnätsbolag skulle införa en effektavgift upphävdes i juni 2026. Nu är det upp till varje
-        nätbolag, så det som gäller för dig beror på var du bor.
+        Den 1 januari 2027 var tänkt som sista dag för alla elnätsbolag att införa en effektavgift, men kravet upphävdes i
+        juni 2026. Det är alltså upp till varje nätbolag, så det som gäller för dig 2027 beror på var du bor.
       </p>
 
       <h2>Vad är en effektavgift?</h2>
@@ -32,7 +32,7 @@ export default function Page() {
         behövs grövre ledningar. Effektavgiften ska få oss att sprida ut förbrukningen.
       </p>
 
-      <h2>Vad hände 2026?</h2>
+      <h2>Vad gäller 2027?</h2>
       <ul>
         <li>
           <strong>2022</strong> beslutade Energimarknadsinspektionen (Ei) att alla elnätsbolag skulle ha infört
@@ -46,15 +46,18 @@ export default function Page() {
         <li>
           <strong>I juni 2026</strong>{" "}
           <a href="https://ei.se/konsument/el/elnatsavgiften-och-elnatsreglering/effektavgifter">upphävde Ei föreskrifterna</a>. Det finns
-          alltså inget krav längre – men inte heller något förbud. Ei ska ta fram förslag på en ny, gemensam modell till
-          april 2027.
+          alltså inget krav längre – men inte heller något förbud.
+        </li>
+        <li>
+          <strong>Senast den 12 april 2027</strong> ska Ei lämna förslag på en ny modell till regeringen. Vad som händer
+          efter det är inte bestämt.
         </li>
       </ul>
 
       <h2>Har ditt nätbolag kvar effektavgiften?</h2>
       <p>
         Det skiljer sig. Flera av de stora nätbolagen tog bort effektavgiften för villor under 2026, medan andra har
-        valt att behålla den. Så här såg det ut hos några av dem när vi kontrollerade i november 2026:
+        valt att behålla den. Så här såg det ut hos några av dem när vi kontrollerade i december 2026:
       </p>
       <div className="table-wrap">
         <table>
@@ -69,12 +72,12 @@ export default function Page() {
             <tr>
               <td>Ellevio</td>
               <td>Borttagen från 1 juni 2026</td>
-              <td><a href="https://www.ellevio.se/abonnemang/prismodell-utan-effektavgift/">Ellevio</a></td>
+              <td><a href="https://www.ellevio.se/nyheter/pressmeddelanden/ellevio-aterinfor-en-prismodell-utan-effektavgift/">Ellevio</a></td>
             </tr>
             <tr>
               <td>Mälarenergi Elnät</td>
               <td>Borttagen från 1 juli 2026</td>
-              <td><a href="https://www.malarenergi.se/elnat/effektsmart/prismodellen/">Mälarenergi</a></td>
+              <td><a href="https://www.malarenergi.se/elnat/prismodellen/">Mälarenergi</a></td>
             </tr>
             <tr>
               <td>Jönköping Energi Nät</td>
@@ -115,7 +118,7 @@ export default function Page() {
       </ol>
       <Callout title="Kolla din egen tariff" tone="butter">
         <p>
-          Läget förändras fortfarande. Tabellen bygger på nätbolagens egna sidor i november 2026. Ditt eget nätbolags
+          Läget förändras fortfarande. Tabellen bygger på nätbolagens egna sidor i december 2026. Ditt eget nätbolags
           prislista är det enda som säkert gäller för dig.
         </p>
       </Callout>

@@ -21,7 +21,7 @@ export default function Page() {
         <Link href="/guider/natavgift-solceller-2027">nätavgift för solceller 2027</Link>.
       </p>
 
-      <h2>Det här gäller 2026</h2>
+      <h2>Det här gäller 2027</h2>
       <div className="table-wrap">
         <table>
           <thead>
@@ -51,9 +51,16 @@ export default function Page() {
               <td>Tak för grönt avdrag</td>
               <td>50 000 kronor per person och år</td>
             </tr>
+            <tr>
+              <td>Nätavgift för inmatad solel</td>
+              <td>Nätbolaget får ta ut en avgift från 1 januari 2027, men måste inte</td>
+            </tr>
           </tbody>
         </table>
       </div>
+      <p>
+        Nivåerna för grönt avdrag är desamma 2027 som 2026. Det är året då du gör slutbetalningen som räknas.
+      </p>
       <p>
         Det gröna avdraget dras direkt på fakturan från installatören. Är ni två som äger huset kan ni dela på avdraget
         och få upp till 50 000 kronor var. Kontrollera alltid aktuella regler hos Skatteverket innan du skriver avtal.
@@ -124,13 +131,16 @@ export default function Page() {
         <li>
           Skatteverket: <a href="https://www4.skatteverket.se/rattsligvagledning/edition/2026.14/420580.html">Rättslig vägledning om grön teknik</a>
         </li>
+        <li>
+          Regeringen: <a href="https://www.regeringen.se/contentassets/35fc39e95e7745d79f9dd03efaa7a6b6/berakningskonventioner-2027.pdf">Beräkningskonventioner 2027</a> (skattereduktion för grön teknik)
+        </li>
       </ul>
 
       <Faq
         title="Vanliga frågor"
         items={[
           {
-            q: "Lönar sig solceller fortfarande 2026?",
+            q: "Lönar sig solceller fortfarande 2027?",
             a: "Det kan göra det, men återbetalningstiden har blivit längre för många. Mest lönsamt blir det om du kan använda en stor del av solelen själv, till exempel med elbil, värmepump eller smart styrd varmvattenberedare.",
           },
           {

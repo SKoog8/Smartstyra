@@ -29,8 +29,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const l = leverantor((await params).slug);
   if (!l) return {};
-  const desc = l.kortText.length > 158 ? `${l.kortText.slice(0, l.kortText.lastIndexOf(" ", 155))} …` : l.kortText;
-  return pageMetadata(`${l.namn}: avgifter, kompatibilitet och villkor`, desc, `/flexmarknaden/aggregatorer/${l.slug}`);
+  return pageMetadata(l.seoTitel ?? `${l.namn}: avgifter, kompatibilitet och villkor`, l.seoText ?? l.kortText, `/flexmarknaden/aggregatorer/${l.slug}`);
 }
 
 const SLAG: Record<string, string> = {
