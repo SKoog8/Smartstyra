@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "thermia-ivt-larm-och-felkoder",
+    art: "varmepump",
+    related: ["stall-in-varmekurvan-thermia", "stall-in-varmekurvan-ivt", "elpatron-gar-hela-tiden"],
+    title: "Larm och felkoder på Thermia och IVT: vad de betyder och vad du gör",
+    seoTitle: "Thermia och IVT: larm och felkoder",
+    description:
+      "Vad betyder larmet på din Thermia eller IVT? Vanliga larmkoder, så återställer du larmet, vad du kan göra själv och när du ska ringa installatören.",
+    published: "2026-12-27",
+    updated: "2026-12-27",
+    minutes: 7,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
     slug: "nibe-larm-och-felkoder",
     art: "varmepump",
     related: ["nibe-s735-f750-installningar", "stall-in-varmekurvan-nibe", "elpatron-gar-hela-tiden"],

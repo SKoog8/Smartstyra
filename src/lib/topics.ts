@@ -48,6 +48,7 @@ export const TOPICS: Topic[] = [
       "stall-in-varmekurvan-mitsubishi-ecodan",
       "nibe-s735-f750-installningar",
       "nibe-larm-och-felkoder",
+      "thermia-ivt-larm-och-felkoder",
       "elpatron-gar-hela-tiden",
       "ackumulatortank-elpatron-elpris",
       "avfrostning-varmepump",
