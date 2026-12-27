@@ -18,12 +18,15 @@ export default function Page() {
           Värmekurvan är den inställning som bestämmer hur varmt vatten värmepumpen skickar ut i element eller golvvärme
           vid olika utetemperaturer.
         </strong>{" "}
-        Är kurvan för hög blir huset varmare än det behöver, och det märks på elräkningen. Enligt Energimyndigheten
-        minskar energin för uppvärmning med ungefär fem procent för varje grad du sänker inomhus. Den här guiden visar
-        hur du hittar rätt kurva på en NIBE-värmepump, steg för steg.
+        Den styrs med två reglage. Är det fel temperatur inne när det är kallt ute ändrar du <strong>kurvlutningen</strong>.
+        Är det fel när det är milt ute ändrar du <strong>förskjutningen</strong>. Ändra ett steg i taget och vänta ett dygn.
+      </p>
+      <p>
+        En för hög kurva ger ett varmare hus än du behöver, och det märks på elräkningen. Enligt Energimyndigheten minskar
+        energin för uppvärmning med ungefär fem procent för varje grad du sänker inomhus.
       </p>
 
-      <h2>Så fungerar värmekurvan</h2>
+      <h2>Kurvlutning och förskjutning: vad är skillnaden?</h2>
       <p>
         Värmepumpen läser av utegivaren och räknar ut en framledningstemperatur – temperaturen på vattnet ut till
         värmesystemet. Ju kallare ute, desto varmare vatten. Kurvan har två inställningar som gör olika saker, och det är
@@ -36,12 +39,45 @@ export default function Page() {
         </li>
         <li>
           <strong>Förskjutning</strong> flyttar hela kurvan uppåt eller nedåt, lika mycket vid alla utetemperaturer. Enligt
-          NIBE höjer en förskjutning på +2 steg framledningen med ungefär 5 °C.
+          NIBE höjer en förskjutning på +2 steg framledningen med 5 °C. Ett steg ger vanligtvis ungefär en grads
+          ändring inomhus.
         </li>
       </ul>
       <p>
         Vilken lutning som passar beror enligt NIBE på klimatet där du bor, om du har element eller golvvärme och hur
         välisolerat huset är. Det finns alltså ingen siffra som är rätt för alla – du får prova dig fram.
+      </p>
+
+      <h2>Vilken värmekurva ska du ha på NIBE?</h2>
+      <p>
+        I handboken till S735 ger NIBE två riktmärken. Se dem som en utgångspunkt, inte som ett facit för ditt hus.
+      </p>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Värmesystem</th>
+              <th>Exempel på kurva enligt NIBE</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Element (radiatorer)</td><td>En högre kurva, till exempel 9</td></tr>
+            <tr><td>Golvvärme</td><td>En lägre kurva, till exempel 5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Vad betyder värmekurva 9?</h3>
+      <p>
+        Siffran är kurvans lutning på en skala från 1 till 15. Högre siffra ger brantare lutning och varmare vatten. Kurva 9
+        är fabriksinställningen på till exempel F1155. I NIBE:s bild i handboken till S1256 ger kurva 9 med förskjutning 0
+        ungefär 41 °C i framledningen när det är 0 °C ute. Kurva 0 är speciell: då används en egen kurva som du ritar
+        själv.
+      </p>
+      <h3>Läs av kurvan i displayen</h3>
+      <p>
+        Du behöver ingen separat karta över kurvorna. På S-serien drar du i cirkeln på axeln med utetemperatur, så visas
+        framledningstemperaturen på den andra axeln. På F-serien markerar du utetemperaturen med manöverratten och läser
+        av värdet till vänster. Då ser du vad en ändring gör innan du behåller den.
       </p>
 
       <h2>Var hittar du inställningarna?</h2>
@@ -51,8 +87,8 @@ export default function Page() {
           <thead>
             <tr>
               <th></th>
-              <th>S-serien (t.ex. S1155, S1255)</th>
-              <th>F-serien (t.ex. F1255)</th>
+              <th>S-serien (t.ex. S1255, S1256)</th>
+              <th>F-serien (t.ex. F1155)</th>
             </tr>
           </thead>
           <tbody>
@@ -74,6 +110,11 @@ export default function Page() {
           </tbody>
         </table>
       </div>
+      <p>
+        Exempel på S1256: är det lagom inne när det är milt men för kallt när det är minusgrader, gå till meny 1.30.1 och
+        höj kurvan ett steg. Har du F750 eller S735 finns fler inställningar i{" "}
+        <Link href="/guider/nibe-s735-f750-installningar">guiden till NIBE S735 och F750</Link>.
+      </p>
       <p>
         Har du en rumsgivare installerad och aktiverad ställer du i stället in önskad rumstemperatur i grader i meny 1.1.
         Menynumren kan skilja sig mellan modeller och mjukvaruversioner, så kontrollera i handboken till just din pump.
@@ -165,11 +206,15 @@ export default function Page() {
           (justering vid kall och mild väderlek, väntetid)
         </li>
         <li>
-          NIBE: <a href="https://www.nibe.eu/assets/documents/26266/531103-2.pdf">Användarhandbok NIBE S1155/S1255</a>{" "}
-          (spartips)
+          NIBE:{" "}
+          <a href="https://img.polarpumpen.se/pfiles/MAN_6254000V,03V__6cd96fa6-13ed-48e4-9c81-90ee05e00c12.pdf">
+            Installatörshandbok NIBE S735
+          </a>{" "}
+          (exempel på kurva för radiatorer och golvvärme)
         </li>
         <li>
-          NIBE: <a href="https://nibe.eu/assets/documents/23819/331292-4.pdf">Installatörshandbok NIBE F1255</a>
+          NIBE: <a href="https://www.rskdatabasen.se/infodocs/DOS/DOS_30_6247745.pdf">Användarhandbok NIBE F1155</a>{" "}
+          (F-seriens menyer, fabriksinställning, spartips)
         </li>
         <li>
           Energimyndigheten:{" "}
@@ -184,11 +229,11 @@ export default function Page() {
         items={[
           {
             q: "Vilken värmekurva ska jag ha på min NIBE?",
-            a: "Det beror på klimat, värmesystem och isolering, så det finns ingen siffra som passar alla. Utgå från den som installatören ställde in och justera ett steg i taget.",
+            a: "NIBE nämner kurva 9 som exempel för radiatorer och kurva 5 för golvvärme. Rätt siffra beror på klimat och isolering, så utgå från den installatören ställde in och justera ett steg i taget.",
           },
           {
-            q: "Ska jag ändra kurvan eller förskjutningen?",
-            a: "Är det fel temperatur när det är kallt ute ändrar du kurvlutningen. Är det fel när det är milt ute ändrar du förskjutningen.",
+            q: "Vad är förskjutning av värmen på NIBE?",
+            a: "Förskjutningen höjer eller sänker framledningen lika mycket vid alla utetemperaturer. +2 steg ger 5 °C varmare vatten, och ett steg ändrar vanligtvis inomhustemperaturen med ungefär en grad.",
           },
           {
             q: "Hur länge ska jag vänta mellan ändringarna?",

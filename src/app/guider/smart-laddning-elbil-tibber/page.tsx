@@ -68,10 +68,10 @@ export default function Page() {
         <li>Sätt i kabeln när du kommer hem – Tibber sköter resten.</li>
       </ol>
 
-      <h2>Effektkontroll: ladda utan att säkringen går</h2>
+      <h2>Lastbalansering: ladda utan att säkringen går</h2>
       <p>
         En laddbox kan dra upp till 11 kW. Står samtidigt ugnen, bastun och värmepumpen och går kan huvudsäkringen lösa
-        ut. Med Effektkontroll sänker Tibber laddeffekten när resten av huset drar mycket. Det kräver att både laddboxen
+        ut. Med lastbalansering sänker Tibber laddeffekten när resten av huset drar mycket. Det kräver att både laddboxen
         och en <Link href="/guider/mat-din-elforbrukning">realtidsmätare på elmätaren</Link>, till exempel Tibber Pulse,
         är kopplade till appen.
       </p>

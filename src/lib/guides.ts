@@ -1033,12 +1033,12 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "stall-in-varmekurvan-nibe",
     art: "kurva",
-    title: "Ställ in värmekurvan på NIBE-värmepumpen – sänk förbrukningen utan att frysa",
-    seoTitle: "Ställ in värmekurvan på NIBE",
+    title: "NIBE värmekurva: ställ in kurvlutning och förskjutning",
+    seoTitle: "NIBE värmekurva: kurvlutning och förskjutning",
     description:
-      "Kurvlutning eller förskjutning? Så hittar du rätt värmekurva på din NIBE-värmepump, steg för steg – och slipper värma huset mer än det behöver.",
+      "Vilken värmekurva ska du ha på NIBE? Så ställer du in kurvlutning och förskjutning på S- och F-serien, vad kurva 9 betyder och när du ändrar vad.",
     published: "2026-11-17",
-    updated: "2026-11-17",
+    updated: "2026-12-27",
     minutes: 6,
     tone: "mint",
     theme: "Använd mindre",
@@ -1075,12 +1075,12 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "tibber-pulse",
     art: "matare",
-    title: "Tibber Pulse: så fungerar den – och behöver du en?",
-    seoTitle: "Tibber Pulse – så fungerar den",
+    title: "Tibber Pulse: vad är det, hur installeras den och behöver du en?",
+    seoTitle: "Tibber Pulse: vad är det och behöver du en?",
     description:
-      "Tibber Pulse visar elförbrukningen i realtid och skyddar säkringen när elbilen laddar. Så väljer du rätt modell och det här kan den – med och utan Tibber.",
+      "Tibber Pulse visar elförbrukningen i realtid. Så väljer du mellan P1 och HAN, installerar den själv och det här fungerar utan elavtal hos Tibber.",
     published: "2026-11-12",
-    updated: "2026-11-12",
+    updated: "2026-12-27",
     reviewed: "2026-11-17",
     minutes: 6,
     tone: "mint",
@@ -1116,11 +1116,12 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "sa-fungerar-tibber",
     art: "app",
-    title: "Så fungerar Tibber – och allt du kan koppla in",
+    title: "Hur fungerar Tibber? Elavtalet, appen och allt du kan koppla in",
+    seoTitle: "Hur fungerar Tibber? Elavtal, app och styrning",
     description:
-      "Kvartspris, appen, Pulse och Power-ups: en genomgång av hur Tibber fungerar och vilka värmepumpar, element, laddboxar och batterier som går att styra.",
+      "Så fungerar Tibber: kvartspris, 49 kronor i månaden och en app som styr elbil, värme och batteri. Se vad det kostar och vad du kan koppla in.",
     published: "2026-10-28",
-    updated: "2026-10-28",
+    updated: "2026-12-27",
     reviewed: "2026-11-17",
     minutes: 8,
     tone: "sky",
@@ -1147,7 +1148,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Koppla bilen eller laddboxen till Tibber, ställ in avresetid och låt laddningen hamna på dygnets billigaste timmar – utan att säkringen går.",
     published: "2026-10-28",
-    updated: "2026-11-12",
+    updated: "2026-12-27",
     reviewed: "2026-11-17",
     minutes: 7,
     tone: "mint",

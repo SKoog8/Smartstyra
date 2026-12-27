@@ -16,15 +16,33 @@ export default function Page() {
   return (
     <ArticlePage title={meta.title} subtitle={meta.description} path={path} guide={meta}>
       <p>
-        Tibber är ett elbolag, men de flesta väljer det för appen. Elen kostar ungefär som hos andra elhandlare med
-        rörligt pris – skillnaden är att Tibber kan styra värmepumpen, elementen, elbilen och hembatteriet så att de
-        använder el när den är billig. Här går vi igenom hur det fungerar och vad du kan koppla in.
+        <strong>Tibber är en elhandlare som säljer el till börsens kvartspris, och en app som kan styra värmepumpen,
+        elementen, elbilen och hembatteriet så att de använder el när den är billig.</strong> Du behåller ditt nätbolag och
+        har ingen bindningstid.
       </p>
+
+      <h2>Hur fungerar Tibber? Kort version</h2>
+      <ol>
+        <li>
+          <strong>Du tecknar elavtal.</strong> Tibber blir din elhandlare. Elnätet och elmätaren är desamma som förut.
+        </li>
+        <li>
+          <strong>Du betalar priset varje kvart.</strong> Till det kommer ett påslag per kWh och 49 kronor i månaden.
+        </li>
+        <li>
+          <strong>Du kopplar in det som drar mest.</strong> Elbil, värmepump, element eller batteri ansluts i appen.
+        </li>
+        <li>
+          <strong>Tibber flyttar förbrukningen.</strong> Laddning och värme läggs på billigare timmar, inom gränserna du
+          sätter.
+        </li>
+      </ol>
+      <p>Har du inget att flytta är Tibber i praktiken ett vanligt kvartsprisavtal med en bra app.</p>
 
       <h2>Elavtalet: kvartspris och en fast månadsavgift</h2>
       <p>
-        Med Tibber betalar du elbörsens pris för varje kvart du använder el, plus ett litet fast påslag per kWh och en
-        fast månadsavgift på 49 kronor. Det finns ingen bindningstid. Det betyder att du tjänar på att använda el när
+        Med Tibber betalar du elbörsens pris för varje kvart du använder el, plus ett fast påslag på 6 öre per kWh
+        (7,5 öre med moms), en rörlig kostnad för inköpet av elen och en fast månadsavgift på 49 kronor. Det finns ingen bindningstid. Det betyder att du tjänar på att använda el när
         den är billig – och betalar mer om du använder mycket när den är dyr.
       </p>
       <p>
@@ -33,7 +51,7 @@ export default function Page() {
       </p>
       <Callout title="Kontrollera alltid aktuella villkor">
         <p>
-          Påslag och avgifter ändras ibland. Se Tibbers egen sammanfattning av avtalsvillkoren innan du byter.
+          Beloppen kontrollerades hos Tibber den 27 december 2026. Påslag och avgifter ändras ibland. Se Tibbers egen sammanfattning av avtalsvillkoren innan du byter.
         </p>
       </Callout>
 
@@ -53,12 +71,14 @@ export default function Page() {
       <h2>Tibber Pulse: förbrukningen i realtid</h2>
       <p>
         Tibber Pulse är en liten dosa som du kopplar till HAN-porten på din elmätare. Den skickar förbrukningen till
-        appen i realtid i stället för en gång per timme. Pulse behövs också för <strong>Effektkontroll</strong>, som
-        sänker laddeffekten till elbilen om resten av huset drar mycket, så att huvudsäkringen inte löser ut.
+        appen i realtid i stället för en gång per timme. Pulse kan också sköta
+        <strong>lastbalansering</strong>, som sänker laddeffekten till elbilen om resten av huset drar mycket, så att
+        huvudsäkringen inte löser ut. Med <strong>Effektkontroll</strong> håller sig laddningen under en gräns du sätter,
+        vilket är bra om ditt nätbolag har effektavgift. <Link href="/guider/tibber-pulse">Så fungerar Tibber Pulse</Link>.
       </p>
       <p>
-        HAN-porten måste aktiveras av ditt nätbolag, vilket är kostnadsfritt. Läs mer i{" "}
-        <Link href="/guider/mat-din-elforbrukning">guiden om att mäta förbrukningen</Link>.
+        HAN-porten måste aktiveras av ditt nätbolag, vilket är kostnadsfritt. <Link href="/guider/aktivera-han-porten">Så aktiverar du
+        HAN-porten</Link>.
       </p>
       <Products ids={["tibber-pulse-p1"]} />
 
@@ -180,11 +200,11 @@ export default function Page() {
         items={[
           {
             q: "Måste jag ha Tibber Pulse?",
-            a: "Nej. Utan Pulse fungerar avtalet och styrningen som vanligt, men du ser förbrukningen i efterhand i stället för i realtid. Pulse behövs för Effektkontroll vid elbilsladdning.",
+            a: "Nej. Utan Pulse fungerar avtalet och styrningen som vanligt, men du ser förbrukningen i efterhand i stället för i realtid. Med Pulse får du också lastbalansering och Effektkontroll när elbilen laddar.",
           },
           {
             q: "Kan jag använda Tibber-appen utan att vara elkund?",
-            a: "Smart styrning, Smartladdning och Grid Rewards kräver elavtal med Tibber.",
+            a: "Ja, delvis. Har du en Tibber Pulse ser du förbrukningen i realtid och de senaste 24 timmarna även utan avtal. Smart styrning, Smartladdning och Grid Rewards kräver elavtal med Tibber.",
           },
           {
             q: "Byter jag nätbolag om jag går till Tibber?",
