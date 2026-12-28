@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-bosch-compress",
+    art: "kurva",
+    related: ["styr-bergvarmepumpen-efter-elpriset", "elpatron-gar-hela-tiden", "stall-in-varmekurvan-ivt"],
+    title: "Ställ in värmekurvan på Bosch Compress – så gör du på din modell",
+    seoTitle: "Ställ in värmekurvan på Bosch Compress",
+    description:
+      "Här hittar du värmekurvan på Bosch Compress 7800i, 3800i, 6000 och 7000i AW, och så justerar du den steg för steg för lägre elräkning utan att frysa.",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    minutes: 7,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "thermia-ivt-larm-och-felkoder",
     art: "varmepump",
     related: ["stall-in-varmekurvan-thermia", "stall-in-varmekurvan-ivt", "elpatron-gar-hela-tiden"],
