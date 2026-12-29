@@ -23,7 +23,7 @@ export const TOPICS: Topic[] = [
     ],
     guides: ["sa-fungerar-tibber", "tibber-pulse", "aktivera-han-porten", "tibber-pulse-i-home-assistant", "smart-laddning-elbil-tibber", "valj-laddbox", "basta-laddboxen-jamforelse", "tibber-grid-rewards", "sank-effektavgiften-tibber-hembatteri", "adax-wifi-element", "smart-styrning-hembatteri"],
     tests: ["adax-neo-wifi", "sensibo-sky"],
-    categories: ["energimatare", "varmepumpsstyrning"],
+    categories: ["energimatare", "varmepumpsstyrning", "elelement"],
   },
   {
     slug: "varme",
@@ -79,7 +79,7 @@ export const TOPICS: Topic[] = [
       "poolpump-poolvarme-elpris",
     ],
     tests: ["sensibo-sky", "adax-neo-wifi", "plejd-golvtermostat-och-rela", "controlmyspa"],
-    categories: ["varmepumpsstyrning", "elementtermostater", "golvtermostater", "smarta-relaer"],
+    categories: ["varmepumpsstyrning", "elementtermostater", "golvtermostater", "elelement", "temperaturgivare", "smarta-relaer"],
   },
   {
     slug: "elavtal-och-elnat",
@@ -130,7 +130,7 @@ export const TOPICS: Topic[] = [
       "fusionsolar-blir-energyorb",
     ],
     tests: ["home-assistant", "plejd-golvtermostat-och-rela", "controlmyspa"],
-    categories: ["smarta-uttag", "smarta-relaer", "energimatare"],
+    categories: ["hubbar-for-smarta-hem", "smarta-uttag", "smarta-relaer", "energimatare", "temperaturgivare", "vattenmatare-och-lackagelarm"],
   },
   {
     slug: "elbil-och-laddning",

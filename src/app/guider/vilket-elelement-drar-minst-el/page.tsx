@@ -81,7 +81,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Rätt tid.</strong> Med kvartspris kan uppkopplade element vila under de dyraste timmarna.{" "}
-          <Link href="/guider/adax-wifi-element">Läs om Adax WiFi-element</Link>.
+          <Link href="/guider/adax-wifi-element">Läs om Adax WiFi-element</Link> eller{" "}
+          <Link href="/produkter/elelement">jämför elelement med wifi</Link>.
         </li>
       </ul>
       <Callout title="Räkneexempel: vad kostar ett element?" tone="butter">

@@ -157,6 +157,10 @@ export default function Page() {
         </li>
       </ul>
       <p>
+        Vill du hellre ha en sensor som larmar när golvet blir blött? Se{" "}
+        <Link href="/produkter/vattenmatare-och-lackagelarm">vattenmätare och läckagelarm</Link>.
+      </p>
+      <p>
         Mätaren som kommunen äger får du inte flytta eller bygga om. Allt som kräver ingrepp i vattenledningen, som en
         avstängningsventil, ska göras av en VVS-installatör. Vill du ladda HomeWizard med USB-ström behövs ett eluttag i
         närheten. Saknas det och ska ett nytt dras, ska det göras av ett registrerat elinstallationsföretag.

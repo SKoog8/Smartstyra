@@ -64,6 +64,9 @@ export default function Page() {
         <TestLink slug="home-assistant" /> hur han kom igång och vad han styr.
       </p>
       <Products ids={["home-assistant-green"]} />
+      <p>
+        Behöver du Zigbee eller Thread också? Se <Link href="/produkter/hubbar-for-smarta-hem">hubbar och adaptrar</Link>.
+      </p>
 
       <Callout title="Räkneexempel: vad drar själva Home Assistant?" tone="butter">
         <p>

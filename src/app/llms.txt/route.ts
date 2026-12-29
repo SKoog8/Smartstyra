@@ -33,7 +33,7 @@ export function GET() {
     `- [Kalkylator för stödtjänster](${SITE_URL}/flexmarknaden/kalkylator): tre scenarier från Svenska kraftnäts priser, med avgifter och antaganden.`,
     `- [Prishistorik för stödtjänster](${SITE_URL}/flexmarknaden/prishistorik): Svenska kraftnäts månadspriser för FCR-N, FCR-D, aFRR och mFRR sedan 2024.`,
     `- [Lokala flexmarknader](${SITE_URL}/flexmarknaden/lokala-flexmarknader): Effekthandel Väst och sthlmflex, sök på elnätsbolag eller postnummer.`,
-    `- [Produkter](${SITE_URL}/produkter): smarta uttag, elementtermostater, golvtermostater, värmepumpsstyrning, smarta reläer och energimätare.`,
+    `- [Produkter](${SITE_URL}/produkter): smarta uttag, elementtermostater, golvtermostater, värmepumpsstyrning, smarta reläer, energimätare, vattenmätare och läckagelarm, temperaturgivare, elelement med wifi och hubbar för smarta hem.`,
     "",
     "## Ämnen",
     "",

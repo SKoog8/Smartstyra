@@ -47,6 +47,34 @@ const PATHS: Record<string, React.ReactNode> = {
       <path d="M22 32l2-4 2 4" />
     </>
   ),
+  "vattenmatare-och-lackagelarm": (
+    <>
+      <path d="M24 5c7 9 12 15 12 22a12 12 0 0 1-24 0C12 20 17 14 24 5z" />
+      <path d="M18 28a6 6 0 0 0 6 6" />
+      <path d="M8 43h32" />
+    </>
+  ),
+  temperaturgivare: (
+    <>
+      <path d="M14 28V11a5 5 0 0 1 10 0v17a9 9 0 1 1-10 0z" />
+      <path d="M19 18v14" />
+      <path d="M32 11h8M32 18h6M32 25h8" />
+    </>
+  ),
+  elelement: (
+    <>
+      <rect x="5" y="16" width="38" height="20" rx="3" />
+      <path d="M11 36v5M37 36v5M11 30h26" />
+      <path d="M18 10c0-2 2-2 2-4M27 10c0-2 2-2 2-4" />
+    </>
+  ),
+  "hubbar-for-smarta-hem": (
+    <>
+      <path d="M6 22L24 7l18 15M11 19v22h26V19" />
+      <circle cx="24" cy="33" r="2.5" />
+      <path d="M18.5 27.5a8 8 0 0 1 11 0" />
+    </>
+  ),
 };
 
 export default function CategoryIcon({ slug, className = "w-10 h-10" }: { slug: string; className?: string }) {

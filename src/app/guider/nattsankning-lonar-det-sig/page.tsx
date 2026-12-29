@@ -82,7 +82,8 @@ export default function Page() {
       <h2>Sov svalare – det räcker ofta</h2>
       <p>
         Det enklaste är ofta att ha sovrummet svalare hela tiden och resten av huset som vanligt. Stäng sovrumsdörren
-        och sänk termostaten där. Då slipper du uppvärmningstoppen på morgonen helt.
+        och sänk termostaten där. Då slipper du uppvärmningstoppen på morgonen helt. En{" "}
+        <Link href="/produkter/temperaturgivare">temperaturgivare i rummet</Link> visar hur kallt det faktiskt blir.
       </p>
 
       <h2>Källor</h2>

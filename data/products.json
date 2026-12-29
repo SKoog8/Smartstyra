@@ -299,6 +299,210 @@
           "p": "Allt arbete i elcentralen ska göras av ett registrerat elinstallationsföretag. Be elinstallatören dimensionera kontaktorn efter beredarens effekt och märka upp den i elcentralen. Läs guiden om att styra varmvattenberedaren med kontaktor för hela upplägget, från schema till mätning."
         }
       ]
+    },
+    {
+      "slug": "vattenmatare-och-lackagelarm",
+      "name": "Vattenmätare och läckagelarm",
+      "title": "Bästa smarta vattenmätarna och läckagelarmen",
+      "description": "Se vattenförbrukningen i mobilen och få larm innan ett litet läckage blir en vattenskada.",
+      "intro": "En smart vattenmätare visar hur mycket vatten huset använder, och ett läckagelarm säger till när det blir blött där det ska vara torrt. De löser olika problem. Mätaren hittar en toalett som står och rinner, medan larmet fångar en diskmaskin som läcker ut på golvet.",
+      "tips": [
+        "Kontrollera din vattenmätare innan du köper en läsare. HomeWizard fungerar bara med analoga mätare av märken som stöds.",
+        "Lägg läckagelarm där vattnet först syns: under diskbänken, vid diskmaskinen, tvättmaskinen och varmvattenberedaren.",
+        "Ett larm stänger inte av vattnet. Vill du ha automatisk avstängning behövs en ventil, och den ska monteras av en VVS-installatör."
+      ],
+      "checkedAt": "2026-12-29",
+      "metaDescription": "Smarta vattenmätare och läckagelarm för villa: HomeWizard, Quandify, Shelly och Aqara. Se vad som passar din mätare och vad som kräver hubb.",
+      "guides": [
+        "smarta-vattenmatare",
+        "vad-kostar-en-dusch-och-en-tvatt"
+      ],
+      "faq": [
+        {
+          "q": "Behöver jag både vattenmätare och läckagelarm?",
+          "a": "Inte nödvändigtvis. Mätaren hittar läckor inne i systemet, som en rinnande toalett. Larmet reagerar på vatten på golvet. Vill du bara skydda köket och tvättstugan räcker läckagelarm."
+        },
+        {
+          "q": "Fungerar HomeWizard Watermeter med kommunens digitala mätare?",
+          "a": "Nej. Den läser av en analog mätare med snurrande visare. Har kommunen bytt till en digital mätare är en sensor på röret, som Quandify Water Grip, ett alternativ."
+        },
+        {
+          "q": "Behöver läckagelarmet en hubb?",
+          "a": "Shelly Flood Gen4 klarar sig med wifi. Aqara Water Leak Sensor T1 använder Zigbee och kräver en hubb."
+        }
+      ],
+      "advice": [
+        {
+          "h": "Mätare eller larm?",
+          "p": "Börja med problemet du vill lösa. Vill du se förbrukningen och hitta sådant som rinner i smyg är det en vattenmätare du ska ha. Vill du veta direkt när en slang släpper bakom diskmaskinen är det ett läckagelarm. Larmen är billigare och kan placeras på flera ställen."
+        },
+        {
+          "h": "Så hänger vatten ihop med elräkningen",
+          "p": "Allt varmvatten har värmts med energi. I en villa med elpanna, varmvattenberedare eller värmepump syns en droppande varmvattenkran därför både på vattenräkningen och på elräkningen. Läs guiden om vad en dusch kostar för att se hur det räknas."
+        },
+        {
+          "h": "Wifi eller Zigbee?",
+          "p": "Ett läckagelarm med wifi fungerar utan hubb och passar den som bara vill ha ett eller två larm. Zigbee-larm är små men behöver en hubb. Har du redan Home Assistant med Zigbee-adapter eller en Aqara-hubb är Zigbee ofta enklast."
+        },
+        {
+          "h": "Testa larmet",
+          "p": "Fukta sensorn när du har installerat den och kontrollera att aviseringen når mobilen. Gör om det någon gång om året och byt batteri när appen säger till. Ett larm som ingen hör gör ingen nytta, så välj ett med egen ljudsignal om huset är stort."
+        }
+      ]
+    },
+    {
+      "slug": "temperaturgivare",
+      "name": "Temperatur- och fuktgivare",
+      "title": "Bästa smarta temperatur- och fuktgivarna",
+      "description": "Se temperaturen rum för rum, så att du vet var du kan sänka värmen.",
+      "intro": "Du kan inte sänka värmen med gott samvete om du inte vet hur varmt det är. En temperaturgivare i varje viktigt rum visar vad som händer när du ändrar värmekurvan eller sänker på natten. Givaren sparar ingen el själv, men den gör att du vågar göra justeringen.",
+      "tips": [
+        "Placera givaren på en innervägg, borta från sol, element och ytterdörr. Annars mäter du fel sak.",
+        "Jämför givarna med varandra i samma rum i några timmar innan du sprider ut dem.",
+        "Zigbee-givare kräver en hubb. Givare med wifi klarar sig utan."
+      ],
+      "checkedAt": "2026-12-29",
+      "metaDescription": "Smarta temperatur- och fuktgivare från Shelly och Aqara jämförda. Se vilka som klarar sig utan hubb och hur de hjälper dig att sänka värmen.",
+      "guides": [
+        "nattsankning-lonar-det-sig",
+        "stall-in-varmekurvan-nibe",
+        "termostat-element-siffror",
+        "tata-fonster-och-dorrar-mot-drag"
+      ],
+      "faq": [
+        {
+          "q": "Var ska temperaturgivaren sitta?",
+          "a": "På en innervägg i ungefär den höjd där du vistas, borta från direkt sol, element, tilluftsdon och ytterdörr."
+        },
+        {
+          "q": "Kan en temperaturgivare styra värmen?",
+          "a": "Inte ensam. Den kan ge ett smart hem-system som Home Assistant eller Shellys app ett värde att styra ett element eller en fläkt efter. Styrningen sköts av en termostat, ett relä eller ett uttag."
+        },
+        {
+          "q": "Hur många givare behöver jag?",
+          "a": "Börja med två: ett rum där ni vistas mycket och det rum som brukar vara kallast. Då ser du både komforten och var gränsen går när du sänker."
+        }
+      ],
+      "advice": [
+        {
+          "h": "Använd den när du ställer in värmekurvan",
+          "p": "Ändra värmekurvan ett litet steg i taget och låt huset få något dygn på sig. Med en givare i det kallaste rummet ser du när du har gått för långt, i stället för att gissa. Energimyndighetens tumregel är att en grad lägre inomhustemperatur ger ungefär fem procent mindre energi till uppvärmningen."
+        },
+        {
+          "h": "Luftfuktigheten är en bonus",
+          "p": "Alla givare här mäter även fukt. Det är användbart i källare, badrum och tvättstuga, där du kan se om luften torkar ut igen efter dusch och tvätt. Stiger fukten i ett rum och stannar där är det värt att undersöka ventilationen."
+        },
+        {
+          "h": "Med eller utan hubb?",
+          "p": "Shelly H&T Gen3 ansluter direkt till wifi och är enklast om du vill ha en eller två givare. Aqaras givare använder Zigbee, och W100 även Thread. De kräver hubb eller Home Assistant, men passar bra om du vill ha en givare i varje rum."
+        },
+        {
+          "h": "Batteri eller ström",
+          "p": "På batteri uppdaterar givarna när värdet ändras, inte varje sekund. Det räcker för värmestyrning. Shelly H&T Gen3 kan också drivas med USB-C och uppdaterar då oftare."
+        }
+      ]
+    },
+    {
+      "slug": "elelement",
+      "name": "Elelement med wifi",
+      "title": "Bästa elelementen med wifi",
+      "description": "Uppkopplade elelement som sänker värmen efter schema och kan styras efter elpriset.",
+      "intro": "Alla elelement ger lika mycket värme per kilowattimme. Det som skiljer är hur väl du kan styra dem. Med wifi kan du sänka i rum som står tomma, värma upp fritidshuset innan du kommer och låta elementen vila när elen är dyr.",
+      "tips": [
+        "Välj effekt efter rummet, och ta hänsyn till hur väl huset är isolerat.",
+        "Element som ansluts fast ska installeras av ett registrerat elinstallationsföretag.",
+        "Ska elementet sitta i badrum måste kapslingsklass och placering stämma. Fråga en elinstallatör."
+      ],
+      "checkedAt": "2026-12-29",
+      "metaDescription": "Elelement med wifi från Adax och Mill jämförda. Styr värmen rum för rum efter schema eller elpris. Adax Neo WiFi har vi testat hemma.",
+      "guides": [
+        "vilket-elelement-drar-minst-el",
+        "adax-wifi-element",
+        "nattsankning-lonar-det-sig"
+      ],
+      "faq": [
+        {
+          "q": "Drar ett element med wifi mindre el?",
+          "a": "Inte för samma värme. Besparingen kommer av att du kan sänka temperaturen när rummet inte används och flytta en del av värmen till billigare timmar."
+        },
+        {
+          "q": "Kan Tibber styra elementen?",
+          "a": "Ja. Både Adax och Mill kan kopplas till Tibber, som kan anpassa uppvärmningen efter elpriset."
+        },
+        {
+          "q": "Kan jag byta element själv?",
+          "a": "Ett element med stickpropp kan du byta själv. Är elementet fast anslutet i en dosa ska det göras av ett registrerat elinstallationsföretag."
+        }
+      ],
+      "advice": [
+        {
+          "h": "Köp termostaten, inte sparlöftet",
+          "p": "Reklam om element som drar mindre el stämmer sällan. Ett element på 1 000 watt som går en timme drar en kilowattimme, oavsett märke. Lägg pengarna på en exakt termostat och en app som du faktiskt kommer att använda."
+        },
+        {
+          "h": "Tänk på säkringen",
+          "p": "Ett element på 1 000 watt drar drygt 4 ampere. Flera element på samma grupp tillsammans med dammsugare eller kaffebryggare kan lösa säkringen. Undvik grenuttag och förlängningssladdar till element som går länge."
+        },
+        {
+          "h": "Räkna på en värmepump först",
+          "p": "Har du direktverkande el i hela huset ger en luft-luft-värmepump mer än nya element, eftersom den ger flera kilowattimmar värme per kilowattimme el. Uppkopplade element passar bäst i sovrum och andra rum dit värmepumpen inte når."
+        },
+        {
+          "h": "Fristående eller på väggen?",
+          "p": "Väggelement tar mindre plats och passar i rum som värms hela vintern. Ett fristående element är bra som komplement eller i fritidshuset. Kontrollera då att det stängs av om det välter."
+        }
+      ]
+    },
+    {
+      "slug": "hubbar-for-smarta-hem",
+      "name": "Hubbar för smarta hem",
+      "title": "Bästa hubbarna för smarta hem",
+      "description": "Samla prylarna i ett system, så att de kan styras tillsammans och efter elpriset.",
+      "intro": "En hubb låter prylar från olika märken prata med varandra. Du behöver ingen hubb för ett enstaka smart uttag, men när termostater, givare och reläer ska samarbeta och följa elpriset gör den stor skillnad.",
+      "tips": [
+        "Köp ingen hubb förrän du vet vilka prylar den ska styra.",
+        "Kontrollera om prylarna använder wifi, Zigbee eller Thread. Det avgör vilken hubb eller adapter som behövs.",
+        "Placera Zigbee- och Thread-utrustning en bit från routern och andra USB-prylar, som kan störa."
+      ],
+      "checkedAt": "2026-12-29",
+      "metaDescription": "Hubbar för smarta hem: Home Assistant Green, Connect ZBT-2 och Aqara Hub M3. Se vad de klarar och vilken du behöver för Zigbee och Thread.",
+      "guides": [
+        "home-assistant-for-elstyrning",
+        "zigbee-z-wave-thread-matter",
+        "nord-pool-elpris-i-home-assistant"
+      ],
+      "faq": [
+        {
+          "q": "Behöver jag en hubb för att styra efter elpriset?",
+          "a": "Inte alltid. Tibber och en del tillverkares appar klarar det för sina egna prylar. En hubb behövs när du vill samköra flera märken eller skriva egna regler."
+        },
+        {
+          "q": "Vad är skillnaden mellan Home Assistant Green och Connect ZBT-2?",
+          "a": "Green är datorn som kör Home Assistant. ZBT-2 är en adapter som ger Home Assistant radio för Zigbee eller Thread. Har du redan Home Assistant räcker ZBT-2."
+        },
+        {
+          "q": "Kan ZBT-2 köra Zigbee och Thread samtidigt?",
+          "a": "Nej. Du väljer ett av dem per adapter. Vill du ha båda behövs två adaptrar."
+        }
+      ],
+      "advice": [
+        {
+          "h": "Home Assistant eller en färdig hubb?",
+          "p": "Home Assistant är det mest flexibla och kan hämta elpriset från Nord Pool och styra nästan vad som helst efter det. Priset är att du måste sätta dig in i det. En färdig hubb som Aqara Hub M3 är enklare att komma igång med men begränsas mer till tillverkarens egna produkter och det som stöds via Matter."
+        },
+        {
+          "h": "Zigbee, Thread och Matter",
+          "p": "Zigbee och Thread är två sätt för prylar att kommunicera trådlöst med låg strömförbrukning. Matter är ett gemensamt språk ovanpå wifi eller Thread. Har du redan Zigbee-prylar behöver du en hubb med Zigbee, även om du köper nytt med Matter."
+        },
+        {
+          "h": "Lokal styrning",
+          "p": "Home Assistant körs i huset och fortsätter att fungera när internet ligger nere, så länge prylarna själva kan styras lokalt. Elpriset måste däremot hämtas från nätet. Välj därför prylar som klarar sitt schema även utan moln."
+        },
+        {
+          "h": "Börja smått",
+          "p": "Koppla in en sak som ger nytta direkt, till exempel varmvattenberedaren via ett relä eller två termostater. Bygg vidare när den regeln har fungerat i några veckor. Det är lättare än att köpa ett helt system och sedan leta efter användningen."
+        }
+      ]
     }
   ],
   "products": [
@@ -699,7 +903,7 @@
       "id": "home-assistant-green",
       "name": "Home Assistant Green",
       "brand": "Nabu Casa",
-      "category": "smarta-hem",
+      "category": "hubbar-for-smarta-hem",
       "summary": "Färdig dator för Home Assistant från Nabu Casa. Koppla in nätverkskabel och ström, så startar Home Assistant direkt.",
       "bestFor": "Dig som vill samla husets smarta prylar och styra dem efter elpriset",
       "pros": [
@@ -717,14 +921,15 @@
         "Matter"
       ],
       "amazon": "https://www.amazon.se/dp/B0CXVKSG19",
-      "test": "home-assistant"
+      "test": "home-assistant",
+      "badge": "Vårt val"
     },
     {
       "id": "adax-neo-wifi",
       "name": "Adax Neo WiFi",
       "brand": "Adax",
       "category": "elelement",
-      "summary": "Elelement med inbyggd WiFi-termostat som styrs från Adax app och kan kopplas till Tibber, som styr värmen efter elpriset.",
+      "summary": "Elelement med inbyggd WiFi-termostat som styrs från Adax app och kan kopplas till Tibber, som styr värmen efter elpriset. Länken går till modellen på 1 000 W.",
       "bestFor": "Dig med direktverkande el som byter element",
       "pros": [
         "Integration med Tibber",
@@ -740,8 +945,269 @@
         "Tibber",
         "Home Assistant"
       ],
-      "amazon": "https://www.amazon.se/s?k=Adax+Neo+WiFi",
-      "test": "adax-neo-wifi"
+      "amazon": "https://www.amazon.se/dp/B08H818H6Z",
+      "test": "adax-neo-wifi",
+      "badge": "Vårt val"
+    },
+    {
+      "id": "homewizard-watermeter",
+      "name": "HomeWizard Watermeter",
+      "brand": "HomeWizard",
+      "category": "vattenmatare-och-lackagelarm",
+      "badge": "Billigaste mätaren",
+      "summary": "Läsare som sätts ovanpå din analoga vattenmätare och visar förbrukningen i appen. Inget ingrepp i rören.",
+      "bestFor": "Dig som har en analog mätare och vill följa förbrukningen",
+      "pros": [
+        "Monteras utan verktyg",
+        "Drivs med USB-C eller batteri",
+        "Fungerar med Home Assistant"
+      ],
+      "cons": [
+        "Fungerar inte med digitala mätare och inte med alla analoga",
+        "Larm om onormal förbrukning kräver abonnemanget Energy+",
+        "På batteri uppdateras appen bara fyra gånger om dagen"
+      ],
+      "works": [
+        "Wi-Fi",
+        "Home Assistant",
+        "Homey"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0FH29ZD7M"
+    },
+    {
+      "id": "quandify-water-grip",
+      "name": "Quandify Water Grip",
+      "brand": "Quandify",
+      "category": "vattenmatare-och-lackagelarm",
+      "summary": "Svensk ultraljudssensor som spänns fast utanpå inkommande vattenrör. Fungerar oavsett vilken vattenmätare kommunen har.",
+      "bestFor": "Dig som har digital mätare eller vill ha läckagelarm för hela huset",
+      "pros": [
+        "Fungerar oavsett vattenmätare",
+        "Läckagelarm utan abonnemang",
+        "Kräver ingen rörmokare"
+      ],
+      "cons": [
+        "Dyrare än HomeWizard",
+        "Passar rör på 15–32 mm, inte flexibla slangar"
+      ],
+      "works": [
+        "Quandifys app",
+        "Home Assistant",
+        "Homey"
+      ],
+      "shop": {
+        "name": "Quandify",
+        "url": "https://quandify.com/products/watergrip"
+      }
+    },
+    {
+      "id": "shelly-flood-gen4",
+      "name": "Shelly Flood Gen4",
+      "brand": "Shelly",
+      "category": "vattenmatare-och-lackagelarm",
+      "badge": "Vårt val bland larmen",
+      "summary": "Läckagelarm med en sensorkabel som känner av vatten längs hela sin längd. Larmar i mobilen och med egen summer.",
+      "bestFor": "Dig som vill ha larm vid diskmaskin eller tvättmaskin utan hubb",
+      "pros": [
+        "Ingen hubb behövs med wifi",
+        "Kabeln täcker en större yta än en punktsensor",
+        "Inbyggd summer"
+      ],
+      "cons": [
+        "Drivs av fyra AA-batterier, ungefär två år enligt Shelly",
+        "Skyddsklass IP44, så själva dosan ska inte ligga i vatten"
+      ],
+      "works": [
+        "Wi-Fi",
+        "Matter",
+        "Zigbee"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0FPG9SGLJ"
+    },
+    {
+      "id": "aqara-water-leak-t1",
+      "name": "Aqara Water Leak Sensor T1",
+      "brand": "Aqara",
+      "category": "vattenmatare-och-lackagelarm",
+      "summary": "Liten, trådlös vattensensor som får plats nästan var som helst, till exempel under diskbänken.",
+      "bestFor": "Dig som redan har en Zigbee-hubb",
+      "pros": [
+        "Bara 5 × 5 cm stor",
+        "Drivs av ett CR2032-batteri",
+        "Lätt att placera på flera ställen"
+      ],
+      "cons": [
+        "Kräver en Zigbee-hubb",
+        "Känner bara av vatten precis där den ligger"
+      ],
+      "works": [
+        "Zigbee",
+        "Aqara-hubb"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0CJRDB5FB"
+    },
+    {
+      "id": "shelly-ht-gen3",
+      "name": "Shelly H&T Gen3",
+      "brand": "Shelly",
+      "category": "temperaturgivare",
+      "badge": "Vårt val",
+      "summary": "Temperatur- och fuktgivare med wifi och tydlig e-pappersskärm. Fungerar utan hubb.",
+      "bestFor": "Dig som vill komma igång med en eller två givare",
+      "pros": [
+        "Ingen hubb behövs",
+        "Visar värdena på egen skärm",
+        "Batteri eller USB-C"
+      ],
+      "cons": [
+        "Fyra AA-batterier ingår inte",
+        "För inomhusbruk, 0–40 °C",
+        "USB-C-porten laddar inte batterierna"
+      ],
+      "works": [
+        "Wi-Fi",
+        "Google Home",
+        "Alexa"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0CX9G64FW"
+    },
+    {
+      "id": "aqara-temp-t1",
+      "name": "Aqara Temperature and Humidity Sensor T1",
+      "brand": "Aqara",
+      "category": "temperaturgivare",
+      "summary": "Liten Zigbee-givare utan skärm. Bra när du vill ha en i varje rum.",
+      "bestFor": "Dig som redan har en Zigbee-hubb",
+      "pros": [
+        "Bara 36 × 36 mm",
+        "±0,3 °C enligt Aqara",
+        "Drivs av ett knappcellsbatteri"
+      ],
+      "cons": [
+        "Kräver en Zigbee-hubb",
+        "Ingen skärm",
+        "Bara för inomhusbruk"
+      ],
+      "works": [
+        "Zigbee",
+        "Aqara-hubb"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0CTQ1KTKF"
+    },
+    {
+      "id": "aqara-w100",
+      "name": "Aqara Climate Sensor W100",
+      "brand": "Aqara",
+      "category": "temperaturgivare",
+      "summary": "Givare med 3,4 tums skärm och tre knappar som kan starta egna rutiner. Fungerar med Zigbee eller Matter via Thread.",
+      "bestFor": "Dig som vill ha både skärm och knappar på väggen",
+      "pros": [
+        "Stor skärm",
+        "±0,2 °C enligt Aqara",
+        "Tre programmerbara knappar"
+      ],
+      "cons": [
+        "Kräver hubb med Zigbee eller Thread",
+        "Skärmen saknar bakgrundsbelysning enligt användare"
+      ],
+      "works": [
+        "Zigbee",
+        "Thread",
+        "Matter"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0F8Z2HVJS"
+    },
+    {
+      "id": "mill-invisible-wifi",
+      "name": "Mill Invisible WiFi 900 W",
+      "brand": "Mill",
+      "category": "elelement",
+      "summary": "Väggelement med wifi från norska Mill, i tredje generationen. Styrs i Mills app och kan kopplas till Tibber.",
+      "bestFor": "Dig som vill ha ett diskret väggelement",
+      "pros": [
+        "Kan styras av Tibber",
+        "Lokal styrning i Home Assistant",
+        "Schema per rum i appen"
+      ],
+      "cons": [
+        "Fast anslutning ska göras av elinstallatör",
+        "Kontrollera kapslingsklassen innan du sätter det i badrum"
+      ],
+      "works": [
+        "Wi-Fi",
+        "Tibber",
+        "Home Assistant"
+      ],
+      "amazon": "https://www.amazon.se/dp/B09F6V1QN7"
+    },
+    {
+      "id": "mill-co1200wifi3",
+      "name": "Mill CO1200WIFI3",
+      "brand": "Mill",
+      "category": "elelement",
+      "summary": "Fristående konvektorelement på 1 200 W med wifi. Stängs av om det välter eller blir överhettat.",
+      "bestFor": "Fritidshuset eller ett rum som bara behöver värme ibland",
+      "pros": [
+        "Behöver inte monteras",
+        "Stängs av om det välter",
+        "Kan styras av Tibber"
+      ],
+      "cons": [
+        "Tar golvyta",
+        "1 200 W är för lite för ett stort, dåligt isolerat rum"
+      ],
+      "works": [
+        "Wi-Fi",
+        "Tibber",
+        "Home Assistant"
+      ],
+      "amazon": "https://www.amazon.se/dp/B09F6XBRS2"
+    },
+    {
+      "id": "ha-connect-zbt-2",
+      "name": "Home Assistant Connect ZBT-2",
+      "brand": "Nabu Casa",
+      "category": "hubbar-for-smarta-hem",
+      "summary": "Officiell USB-adapter som ger Home Assistant radio för Zigbee eller Thread.",
+      "bestFor": "Dig som har Home Assistant och vill koppla in Zigbee- eller Thread-prylar",
+      "pros": [
+        "Gjord för Home Assistant",
+        "Guide för att flytta från en äldre adapter",
+        "Fungerar även med Zigbee2MQTT"
+      ],
+      "cons": [
+        "Kräver att du redan har Home Assistant",
+        "Kör Zigbee eller Thread, inte båda samtidigt"
+      ],
+      "works": [
+        "Zigbee",
+        "Thread",
+        "Home Assistant"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0G34ZTW51"
+    },
+    {
+      "id": "aqara-hub-m3",
+      "name": "Aqara Hub M3",
+      "brand": "Aqara",
+      "category": "hubbar-for-smarta-hem",
+      "summary": "Färdig hubb med Zigbee, Thread och Matter. Har även IR-sändare för att styra en luft-luft-värmepump eller AC.",
+      "bestFor": "Dig som vill ha Aqara-prylar utan att lära dig Home Assistant",
+      "pros": [
+        "Zigbee och Thread i samma hubb",
+        "Ström via USB-C eller nätverkskabel (PoE)",
+        "Varken mikrofon eller kamera"
+      ],
+      "cons": [
+        "Strömadapter ingår inte",
+        "Stödet för andra märken via Matter gäller bara vissa produkttyper"
+      ],
+      "works": [
+        "Zigbee",
+        "Thread",
+        "Matter"
+      ],
+      "amazon": "https://www.amazon.se/dp/B0CWLHSKYC"
     }
   ]
 }

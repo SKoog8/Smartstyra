@@ -16,8 +16,8 @@ export default function ProductsPage() {
     <div className="flex flex-col min-h-screen">
       <Header />
       <PageIntro eyebrow="Produkter" title="Prylarna som gör jobbet">
-        Vi rekommenderar bara sådant som faktiskt hjälper dig att använda mindre el eller flytta den till billigare
-        timmar. Inga gadgets för gadgetarnas skull.
+        Vi rekommenderar bara sådant som faktiskt hjälper dig att använda mindre el, flytta den till billigare
+        timmar eller ha koll på huset. Inga gadgets för gadgetarnas skull.
       </PageIntro>
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
         <div className="grid gap-4 sm:grid-cols-2">
@@ -128,6 +128,30 @@ export default function ProductsPage() {
                   <td>Visar hela husets förbrukning i realtid</td>
                   <td>Själv (HAN-läsare) eller elinstallatör (elcentral)</td>
                   <td>Mäter – styr inte själv, men skyddar säkringen vid elbilsladdning</td>
+                </tr>
+                <tr>
+                  <td><Link href="/produkter/elelement">Elelement med wifi</Link></td>
+                  <td>Värmer rum med direktverkande el efter schema</td>
+                  <td>Själv med stickpropp, annars elinstallatör</td>
+                  <td>Via till exempel Tibber (Adax och Mill) eller Home Assistant</td>
+                </tr>
+                <tr>
+                  <td><Link href="/produkter/temperaturgivare">Temperatur- och fuktgivare</Link></td>
+                  <td>Visar temperatur och fukt rum för rum</td>
+                  <td>Själv</td>
+                  <td>Mäter – styr inte själv</td>
+                </tr>
+                <tr>
+                  <td><Link href="/produkter/vattenmatare-och-lackagelarm">Vattenmätare och läckagelarm</Link></td>
+                  <td>Visar vattenförbrukningen och larmar vid läckor</td>
+                  <td>Själv</td>
+                  <td>Nej</td>
+                </tr>
+                <tr>
+                  <td><Link href="/produkter/hubbar-for-smarta-hem">Hubbar för smarta hem</Link></td>
+                  <td>Samlar prylar från olika märken i ett system</td>
+                  <td>Själv</td>
+                  <td>Ja, med Home Assistant</td>
                 </tr>
               </tbody>
             </table>
