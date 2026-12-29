@@ -119,6 +119,7 @@ export default function Page() {
         <Link href="/guider/styr-bergvarmepumpen-efter-elpriset">styra bergvärmepumpen efter elpriset</Link>.
       </p>
       <p>
+        Visar pumpen ett fel? Läs om <Link href="/guider/thermia-ivt-larm-och-felkoder">larm och felkoder på Thermia och IVT</Link>.
         Har du en annan pump? Se guiderna för{" "}
         <Link href="/guider/stall-in-varmekurvan-nibe">NIBE</Link>,{" "}
         <Link href="/guider/stall-in-varmekurvan-ivt">IVT</Link> och{" "}

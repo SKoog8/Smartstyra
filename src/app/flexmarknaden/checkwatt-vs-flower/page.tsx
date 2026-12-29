@@ -107,7 +107,7 @@ export default function CheckwattVsFlowerPage() {
 
         <h2 className="mt-12 mb-4 text-2xl sm:text-3xl font-extrabold text-ink">Alla villkor sida vid sida</h2>
         <FlexDetaljJamfor valda={[cw, fl]} />
-        <p className="mt-3 text-sm text-ink/60">
+        <p className="mt-3 text-sm text-ink/70">
           Kontrollerat senast {datum(cw.verifierad)}. Jämför med fler i <Link href="/flexmarknaden/jamfor?val=checkwatt,flower,tibber,greenely" className="underline">jämförelsen</Link>.
         </p>
 

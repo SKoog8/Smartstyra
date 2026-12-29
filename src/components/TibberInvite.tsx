@@ -17,7 +17,7 @@ export default function TibberInvite() {
         <p className="text-sm text-white/70 max-w-sm">
           Smartstyra får samma bonus när du tecknar via länken. Det påverkar inte vad vi skriver om Tibber.{" "}
           <Link href="/om#finansiering" className="underline hover:text-white">
-            Läs mer
+            Så finansieras Smartstyra
           </Link>
         </p>
       </div>

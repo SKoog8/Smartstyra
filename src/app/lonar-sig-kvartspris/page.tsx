@@ -8,7 +8,7 @@ import Faq from "@/components/Faq";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata(
-  "Lönar sig kvartspris för dig? Räkna med riktiga elpriser",
+  "Lönar sig kvartspris? Räkna med riktiga elpriser",
   "Ange din förbrukning eller ladda upp timförbrukningen från nätbolaget och se vad kvartspris hade kostat jämfört med rörligt månadspris.",
   "/lonar-sig-kvartspris"
 );

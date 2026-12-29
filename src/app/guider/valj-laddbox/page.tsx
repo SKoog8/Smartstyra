@@ -20,7 +20,8 @@ export default function Page() {
         </strong>{" "}
         Den är säkrare än ett vanligt vägguttag, men för elräkningen är det funktionerna som avgör: om boxen kan
         flytta laddningen till billiga kvartar och om den kan hålla huset under huvudsäkringen. Här är det du ska
-        titta på innan du beställer.
+        titta på innan du beställer. Modellerna kan du{" "}
+        <Link href="/solceller-batteri-laddbox">jämföra sida vid sida</Link>.
       </p>
 
       <h2>Varför inte bara ladda i vägguttaget?</h2>

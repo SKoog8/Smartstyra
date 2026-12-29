@@ -1016,7 +1016,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Göteborg Energi, Tekniska verken, Kraftringen, Nacka Energi och fler har kvar effektavgiften för villor. Så räknar varje bolag – och vilka som har pausat den.",
     published: "2026-11-20",
-    updated: "2026-12-27",
+    updated: "2026-12-29",
     minutes: 7,
     tone: "clay",
     theme: "Flytta i tid",

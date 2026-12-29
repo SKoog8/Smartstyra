@@ -26,7 +26,9 @@ export default function Page() {
       <h2>Elektrisk eller vattenburen golvvärme?</h2>
       <p>
         Den här guiden handlar om <strong>elektrisk golvvärme</strong>, med värmekabel eller värmematta i golvet och en
-        termostat på väggen. Det är vanligast i badrum, hallar och mindre rum.
+        termostat på väggen. Det är vanligast i badrum, hallar och mindre rum. Vill du veta vad golvet kostar i dag?
+        Räkna på{" "}
+        <Link href="/guider/golvvarme-badrum-kostnad">vad golvvärmen i badrummet kostar</Link>.
       </p>
       <p>
         Har du <strong>vattenburen golvvärme</strong>, med rör som värms av värmepumpen eller fjärrvärmen, styrs den

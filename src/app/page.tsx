@@ -100,7 +100,7 @@ export default function Home() {
           <div className="mt-10 grid gap-4 md:grid-cols-3">
             {WAYS.map((w) => (
               <Link key={w.n} href={w.href} className={`${w.bg} group rounded-3xl p-7 flex flex-col min-h-[19rem]`}>
-                <span className="text-sm font-bold text-ink/50 tabular-nums">{w.n}</span>
+                <span className="text-sm font-bold text-ink/70 tabular-nums">{w.n}</span>
                 <h3 className="mt-auto text-3xl font-extrabold text-ink">{w.title}</h3>
                 <p className="mt-3 text-ink/75 leading-relaxed">{w.text}</p>
                 <span className="mt-5 text-sm font-semibold text-ink">
@@ -174,7 +174,7 @@ export default function Home() {
                   </span>
                   <span>
                     <span className="block font-bold text-ink text-lg">{c.name}</span>
-                    <span className="block text-sm text-ink/65 mt-1 leading-relaxed">{c.description}</span>
+                    <span className="block text-sm text-ink/70 mt-1 leading-relaxed">{c.description}</span>
                   </span>
                 </Link>
               ))}

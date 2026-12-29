@@ -180,7 +180,7 @@ export default function ProductsPage() {
           />
         </section>
 
-        <p className="mt-8 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-8 text-sm text-ink/70 max-w-2xl">
           Amazonlänkarna är affiliatelänkar. Köper du via dem kan vi få en liten ersättning, utan att det påverkar priset eller
           vilka produkter vi rekommenderar. <Link href="/om#finansiering" className="underline">Så väljer vi produkter</Link>.
         </p>

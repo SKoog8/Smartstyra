@@ -63,7 +63,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Tv-bänken och datorhörnan.</strong> Tv, mediaspelare, högtalare, spelkonsol och skärmar i standby
-          kan tillsammans dra mer än man tror.
+          kan tillsammans dra mer än man tror. Läs mer om{" "}
+          <Link href="/guider/standby-forbrukning">standbyförbrukning</Link>.
         </li>
         <li>
           <strong>Handdukstorken.</strong> Står den på dygnet runt året om blir det många kilowattimmar.

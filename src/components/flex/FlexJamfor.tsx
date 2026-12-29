@@ -162,15 +162,15 @@ function Kort({ r, v, vald, valbar, onVal }: { r: Resultat; v: Val; vald: boolea
       )}
 
       <dl className="mt-3 grid grid-cols-[auto,1fr] gap-x-3 gap-y-1 text-sm">
-        <dt className="font-semibold text-ink/60">Ersättning</dt>
+        <dt className="font-semibold text-ink/70">Ersättning</dt>
         <dd className="text-ink/85">{l.ersattning.modell === "fast" ? "Fast per kW och månad" : "Rörlig, följer marknaden"}</dd>
-        <dt className="font-semibold text-ink/60">Månadsavgift</dt>
+        <dt className="font-semibold text-ink/70">Månadsavgift</dt>
         <dd className="text-ink/85">{val(l.avgifter.manad)}</dd>
-        <dt className="font-semibold text-ink/60">Provision</dt>
+        <dt className="font-semibold text-ink/70">Provision</dt>
         <dd className="text-ink/85">{val(l.avgifter.provision)}</dd>
-        <dt className="font-semibold text-ink/60">Bindningstid</dt>
+        <dt className="font-semibold text-ink/70">Bindningstid</dt>
         <dd className="text-ink/85">{val(l.bindningstid)}</dd>
-        <dt className="font-semibold text-ink/60">Elhandel</dt>
+        <dt className="font-semibold text-ink/70">Elhandel</dt>
         <dd className="text-ink/85">
           {byte.svar === "nej" ? "Du behöver inte byta. " : byte.svar === "ja" ? "Byte krävs. " : ""}
           {byte.text}
@@ -199,7 +199,7 @@ function Kort({ r, v, vald, valbar, onVal }: { r: Resultat; v: Val; vald: boolea
             </li>
           ))}
           {oklart.map((s) => (
-            <li key={s} className="text-ink/60">
+            <li key={s} className="text-ink/70">
               Oklart: {s}
             </li>
           ))}
@@ -257,7 +257,7 @@ export default function FlexJamfor({ forval = [] }: { forval?: string[] }) {
       <form className="rounded-3xl border-2 border-ink bg-sand p-5 sm:p-6" onSubmit={(e) => e.preventDefault()} aria-label="Filtrera leverantörer">
         <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-xl font-extrabold text-ink">Ditt hem</h2>
-          <p className="text-sm text-ink/60">Fyll i det du vet. Allt är frivilligt.</p>
+          <p className="text-sm text-ink/70">Fyll i det du vet. Allt är frivilligt.</p>
         </div>
 
         <fieldset className="mt-4">
@@ -417,7 +417,7 @@ export default function FlexJamfor({ forval = [] }: { forval?: string[] }) {
       {valda.length >= 2 && (
         <section id="detaljjamforelse" className="mt-12 scroll-mt-6">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-ink mb-2">Detaljerad jämförelse</h2>
-          <p className="mb-4 text-sm text-ink/60">
+          <p className="mb-4 text-sm text-ink/70">
             Dela jämförelsen med länken{" "}
             <Link href={`/flexmarknaden/jamfor?val=${jamfor.join(",")}`} className="underline underline-offset-[3px]">
               /flexmarknaden/jamfor?val={jamfor.join(",")}

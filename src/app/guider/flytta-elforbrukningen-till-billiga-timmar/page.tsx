@@ -101,7 +101,9 @@ export default function Page() {
               </td>
             </tr>
             <tr>
-              <td>Golvvärme i badrum</td>
+              <td>
+                <Link href="/guider/golvvarme-badrum-kostnad">Golvvärme i badrum</Link>
+              </td>
               <td>Delvis</td>
               <td>Schemalägg så att den går på natten och är varm till morgonen.</td>
             </tr>

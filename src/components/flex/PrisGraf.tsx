@@ -63,7 +63,7 @@ export default function PrisGraf({ manader, serier, titel }: { manader: SvkManad
           ))}
         </ul>
       </div>
-      <figcaption className="mt-2 text-sm text-ink/60">
+      <figcaption className="mt-2 text-sm text-ink/70">
         {titel}. Euro per MW och timme, månadsmedel. Senaste månaden: {manadNamn(manader.at(-1)!.month)},{" "}
         {serier.map((s) => `${s.namn} ${tal(manader.at(-1)![s.key])}`).join(", ")}.
       </figcaption>

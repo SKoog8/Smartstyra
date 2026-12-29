@@ -27,7 +27,7 @@ export default function FlexmarknadenPage() {
       </PageIntro>
       <FlexNav aktiv="/flexmarknaden" />
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
-        <p className="mb-8 text-sm text-ink/60 max-w-3xl">
+        <p className="mb-8 text-sm text-ink/70 max-w-3xl">
           {LEVERANTORER.length} leverantörer, kontrollerade senast {datum(FLEX_CHECKED)}. Ingen leverantör har betalat för att
           vara med. Saknas en uppgift står det &quot;Uppgift saknas&quot;, och vi gissar aldrig.
         </p>
@@ -48,6 +48,7 @@ export default function FlexmarknadenPage() {
           <p>
             Grunderna förklaras i guiden <Link href="/guider/stodtjanster-hushall">stödtjänster för hushåll</Link>, och Tibbers
             variant för elbilen i <Link href="/guider/tibber-grid-rewards">Tibber Grid Rewards</Link>.
+            Avgifter och villkor för varje bolag finns bland <Link href="/flexmarknaden/aggregatorer">leverantörerna</Link>.
           </p>
 
           <h2>Fyra sorters aktörer</h2>

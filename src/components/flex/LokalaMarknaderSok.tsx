@@ -30,28 +30,29 @@ export default function LokalaMarknaderSok() {
         placeholder="t.ex. Göteborg Energi, Mölndal eller 431 30"
         className="w-full max-w-md rounded-lg border-2 border-ink bg-white px-3 py-2 text-ink"
       />
-      <p className="mt-2 text-sm text-ink/60">
+      <p className="mt-2 text-sm text-ink/70">
         Elnätsbolaget står på din elnätsfaktura. Postnummer ger bara en fingervisning, eftersom flera elnätsbolag kan finnas
         i samma område.
       </p>
 
+      <h2 className="sr-only">Marknader</h2>
       <div className="mt-6 grid gap-5 md:grid-cols-2" aria-live="polite">
         {traffar.map((m) => (
           <article key={m.slug} className="rounded-3xl border-2 border-ink bg-white p-5">
             <p className="eyebrow !mb-1">{STATUS[m.status] ?? m.status}</p>
             <h3 className="text-xl font-extrabold text-ink">{m.namn}</h3>
             <dl className="mt-3 grid grid-cols-[auto,1fr] gap-x-3 gap-y-1 text-sm">
-              <dt className="font-semibold text-ink/60">Köpare</dt>
+              <dt className="font-semibold text-ink/70">Köpare</dt>
               <dd className="text-ink/85">{m.kopare.join(", ")}</dd>
-              <dt className="font-semibold text-ink/60">Område</dt>
+              <dt className="font-semibold text-ink/70">Område</dt>
               <dd className="text-ink/85">{m.orter.join(", ")}</dd>
-              <dt className="font-semibold text-ink/60">Säsong</dt>
+              <dt className="font-semibold text-ink/70">Säsong</dt>
               <dd className="text-ink/85">{m.sasong}</dd>
-              <dt className="font-semibold text-ink/60">Timmar</dt>
+              <dt className="font-semibold text-ink/70">Timmar</dt>
               <dd className="text-ink/85">{m.timmar}</dd>
-              <dt className="font-semibold text-ink/60">Minsta bud</dt>
+              <dt className="font-semibold text-ink/70">Minsta bud</dt>
               <dd className="text-ink/85">{m.minstaBud ?? "Uppgift saknas"}</dd>
-              <dt className="font-semibold text-ink/60">Via</dt>
+              <dt className="font-semibold text-ink/70">Via</dt>
               <dd className="text-ink/85">{m.aggregatorer.join(", ")}</dd>
             </dl>
             <p className="mt-3 text-sm text-ink/75">{m.fakta}</p>

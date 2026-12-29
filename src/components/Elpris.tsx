@@ -70,7 +70,7 @@ function PriceChart({ day, vat, nowHour, title }: { day: Day; vat: number; nowHo
     <figure className="rounded-3xl border-2 border-ink bg-white p-5 sm:p-7">
       <figcaption className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
         <span className="text-lg font-extrabold text-ink">{title}</span>
-        <span className="text-sm text-ink/60 tabular-nums">
+        <span className="text-sm text-ink/70 tabular-nums">
           Snitt {fmt(day.avg * vat)} öre · lägst {fmt(min * vat)} kl. {pad(minH)} · högst {fmt(Math.max(...vals) * vat)} kl.{" "}
           {pad(maxH)}
         </span>
@@ -106,7 +106,7 @@ function PriceChart({ day, vat, nowHour, title }: { day: Day; vat: number; nowHo
           </button>
         ))}
       </div>
-      <div className="mt-2 flex justify-between text-xs text-ink/50 tabular-nums" aria-hidden="true">
+      <div className="mt-2 flex justify-between text-xs text-ink/70 tabular-nums" aria-hidden="true">
         <span>00</span>
         <span>06</span>
         <span>12</span>
@@ -233,7 +233,7 @@ export default function Elpris({
                   area === a.id ? "bg-forest text-white" : "bg-white text-ink hover:bg-mint"
                 }`}
               >
-                {a.id} <span className={`font-normal ${area === a.id ? "text-white/70" : "text-ink/60"}`}>{a.city}</span>
+                {a.id} <span className={`font-normal ${area === a.id ? "text-white/70" : "text-ink/70"}`}>{a.city}</span>
               </a>
             ) : (
             <button
@@ -246,7 +246,7 @@ export default function Elpris({
                 area === a.id ? "bg-forest text-white" : "bg-white text-ink hover:bg-mint"
               }`}
             >
-              {a.id} <span className={`font-normal ${area === a.id ? "text-white/70" : "text-ink/60"}`}>{a.city}</span>
+              {a.id} <span className={`font-normal ${area === a.id ? "text-white/70" : "text-ink/70"}`}>{a.city}</span>
             </button>
             )
           )}
@@ -257,7 +257,7 @@ export default function Elpris({
         </label>
       </div>
 
-      <p className="text-sm text-ink/60">
+      <p className="text-sm text-ink/70">
         {areaInfo.id} – {areaInfo.name}. Spotpris från elbörsen i öre/kWh{vatOn ? " inklusive moms" : " exklusive moms"}. Elnät,
         energiskatt och elhandlarens påslag tillkommer.
       </p>
@@ -265,7 +265,7 @@ export default function Elpris({
       {error && (
         <p className="rounded-3xl bg-clay p-6 text-ink">Elpriserna gick inte att hämta just nu. Försök igen om en stund.</p>
       )}
-      {!data && !error && <p className="rounded-3xl border-2 border-ink bg-white p-6 text-ink/60">Hämtar elpriserna …</p>}
+      {!data && !error && <p className="rounded-3xl border-2 border-ink bg-white p-6 text-ink/70">Hämtar elpriserna …</p>}
 
       {data && (
         <>
@@ -323,7 +323,7 @@ export default function Elpris({
 
           {outlook && (
             <section className="rounded-3xl bg-mint p-6 sm:p-8">
-              <p className="text-sm font-semibold text-ink/60">
+              <p className="text-sm font-semibold text-ink/70">
                 Vecka {outlook.week} · {Number(outlook.from.slice(8))}–{Number(outlook.to.slice(8))}{" "}
                 {new Date(`${outlook.to}T12:00:00Z`).toLocaleDateString("sv-SE", { month: "long" })}
               </p>
@@ -337,7 +337,7 @@ export default function Elpris({
               </p>
               <p className="mt-2 text-ink/75">{outlook.areas[area].note}</p>
               <p className="mt-3 text-ink/75">{outlook.summary}</p>
-              <p className="mt-4 text-sm text-ink/60">
+              <p className="mt-4 text-sm text-ink/70">
                 Sammanfattat med egna ord från{" "}
                 <a href={outlook.source} className="underline">
                   Tibbers elprisprognos vecka {outlook.week}
@@ -351,7 +351,7 @@ export default function Elpris({
                 <p className="text-sm text-ink/70 max-w-md">
                   Du får {REFERRALS.tibber.bonus}. Smartstyra får samma bonus, och det påverkar inte vad vi skriver.{" "}
                   <a href="/om#finansiering" className="underline">
-                    Läs mer
+                    Så finansieras Smartstyra
                   </a>
                 </p>
               </div>
@@ -374,7 +374,7 @@ export default function Elpris({
                   );
                   return (
                     <li key={p.weekday} className="rounded-3xl border-2 border-ink bg-white p-5">
-                      <p className="text-sm font-semibold text-ink/60">{i === 0 ? "I dag" : i === 1 ? "I morgon" : ""}</p>
+                      <p className="text-sm font-semibold text-ink/70">{i === 0 ? "I dag" : i === 1 ? "I morgon" : ""}</p>
                       <p className="text-lg font-extrabold capitalize text-ink">{WEEKDAYS[p.weekday]}</p>
                       <p className="mt-2 tabular-nums text-ink/80">
                         Snitt <strong className="text-ink">{fmt(p.avg * vat)} öre</strong>
@@ -407,7 +407,7 @@ export default function Elpris({
                       {WEEKDAYS[weekdayOf(f.date)]} {Number(f.date.slice(8))}/{Number(f.date.slice(5, 7))}
                     </p>
                     <p className="mt-1 text-ink/80">Runt {fmt(f.avg * vat)} öre i snitt</p>
-                    <p className="text-sm text-ink/60">
+                    <p className="text-sm text-ink/70">
                       Timpriser troligen {fmt(f.low * vat)}–{fmt(f.high * vat)} öre
                     </p>
                   </li>
@@ -416,7 +416,7 @@ export default function Elpris({
             </section>
           )}
 
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-ink/70">
             Elpriser tillhandahålls av <a href="https://www.elprisetjustnu.se" className="underline">Elpriset just nu.se</a>.
             Uppdateras var 15:e minut.
           </p>

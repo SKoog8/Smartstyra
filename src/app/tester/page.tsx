@@ -22,6 +22,7 @@ export default function TestsPage() {
         betalda omdömen – bara hur de fungerar i vardagen.
       </PageIntro>
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
+        <h2 className="sr-only">Alla tester</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {TESTS.map((t) => (
             <TestCard key={t.slug} test={t} />

@@ -105,7 +105,7 @@ export default function SolBatteriLaddboxJamfor() {
         <div className="table-wrap mt-6 rounded-3xl border-2 border-ink bg-white p-2 sm:p-4">
           <table className="w-full text-left text-[0.95rem]">
             <thead>
-              <tr className="border-b border-sand-dark text-ink/60">
+              <tr className="border-b border-sand-dark text-ink/70">
                 <th className="py-2 px-3 font-semibold">Modell</th>
                 {cat.columns.map(([key, label]) => (
                   <th key={key} className="py-2 px-3 font-semibold">
@@ -121,7 +121,7 @@ export default function SolBatteriLaddboxJamfor() {
                     <a href={it.source} target="_blank" rel="noopener" className="font-bold text-ink underline decoration-leaf/40 underline-offset-[3px]">
                       {it.name}
                     </a>
-                    {it.model && <p className="text-xs text-ink/60">{it.model}</p>}
+                    {it.model && <p className="text-xs text-ink/70">{it.model}</p>}
                     <p className="mt-1 text-sm text-ink/70">{it.bestFor}</p>
                   </td>
                   {cat.columns.map(([key]) => {
@@ -136,7 +136,7 @@ export default function SolBatteriLaddboxJamfor() {
               ))}
               {items.length === 0 && (
                 <tr>
-                  <td colSpan={cat.columns.length + 1} className="py-6 px-3 text-ink/60">
+                  <td colSpan={cat.columns.length + 1} className="py-6 px-3 text-ink/70">
                     Ingen modell uppfyller alla val. Ta bort ett filter.
                   </td>
                 </tr>
@@ -144,7 +144,7 @@ export default function SolBatteriLaddboxJamfor() {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-sm text-ink/60 max-w-3xl">
+        <p className="mt-4 text-sm text-ink/70 max-w-3xl">
           {cat.note} Modellnamnet länkar till tillverkarens produktsida eller datablad.
         </p>
       </section>

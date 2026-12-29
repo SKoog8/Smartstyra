@@ -40,7 +40,7 @@ export function FlexBreadcrumb({ steg, utanJsonLd = false }: { steg: { name: str
   const alla = [{ name: "Flexmarknaden", path: "/flexmarknaden" }, ...steg];
   return (
     <>
-      <p className="max-w-6xl mx-auto w-full px-4 sm:px-6 pt-6 -mb-4 text-sm text-ink/60">
+      <p className="max-w-6xl mx-auto w-full px-4 sm:px-6 pt-6 -mb-4 text-sm text-ink/70">
         {alla.map((s, i) => (
           <span key={s.path}>
             {i > 0 && <span aria-hidden="true"> / </span>}

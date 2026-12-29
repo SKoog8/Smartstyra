@@ -84,7 +84,8 @@ export default function Page() {
       <p>
         Det som drar många kilowatt på en gång är dyrast att köra under en pristopp. Ett spabad kan hålla temperaturen
         med locket på och värma när elen är billig.{" "}
-        <Link href="/guider/spabad-elkostnad">Så sänker du spabadets elkostnad</Link>.
+        <Link href="/guider/spabad-elkostnad">Så sänker du spabadets elkostnad</Link>. Räkna också på{" "}
+        <Link href="/guider/bastu-elkostnad">vad bastun kostar i el</Link>.
       </p>
 
       <h2>7. Använd braskaminen om du har en</h2>
@@ -123,7 +124,8 @@ export default function Page() {
         </li>
         <li>
           <strong>Att jaga standby i första hand.</strong> Det är bra att stänga av, men det är småsummor jämfört
-          med värme, varmvatten och elbil.
+          med värme, varmvatten och elbil. Se{" "}
+          <Link href="/guider/standby-forbrukning">vad standby kostar per år</Link>.
         </li>
         <li>
           <strong>Elelement i stället för värmepump.</strong> Elelement ger en kilowattimme värme per kilowattimme el,

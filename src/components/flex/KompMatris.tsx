@@ -16,7 +16,7 @@ export default function KompMatris({ marken }: { marken: Marke[] }) {
       <table className="w-full text-left text-sm min-w-[48rem]">
         <thead>
           <tr className="border-b-2 border-ink">
-            <th className="sticky left-0 bg-white py-3 px-3 font-semibold text-ink/60 min-w-[11rem]">Modell</th>
+            <th className="sticky left-0 bg-white py-3 px-3 font-semibold text-ink/70 min-w-[11rem]">Modell</th>
             {lev.map((l) => (
               <th key={l.slug} className="py-3 px-2 font-semibold text-ink">
                 <Link href={`/flexmarknaden/aggregatorer/${l.slug}`} className="underline decoration-leaf/40 underline-offset-[3px]">
@@ -32,14 +32,14 @@ export default function KompMatris({ marken }: { marken: Marke[] }) {
               <tr key={x.id} className="border-b border-sand-dark/60 last:border-0 align-top">
                 <th scope="row" className="sticky left-0 bg-white py-2 px-3 font-semibold text-ink">
                   {m.namn} {x.namn}
-                  <span className="block text-xs font-normal text-ink/50">
+                  <span className="block text-xs font-normal text-ink/70">
                     {x.typ === "batteri" ? "Batteri" : x.typ === "system" ? "System" : "Växelriktare"}
                   </span>
                 </th>
                 {lev.map((l) => {
                   if (x.typ === "batteri" && !LEV_KOMP[l.slug]?.listarBatterier)
                     return (
-                      <td key={l.slug} className="py-2 px-2 text-xs text-ink/50">
+                      <td key={l.slug} className="py-2 px-2 text-xs text-ink/70">
                         Via växelriktaren
                       </td>
                     );

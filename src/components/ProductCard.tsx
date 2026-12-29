@@ -6,7 +6,7 @@ function Check({ ok }: { ok: boolean }) {
     <span
       aria-hidden="true"
       className={`mt-[0.2rem] flex h-4 w-4 shrink-0 items-center justify-center rounded-full text-[0.65rem] font-bold ${
-        ok ? "bg-leaf text-white" : "bg-ink/10 text-ink/60"
+        ok ? "bg-leaf text-white" : "bg-ink/10 text-ink/70"
       }`}
     >
       {ok ? "+" : "–"}
@@ -20,7 +20,7 @@ export default function ProductCard({ product, rank }: { product: Product; rank?
     <div className="not-prose bg-white rounded-3xl border-2 border-ink p-6 sm:p-7">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-ink/70">
             {rank !== undefined && <span className="font-semibold text-ink">{rank}. </span>}
             {product.brand}
           </p>
@@ -95,7 +95,7 @@ export function Products({ ids }: { ids: string[] }) {
       {ids.map((id) => (
         <ProductCard key={id} product={findProduct(id)} />
       ))}
-      <p className="text-sm text-ink/60">
+      <p className="text-sm text-ink/70">
         Amazonlänkarna är affiliatelänkar. Köper du via dem kan vi få en liten ersättning, utan att priset påverkas.
       </p>
     </div>

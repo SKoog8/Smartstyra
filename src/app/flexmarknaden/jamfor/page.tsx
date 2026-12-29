@@ -24,7 +24,7 @@ export default function JamforPage() {
       <FlexNav aktiv="/flexmarknaden/jamfor" />
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
         <JamforSida />
-        <p className="mt-6 text-sm text-ink/60 max-w-3xl">
+        <p className="mt-6 text-sm text-ink/70 max-w-3xl">
           Uppgifterna kommer från leverantörernas egna sidor och kontrollerades senast {datum(FLEX_CHECKED)}. Vill du först se
           vilka som fungerar med ditt batteri och elavtal, börja på <Link href="/flexmarknaden" className="underline">flexmarknaden</Link>.
           Den vanligaste jämförelsen har en egen sida: <Link href="/flexmarknaden/checkwatt-vs-flower" className="underline">CheckWatt eller Flower</Link>.

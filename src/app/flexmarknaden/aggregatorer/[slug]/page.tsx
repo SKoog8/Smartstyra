@@ -29,7 +29,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const l = leverantor((await params).slug);
   if (!l) return {};
-  return pageMetadata(l.seoTitel ?? `${l.namn}: avgifter, kompatibilitet och villkor`, l.seoText ?? l.kortText, `/flexmarknaden/aggregatorer/${l.slug}`);
+  return pageMetadata(l.seoTitel ?? `${l.namn}: avgifter och villkor`, l.seoText ?? l.kortText, `/flexmarknaden/aggregatorer/${l.slug}`);
 }
 
 const SLAG: Record<string, string> = {
@@ -89,7 +89,7 @@ export default async function LeverantorPage({ params }: { params: Promise<{ slu
       <FlexNav aktiv="/flexmarknaden/aggregatorer" />
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
         <div className="article max-w-3xl">
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-ink/70">
             Kontrollerad senast {datum(l.verifierad)} på leverantörens egna sidor.{" "}
             <a href={extern.url} target="_blank" rel={extern.annons ? "sponsored noopener" : "noopener"}>
               Till {l.namn}

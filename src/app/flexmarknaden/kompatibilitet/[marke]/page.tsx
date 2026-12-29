@@ -88,7 +88,7 @@ export default async function MarkePage({ params }: { params: Promise<{ marke: s
 
         <h2 className="mt-12 mb-4 text-2xl sm:text-3xl font-extrabold text-ink">Per modell</h2>
         <KompMatris marken={[m]} />
-        <p className="mt-3 text-sm text-ink/60">Kontrollerat senast {datum(KOMP_CHECKED)}. Håll muspekaren över en cell för villkoret.</p>
+        <p className="mt-3 text-sm text-ink/70">Kontrollerat senast {datum(KOMP_CHECKED)}. Håll muspekaren över en cell för villkoret.</p>
 
         <h2 className="mt-12 mb-4 text-2xl sm:text-3xl font-extrabold text-ink">Kontrollera din modell</h2>
         <KompatibilitetsKoll startMarke={m.slug} />

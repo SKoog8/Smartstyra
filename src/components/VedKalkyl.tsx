@@ -91,7 +91,7 @@ export default function VedKalkyl() {
           <label htmlFor="elpris-total" className="mt-5 flex items-baseline justify-between font-semibold text-ink">
             Ditt totala elpris <span className="tabular-nums">{el.toLocaleString("sv-SE", { minimumFractionDigits: 2 })} kr/kWh</span>
           </label>
-          <p className="text-sm text-ink/60">Elpris, elnät, energiskatt och moms per kWh.</p>
+          <p className="text-sm text-ink/70">Elpris, elnät, energiskatt och moms per kWh.</p>
           <input
             id="elpris-total"
             type="range"
@@ -126,7 +126,7 @@ export default function VedKalkyl() {
           </li>
         ))}
       </ul>
-      <p className="mt-4 text-sm text-ink/60">
+      <p className="mt-4 text-sm text-ink/70">
         Uppskattning. Det verkliga utfallet beror på hur torr veden är, hur du eldar, hur mycket ved som ryms i en kubik
         och hur väl värmen sprids i huset. Din egen tid för att bära, hugga och elda ingår inte.
       </p>

@@ -22,7 +22,8 @@ export default function Page() {
         Panelerna är i dag ganska lika varandra. Det som skiljer systemen åt är växelriktaren och batteriet: hur stort
         batteriet kan bli, om huset kan få el vid strömavbrott, hur lång garantin är och vilka styrsystem som kan
         ladda batteriet efter elpriset. Här jämför vi fem tillverkare som är vanliga i svenska villor: Huawei,
-        Sungrow, Ferroamp, SolarEdge och Tesla.
+        Sungrow, Ferroamp, SolarEdge och Tesla. Fler modeller finns sida vid sida i{" "}
+        <Link href="/solceller-batteri-laddbox">jämförelsen av solceller, batterier och laddboxar</Link>.
       </p>
 
       <Callout title="Så har vi jämfört" tone="mint">

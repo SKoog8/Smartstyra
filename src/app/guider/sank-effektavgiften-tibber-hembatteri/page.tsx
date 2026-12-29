@@ -190,8 +190,8 @@ export default function Page() {
         </li>
         <li>
           Ferroamp:{" "}
-          <a href="https://support.ferroamp.com/en/support/solutions/articles/47001257054-what-does-peak-shaving-mean-and-what-should-i-think-about-when-setting-the-different-parameters-">
-            Peak shaving – inställningar
+          <a href="https://ferroamp.com/kundservice/batteriinstallningar/">
+            Batteriinställningar
           </a>{" "}
           och <a href="https://ferroamp.com/kundservice/ferroai/">FerroAI</a>
         </li>

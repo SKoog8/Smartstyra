@@ -54,7 +54,7 @@ function Question({ n, title, hint, children, multi }: { n: number; title: strin
       <legend className="text-lg font-extrabold text-ink">
         <span className="text-leaf">{n}.</span> {title}
       </legend>
-      {hint && <p className="mt-1 text-sm text-ink/60">{hint}</p>}
+      {hint && <p className="mt-1 text-sm text-ink/70">{hint}</p>}
       <div role={multi ? "group" : "radiogroup"} aria-label={title} className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
         {children}
       </div>
@@ -99,7 +99,7 @@ function Slider({
         </label>
         <span className="whitespace-nowrap font-semibold tabular-nums text-ink">{shown}</span>
       </div>
-      {hint && <p className="mt-0.5 text-sm text-ink/60">{hint}</p>}
+      {hint && <p className="mt-0.5 text-sm text-ink/70">{hint}</p>}
       <input id={id} type="range" {...input} onChange={(e) => onChange(Number(e.target.value))} className="mt-3 w-full accent-leaf" />
     </div>
   );
@@ -160,7 +160,7 @@ function StepCard({ s, n }: { s: Step; n: number }) {
         {s.links.map((l) => (
           <li key={l.href}>
             <Link href={l.href} className="inline-flex items-center gap-2 rounded-[2px] bg-sand px-3 py-1.5 text-sm font-semibold text-ink hover:bg-mint">
-              <span className="text-xs font-medium text-ink/60">{l.kind}</span>
+              <span className="text-xs font-medium text-ink/70">{l.kind}</span>
               {l.label} →
             </Link>
           </li>
@@ -247,7 +247,7 @@ export default function HusPlan() {
           <legend className="text-lg font-extrabold text-ink">
             <span className="text-leaf">6.</span> Husets siffror
           </legend>
-          <p className="text-sm text-ink/60">Valfritt, men kronorna i planen blir bara så bra som siffrorna här.</p>
+          <p className="text-sm text-ink/70">Valfritt, men kronorna i planen blir bara så bra som siffrorna här.</p>
           <Slider
             id="kwh"
             label="Elförbrukning per år"

@@ -43,7 +43,7 @@ export default function LokalaPage() {
             Fler villkor finns i <Link href="/flexmarknaden">jämförelsen av leverantörer</Link> och i guiden{" "}
             <Link href="/guider/stodtjanster-hushall">stödtjänster för hushåll</Link>.
           </p>
-          <p className="text-sm text-ink/60">Kontrollerat senast {datum(LOKALA_CHECKED)}.</p>
+          <p className="text-sm text-ink/70">Kontrollerat senast {datum(LOKALA_CHECKED)}.</p>
 
           <Faq
             title="Vanliga frågor"

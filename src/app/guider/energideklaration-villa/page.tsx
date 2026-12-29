@@ -128,7 +128,8 @@ export default function Page() {
         Åtgärdsförslagen är den del av deklarationen som är mest värd att läsa. Enligt reglerna ska de vara relevanta
         för just ditt hus, tekniskt genomförbara och kostnadseffektiva, och de ska ange en uppskattad energibesparing.
         De kan gälla klimatskärmen – tak, väggar, fönster och dörrar – eller installationerna som värme och
-        ventilation.
+        ventilation, till exempel{" "}
+        <Link href="/guider/ftx-ventilation-villa">FTX-ventilation</Link>.
       </p>
       <p>Så gör du något av dem:</p>
       <ul>

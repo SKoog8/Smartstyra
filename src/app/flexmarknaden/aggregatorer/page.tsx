@@ -40,7 +40,7 @@ export default function AggregatorerPage() {
                   >
                     <h3 className="text-xl font-extrabold text-ink group-hover:text-leaf">{l.namn}</h3>
                     <p className="mt-2 text-ink/75">{l.kortText}</p>
-                    <p className="mt-3 text-sm text-ink/60">
+                    <p className="mt-3 text-sm text-ink/70">
                       {l.ersattning.modell === "fast" ? "Fast ersättning" : "Rörlig ersättning"} · Månadsavgift: {val(l.avgifter.manad)}
                     </p>
                   </Link>
@@ -49,7 +49,7 @@ export default function AggregatorerPage() {
             </section>
           );
         })}
-        <p className="text-sm text-ink/60 max-w-3xl">Kontrollerade senast {datum(FLEX_CHECKED)}.</p>
+        <p className="text-sm text-ink/70 max-w-3xl">Kontrollerade senast {datum(FLEX_CHECKED)}.</p>
       </main>
       <Footer />
     </div>

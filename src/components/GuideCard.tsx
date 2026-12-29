@@ -20,7 +20,7 @@ export default function GuideCard({ guide }: { guide: GuideMeta }) {
       <p className="mt-3 text-ink/70 leading-relaxed line-clamp-3">{guide.description}</p>
       <span className="mt-auto pt-5 text-sm font-semibold text-ink">
         Läs guiden <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
-        <span className="ml-3 font-normal text-ink/60">{guide.minutes} min</span>
+        <span className="ml-3 font-normal text-ink/70">{guide.minutes} min</span>
       </span>
     </Link>
   );

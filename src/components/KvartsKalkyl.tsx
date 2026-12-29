@@ -55,7 +55,7 @@ function Slider(props: {
           {props.value.toLocaleString("sv-SE")} {props.unit}
         </span>
       </label>
-      {props.hint && <p className="text-sm text-ink/60">{props.hint}</p>}
+      {props.hint && <p className="text-sm text-ink/70">{props.hint}</p>}
       <input
         id={props.id}
         type="range"
@@ -222,7 +222,7 @@ export default function KvartsKalkyl() {
                   options={(Object.keys(PROFILES) as ProfileId[]).map((k) => [k, PROFILES[k].label])}
                 />
               </div>
-              <p className="mt-1 text-sm text-ink/60">{PROFILES[profile].hint} En uppskattning – ladda upp din förbrukning för ett exakt svar.</p>
+              <p className="mt-1 text-sm text-ink/70">{PROFILES[profile].hint} En uppskattning – ladda upp din förbrukning för ett exakt svar.</p>
             </div>
           </>
         ) : (
@@ -230,7 +230,7 @@ export default function KvartsKalkyl() {
             <label htmlFor="fil" className="font-semibold text-ink">
               Fil med din timförbrukning
             </label>
-            <p className="text-sm text-ink/60">
+            <p className="text-sm text-ink/70">
               Ladda ner förbrukning per timme som CSV eller Excel-sparad CSV från nätbolagets Mina sidor. Filen läses bara i
               din webbläsare och skickas ingenstans. Vi räknar på de senaste 62 dagarna i filen.
             </p>
@@ -301,7 +301,7 @@ export default function KvartsKalkyl() {
             <label htmlFor="pris" className="font-semibold text-ink">
               Elpriset du betalade, öre/kWh (valfritt)
             </label>
-            <p className="text-sm text-ink/60">
+            <p className="text-sm text-ink/70">
               Elhandelns pris inklusive moms, utan elnät och energiskatt. Står på elhandelsfakturan.
             </p>
             <input
@@ -397,7 +397,7 @@ export default function KvartsKalkyl() {
                   <Link href="/elavtal">Jämför elbolagen med kvartspris</Link>.
                 </p>
               )}
-              <p className="text-sm text-ink/60">
+              <p className="text-sm text-ink/70">
                 Påslag, månadsavgift, elnät och energiskatt ingår inte, eftersom de är desamma oavsett om du har
                 månadspris eller kvartspris. Elhandlarens rörliga månadspris viktas ofta efter hur alla kunder använder el,
                 vilket brukar ge ett något högre pris än det enkla månadssnittet vi räknar med – kvartspris blir alltså

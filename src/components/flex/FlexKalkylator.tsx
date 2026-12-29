@@ -105,16 +105,16 @@ export default function FlexKalkylator() {
           <input id="c-prov" inputMode="decimal" value={provision} onChange={(e) => setProvision(e.target.value)} className={falt} />
         </div>
       </div>
-      <p className="mt-2 text-sm text-ink/60">
+      <p className="mt-2 text-sm text-ink/70">
         Förvalda avgifter är CheckWatts: 60 kr i månaden och 20 procent. Ändra dem till leverantören du funderar på.
       </p>
 
       <div className="mt-6 grid gap-5 md:grid-cols-3" aria-live="polite">
         {rader.map((r) => (
           <div key={r.id} className={`rounded-3xl border-2 border-ink p-5 ${r.id === "normalt" ? "bg-forest text-white" : "bg-white text-ink"}`}>
-            <p className={`text-sm font-semibold ${r.id === "normalt" ? "text-volt" : "text-ink/60"}`}>{r.namn}</p>
+            <p className={`text-sm font-semibold ${r.id === "normalt" ? "text-volt" : "text-ink/70"}`}>{r.namn}</p>
             <p className="mt-1 text-3xl font-extrabold">{kr(r.netto)}</p>
-            <p className={`text-sm ${r.id === "normalt" ? "text-white/70" : "text-ink/60"}`}>per månad, cirka {kr(r.netto * 12)} per år</p>
+            <p className={`text-sm ${r.id === "normalt" ? "text-white/70" : "text-ink/70"}`}>per månad, cirka {kr(r.netto * 12)} per år</p>
             <dl className={`mt-4 grid grid-cols-[1fr,auto] gap-x-3 gap-y-1 text-sm ${r.id === "normalt" ? "text-white/85" : "text-ink/80"}`}>
               <dt>Pris ({r.prisText.toLowerCase()})</dt>
               <dd className="text-right">{tal(r.p)} €/MW/h</dd>

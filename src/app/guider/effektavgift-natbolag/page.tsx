@@ -99,7 +99,7 @@ export default function Page() {
             </tr>
             <tr>
               <td>
-                <a href="https://www.nackaenergi.se/kundservice-och-faq/vara-elnatspriser/priser-privatperson">
+                <a href="https://www.nackaenergi.se/kundservice-och-faq/elnatspris/2027-priser-privatperson">
                   Nacka Energi
                 </a>
               </td>
@@ -117,9 +117,9 @@ export default function Page() {
             </tr>
             <tr>
               <td>
-                <a href="https://unicorn.telge.se/elnat/elnatskostnad/elnatspriser/">Telge Nät (Södertälje, Nykvarn)</a>
+                <a href="https://www.telge.se/elnat/priser-abonnemang/elnatspriser/">Telge Nät (Södertälje, Nykvarn)</a>
               </td>
-              <td>Höglastavgift per kW under höglasttid</td>
+              <td>Snittet av månadens fem högsta timmar, på olika dagar</td>
               <td>Helgfria vardagar kl. 07–20, november–mars</td>
               <td>125,10 kr/kW (säkring 16–63 A)</td>
             </tr>
@@ -137,7 +137,8 @@ export default function Page() {
       <Callout title="Kontrollera din egen prislista" tone="butter">
         <p>
           Nätbolagen ändrar sina prismodeller med några månaders varsel, och flera väntar på Energimarknadsinspektionens
-          nya förslag som ska komma i april 2027. Uppgifterna ovan kontrollerades i november 2026. Din egen prislista hos
+          nya förslag som ska komma i april 2027. Uppgifterna ovan kontrollerades i november 2026, och
+          Nacka Energi och Telge Nät på nytt den 29 december 2026. Din egen prislista hos
           nätbolaget är det som gäller.
         </p>
       </Callout>

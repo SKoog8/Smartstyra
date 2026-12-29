@@ -57,7 +57,7 @@ export default function KompatibilitetPage() {
 
         <h2 className="mt-14 mb-4 text-2xl sm:text-3xl font-extrabold text-ink">Alla modeller och leverantörer</h2>
         <KompMatris marken={MARKEN} />
-        <p className="mt-3 text-sm text-ink/60 max-w-3xl">
+        <p className="mt-3 text-sm text-ink/70 max-w-3xl">
           Kontrollerat senast {datum(KOMP_CHECKED)}. Märken med egen sida:{" "}
           {sidor.map((m, i) => (
             <span key={m.slug}>

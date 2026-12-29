@@ -24,7 +24,7 @@ export default function SolBatteriLaddboxPage() {
         billig. Jämför de vanligaste modellerna sida vid sida.
       </PageIntro>
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
-        <p className="mb-8 text-sm text-ink/60">
+        <p className="mb-8 text-sm text-ink/70">
           Uppgifterna kommer från tillverkarnas datablad och produktsidor, kontrollerade senast {checked}. Vi har inte
           testat produkterna själva, och ingen tillverkare har betalat för att vara med.
         </p>

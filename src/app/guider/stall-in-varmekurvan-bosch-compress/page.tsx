@@ -159,8 +159,9 @@ export default function Page() {
         ger för mycket värme. Läs mer om att{" "}
         <Link href="/guider/styr-bergvarmepumpen-efter-elpriset">styra bergvärmepumpen efter elpriset</Link>. Har du en
         annan pump? Se guiderna för <Link href="/guider/stall-in-varmekurvan-nibe">NIBE</Link>,{" "}
-        <Link href="/guider/stall-in-varmekurvan-ivt">IVT</Link> och{" "}
-        <Link href="/guider/stall-in-varmekurvan-thermia">Thermia</Link>.
+        <Link href="/guider/stall-in-varmekurvan-ivt">IVT</Link>,{" "}
+        <Link href="/guider/stall-in-varmekurvan-thermia">Thermia</Link> och{" "}
+        <Link href="/guider/stall-in-varmekurvan-vaillant">Vaillant</Link>.
       </p>
 
       <h2>Källor</h2>

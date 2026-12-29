@@ -53,6 +53,8 @@ export default function Page() {
         En dusch kostar ungefär lika mycket el som två tvättar. Energimyndighetens siffra gäller ett duschmunstycke med
         10 liter per minut. Halverar du duschtiden halverar du också el- och vattenförbrukningen. Energimyndigheten skriver
         också att du kan spara cirka 40 procent av varmvattnet genom att byta till effektiva kranar och duschmunstycken.
+        Värms vattnet av en elberedare kan du läsa när{" "}
+        <Link href="/guider/varmepumpsberedare-lonar-det-sig">en värmepumpsberedare lönar sig</Link>.
       </p>
       <Callout title="Räkneexempel: en familj på fyra" tone="butter">
         <p>
@@ -65,7 +67,8 @@ export default function Page() {
       <h2>Torktumlaren kostar mer än tvätten</h2>
       <p>
         Enligt Energimyndigheten använder torktumlaren två till tre gånger mer energi än tvättmaskinen. Häng tvätten när det
-        går. Välj inte högre tvättemperatur än nödvändigt, och tvätta full maskin.
+        går. Välj inte högre tvättemperatur än nödvändigt, och tvätta full maskin. Ska du köpa ny jämför vi{" "}
+        <Link href="/guider/torktumlare-varmepump-eller-kondens">torktumlare med värmepump eller kondens</Link>.
       </p>
 
       <h2>Kör maskinerna när elen är billig</h2>

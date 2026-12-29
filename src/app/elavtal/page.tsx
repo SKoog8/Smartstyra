@@ -24,7 +24,7 @@ export default function ElavtalPage() {
         göra åt dig.
       </PageIntro>
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
-        <p className="mb-8 text-sm text-ink/60">
+        <p className="mb-8 text-sm text-ink/70">
           Priser och funktioner kontrollerade {checked} på elbolagens egna sidor. {data.note}
         </p>
         <ElavtalJamfor />

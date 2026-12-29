@@ -153,6 +153,7 @@ export default function Page() {
       <p>
         Den sista frågan glöms lätt bort. Ett batteri som är upptaget av elnätets behov kan inte alltid kapa dina egna toppar.
         Läs mer om <Link href="/guider/sank-effektavgiften-tibber-hembatteri">effektavgift och hembatteri</Link>.
+        Avgifter och villkor per bolag finns i <Link href="/flexmarknaden/aggregatorer">listan över leverantörer</Link>.
       </p>
       <p>
         Behövs ny utrustning, till exempel en laddbox, ett batteri eller en styrenhet i elcentralen, ska den fasta

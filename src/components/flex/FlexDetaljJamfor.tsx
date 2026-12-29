@@ -78,7 +78,7 @@ export default function FlexDetaljJamfor({ valda }: { valda: Leverantor[] }) {
       <table className="w-full text-left text-[0.92rem] min-w-[40rem]">
         <thead>
           <tr className="border-b-2 border-ink">
-            <th className="sticky left-0 bg-white py-3 px-3 w-40 font-semibold text-ink/60">Jämför</th>
+            <th className="sticky left-0 bg-white py-3 px-3 w-40 font-semibold text-ink/70">Jämför</th>
             {valda.map((l) => (
               <th key={l.slug} className="py-3 px-3 align-top">
                 <Link href={`/flexmarknaden/aggregatorer/${l.slug}`} className="font-bold text-ink underline decoration-leaf/40 underline-offset-[3px]">

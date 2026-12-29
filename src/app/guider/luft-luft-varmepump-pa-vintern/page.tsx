@@ -107,7 +107,8 @@ export default function Page() {
         Ett igensatt filter gör att pumpen jobbar hårdare för samma värme. Boverket rekommenderar att du rengör filtren ungefär
         var tredje vecka. Panasonic skriver en gång varannan vecka för de modeller vi har läst manualen för. Vissa filter
         sköljs, andra dammsugs – manualen säger vilket. Värmeväxlare och fläktar inuti enheten ska rengöras av en
-        auktoriserad återförsäljare.
+        auktoriserad återförsäljare.{" "}
+        <Link href="/guider/rengora-luftvarmepump">Så rengör du luftvärmepumpen steg för steg</Link>.
       </p>
 
       <h2>Bortrest i vinter? Använd underhållsvärmen</h2>

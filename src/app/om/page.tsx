@@ -27,7 +27,7 @@ export default function AboutPage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/martin.jpg" alt="Martin, elektriker och testare på Smartstyra" width={96} height={96} className="h-24 w-24 rounded-full object-cover" />
           <span className="mt-4 text-lg font-extrabold text-ink">Martin</span>
-          <span className="mt-1 text-sm text-ink/60">Elektriker · testar och faktagranskar</span>
+          <span className="mt-1 text-sm text-ink/70">Elektriker · testar och faktagranskar</span>
         </Link>
       </div>
 

@@ -43,7 +43,7 @@ export default async function ElprisPage() {
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
         <section className="article max-w-3xl mb-12">
           <AreaOverview days={days} hour={hour} />
-          <p className="text-sm text-ink/60">
+          <p className="text-sm text-ink/70">
             Elpris per timme i ditt område:{" "}
             {AREAS.map((a, i) => (
               <span key={a.id}>

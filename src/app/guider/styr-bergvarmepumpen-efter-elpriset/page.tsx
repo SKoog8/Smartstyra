@@ -16,7 +16,8 @@ export default function Page() {
       <p>
         I ett hus med bergvärme går den största delen av elräkningen till värmepumpen. Samtidigt är huset ett stort
         värmelager: väggar, golv och möbler håller värmen i timmar. Det gör bergvärmepumpen perfekt att styra efter
-        elpriset – värm lite extra när elen är billig och vila när den är dyr.
+        elpriset – värm lite extra när elen är billig och vila när den är dyr. Har du inte valt pump än? Läs om{" "}
+        <Link href="/guider/bergvarme-eller-luft-vatten">bergvärme eller luft/vatten</Link>.
       </p>
 
       <h2>Så fungerar det</h2>

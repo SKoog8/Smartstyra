@@ -49,7 +49,7 @@ export default function ElavtalJamfor() {
         <div className="table-wrap mt-6">
           <table className="w-full text-left text-[0.95rem]">
             <thead>
-              <tr className="border-b border-sand-dark text-ink/60">
+              <tr className="border-b border-sand-dark text-ink/70">
                 <th className="py-2 pr-4 font-semibold">Elbolag</th>
                 <th className="py-2 pr-4 font-semibold">Månadsavgift</th>
                 <th className="py-2 pr-4 font-semibold">Fast påslag</th>
@@ -68,11 +68,11 @@ export default function ElavtalJamfor() {
                   </td>
                   <td className="py-3 pr-4 tabular-nums">
                     {p.monthlyFee} kr
-                    {p.monthlyFeeNote && <p className="text-xs text-ink/60">{p.monthlyFeeNote}</p>}
+                    {p.monthlyFeeNote && <p className="text-xs text-ink/70">{p.monthlyFeeNote}</p>}
                   </td>
                   <td className="py-3 pr-4 tabular-nums">
                     {ore(p.markup!)} öre/kWh
-                    {p.markupNote && <p className="text-xs text-ink/60 max-w-[16rem]">{p.markupNote}</p>}
+                    {p.markupNote && <p className="text-xs text-ink/70 max-w-[16rem]">{p.markupNote}</p>}
                   </td>
                   <td className="py-3 pr-4 font-bold tabular-nums text-ink">{kr(year)}</td>
                 </tr>
@@ -80,13 +80,13 @@ export default function ElavtalJamfor() {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-sm text-ink/60">
+        <p className="mt-4 text-sm text-ink/70">
           * Månadsavgift och fast påslag, inklusive moms, utan kampanjer. Rörliga kostnader för inköp (handel, balans,
           elcertifikat) tillkommer hos alla. Tibber anger dem till cirka {ore(PROVIDERS[0].variable ?? 0)} öre/kWh
           inklusive moms. Elpriset, elnätet och energiskatten är desamma oavsett elbolag och ingår inte.
         </p>
         {unpriced.length > 0 && (
-          <p className="mt-2 text-sm text-ink/60">
+          <p className="mt-2 text-sm text-ink/70">
             Har också kvartspris, men visar inte avgift och påslag öppet på sin sida:{" "}
             {unpriced.map((p, i) => (
               <span key={p.id}>
@@ -110,7 +110,7 @@ export default function ElavtalJamfor() {
         <div className="table-wrap mt-6 rounded-3xl border-2 border-ink bg-white p-2 sm:p-4">
           <table className="w-full text-left text-[0.95rem]">
             <thead>
-              <tr className="border-b border-sand-dark text-ink/60">
+              <tr className="border-b border-sand-dark text-ink/70">
                 <th className="py-2 px-3 font-semibold">Elbolag</th>
                 {FEATURES.map(([k, label]) => (
                   <th key={k} className="py-2 px-3 font-semibold">

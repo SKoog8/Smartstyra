@@ -50,7 +50,7 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
       <Header />
       <div className="max-w-3xl mx-auto w-full px-4 sm:px-6 pt-8 sm:pt-14 pb-4">
         {guide && (
-          <nav aria-label="Brödsmulor" className="text-sm text-ink/60 mb-6">
+          <nav aria-label="Brödsmulor" className="text-sm text-ink/70 mb-6">
             <Link href="/" className="hover:text-ink">Start</Link>
             <span className="mx-2">/</span>
             <Link href="/guider" className="hover:text-ink">Guider</Link>
@@ -59,13 +59,13 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
         <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.05] text-ink">{title}</h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-relaxed">{subtitle}</p>
         {guide && (
-          <p className="mt-6 text-sm text-ink/60">
+          <p className="mt-6 text-sm text-ink/70">
             Senast uppdaterad <time dateTime={guide.updated}>{formatDate(guide.updated)}</time> · {guide.minutes} min
             läsning
           </p>
         )}
         {guide?.reviewed && (
-          <p className="mt-3 flex flex-wrap items-center gap-x-1 text-sm text-ink/60">
+          <p className="mt-3 flex flex-wrap items-center gap-x-1 text-sm text-ink/70">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/martin-liten.jpg" alt="" width={24} height={24} className="mr-1.5 h-6 w-6 rounded-full" />
             Faktagranskad av{" "}
@@ -76,7 +76,7 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
           </p>
         )}
         {guide && topicsForGuide(guide.slug).length > 0 && (
-          <p className="mt-3 text-sm text-ink/60">
+          <p className="mt-3 text-sm text-ink/70">
             Ämne:{" "}
             {topicsForGuide(guide.slug).map((t, i) => (
               <span key={t.slug}>

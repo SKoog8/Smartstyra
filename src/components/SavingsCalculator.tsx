@@ -35,7 +35,7 @@ function Slider({ id, label, hint, value, min, max, step, unit, digits = 0, onCh
           {num(value, digits)} {typeof unit === "string" ? unit : unit(value)}
         </span>
       </div>
-      {hint && <p className="text-sm text-ink/60 mt-0.5">{hint}</p>}
+      {hint && <p className="text-sm text-ink/70 mt-0.5">{hint}</p>}
       <input
         id={id}
         type="range"

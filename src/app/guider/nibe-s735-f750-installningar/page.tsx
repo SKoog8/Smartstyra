@@ -128,7 +128,8 @@ export default function Page() {
       <p>
         Driftläget ska normalt stå på <strong>Auto</strong>. I läget <strong>Endast tillsats</strong> är kompressorn
         bortvald och NIBE skriver att du då får en högre driftkostnad. Lyser statuslampan på S735 gult är reservläget
-        aktiverat, och rött betyder larm. I hjälpdrift kan det vara eltillsatsen som gör all värme. Läs mer i{" "}
+        aktiverat, och rött betyder{" "}
+        <Link href="/guider/nibe-larm-och-felkoder">larm</Link>. I hjälpdrift kan det vara eltillsatsen som gör all värme. Läs mer i{" "}
         <Link href="/guider/elpatron-gar-hela-tiden">varför elpatronen går hela tiden</Link>.
       </p>
 

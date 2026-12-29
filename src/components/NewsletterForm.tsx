@@ -55,7 +55,7 @@ export default function NewsletterForm() {
         </button>
       </div>
       {status.state === "error" && <p className="mt-2 text-sm text-red-800">{status.message}</p>}
-      <p className="mt-3 text-sm text-ink/60">
+      <p className="mt-3 text-sm text-ink/70">
         Ungefär ett mejl i månaden. Avsluta när du vill. Se{" "}
         <a href="/integritet" className="underline">integritetspolicyn</a>.
       </p>

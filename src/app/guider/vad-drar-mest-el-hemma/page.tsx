@@ -38,7 +38,7 @@ export default function Page() {
           </thead>
           <tbody>
             <tr><td>Dusch, 5 minuter (10 liter/minut)</td><td>1,25–1,50 kWh per dusch</td></tr>
-            <tr><td>Torktumlare</td><td>1,5–3 kWh per torkprogram</td></tr>
+            <tr><td><Link href="/guider/torktumlare-varmepump-eller-kondens">Torktumlare</Link></td><td>1,5–3 kWh per torkprogram</td></tr>
             <tr><td>Tvättmaskin, Eco-program</td><td>0,5–1 kWh per tvätt</td></tr>
             <tr><td>Diskmaskin, Eco-program</td><td>0,5–1 kWh per disk</td></tr>
             <tr><td>Ny frys</td><td>cirka 250 kWh per år</td></tr>

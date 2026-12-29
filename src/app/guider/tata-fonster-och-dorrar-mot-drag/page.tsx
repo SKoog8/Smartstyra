@@ -58,7 +58,8 @@ export default function Page() {
         <p>
           Energimyndigheten påpekar att du ska se till att ventilationen fungerar även efter att du tätat om huset har
           självdragsventilation. Täta inte igen ventilationsdon eller spaltventiler i fönstren – de är där för att släppa in
-          frisk luft. Fukt och dålig luft blir dyrare än draget.
+          frisk luft. Fukt och dålig luft blir dyrare än draget. Funderar du på att byta ventilation kan du läsa om{" "}
+          <Link href="/guider/ftx-ventilation-villa">FTX-ventilation i villa</Link>.
         </p>
       </Callout>
 

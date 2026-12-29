@@ -140,6 +140,11 @@ export default function Page() {
         fjärrkontrollens signaler.
       </p>
 
+      <p>
+        Inställningarna hjälper bara om luften kommer fram. Se också till att{" "}
+        <Link href="/guider/rengora-luftvarmepump">rengöra luftvärmepumpens filter</Link> regelbundet.
+      </p>
+
       <h2>Källor</h2>
       <ul>
         <li>

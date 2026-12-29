@@ -108,7 +108,7 @@ export default function KompatibilitetsKoll({ startMarke = "" }: { startMarke?: 
         <div className="table-wrap mt-6 rounded-3xl border-2 border-ink bg-white p-2 sm:p-4" aria-live="polite">
           <table className="w-full text-left text-[0.95rem]">
             <thead>
-              <tr className="border-b border-sand-dark text-ink/60">
+              <tr className="border-b border-sand-dark text-ink/70">
                 <th className="py-2 px-3 font-semibold">Leverantör</th>
                 <th className="py-2 px-3 font-semibold">Status</th>
                 <th className="py-2 px-3 font-semibold">Villkor och kommentar</th>
@@ -127,7 +127,7 @@ export default function KompatibilitetsKoll({ startMarke = "" }: { startMarke?: 
                   </td>
                   <td className="py-3 px-3 text-ink/80 text-sm">
                     {k?.text}{" "}
-                    <a href={LEV_KOMP[l.slug]?.kalla} target="_blank" rel="noopener" className="underline underline-offset-[3px] text-ink/60">
+                    <a href={LEV_KOMP[l.slug]?.kalla} target="_blank" rel="noopener" className="underline underline-offset-[3px] text-ink/70">
                       Källa
                     </a>
                   </td>

@@ -51,7 +51,9 @@ export default function Page() {
         <li>
           <strong>Pumpen står i reservläge eller har larm.</strong> Vid driftstörning kan pumpen gå i reservläge, där
           tillsatsen gör jobbet. På NIBE lyser statuslampan gult i reservläget. Kontrollera displayen efter larm och kontakta
-          installatören.
+          installatören. Vad koden betyder står i guiderna om{" "}
+          <Link href="/guider/nibe-larm-och-felkoder">NIBE:s larm och felkoder</Link> och{" "}
+          <Link href="/guider/thermia-ivt-larm-och-felkoder">larm på Thermia och IVT</Link>.
         </li>
         <li>
           <strong>Du har höjt temperaturen snabbt.</strong> Höjer du flera grader på en gång, eller efter en lång

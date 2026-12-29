@@ -150,7 +150,10 @@ export default function Page() {
           borde. Se över <Link href="/guider/stall-in-varmekurvan-nibe">värmekurvan</Link>.
         </li>
         <li>
-          <strong>Varmvatten, elbil, spabad och bastu</strong> kan tillsammans dra flera tusen kilowattimmar per år.
+          <strong>
+            Varmvatten, elbil, spabad och <Link href="/guider/bastu-elkostnad">bastu</Link>
+          </strong>{" "}
+          kan tillsammans dra flera tusen kilowattimmar per år.
         </li>
       </ul>
       <p>

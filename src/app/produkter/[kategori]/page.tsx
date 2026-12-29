@@ -40,6 +40,7 @@ export default async function CategoryPage({ params }: Props) {
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
         <div className="grid gap-10 lg:grid-cols-[1fr_20rem] items-start">
           <div className="space-y-4">
+            <h2 className="sr-only">Produkterna i jämförelsen</h2>
             {products.map((p, i) => (
               <ProductCard key={p.id} product={p} rank={i + 1} />
             ))}
@@ -82,7 +83,7 @@ export default async function CategoryPage({ params }: Props) {
         <div className="max-w-3xl">
           <Faq title="Vanliga frågor" items={c.faq} />
         </div>
-        <p className="mt-8 text-sm text-ink/60 max-w-2xl">
+        <p className="mt-8 text-sm text-ink/70 max-w-2xl">
           Amazonlänkarna är affiliatelänkar. Köper du via dem kan vi få en liten ersättning, utan att det påverkar priset eller
           vilka produkter vi rekommenderar. <Link href="/produkter" className="underline">Alla produktkategorier</Link>.
         </p>

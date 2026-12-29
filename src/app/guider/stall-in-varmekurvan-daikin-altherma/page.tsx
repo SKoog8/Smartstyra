@@ -185,8 +185,10 @@ export default function Page() {
         <Link href="/guider/styr-bergvarmepumpen-efter-elpriset">styra värmepumpen efter elpriset</Link>. Har du en
         annan pump? Se guiderna för <Link href="/guider/stall-in-varmekurvan-nibe">NIBE</Link>,{" "}
         <Link href="/guider/stall-in-varmekurvan-thermia">Thermia</Link>,{" "}
-        <Link href="/guider/stall-in-varmekurvan-ivt">IVT</Link> och{" "}
-        <Link href="/guider/stall-in-varmekurvan-ctc">CTC</Link>. För Daikins luft-luft-värmepumpar finns guiden om{" "}
+        <Link href="/guider/stall-in-varmekurvan-ivt">IVT</Link>,{" "}
+        <Link href="/guider/stall-in-varmekurvan-ctc">CTC</Link>,{" "}
+        <Link href="/guider/stall-in-varmekurvan-vaillant">Vaillant</Link> och{" "}
+        <Link href="/guider/stall-in-varmekurvan-mitsubishi-ecodan">Mitsubishi Ecodan</Link>. För Daikins luft-luft-värmepumpar finns guiden om{" "}
         <Link href="/guider/installningar-luftvarmepump-mitsubishi-panasonic-daikin">inställningar på
         luftvärmepumpen</Link>.
       </p>

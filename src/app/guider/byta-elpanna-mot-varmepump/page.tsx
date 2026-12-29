@@ -38,6 +38,10 @@ export default function Page() {
       </p>
 
       <h2>Vilken värmepump passar huset?</h2>
+      <p>
+        Står valet mellan två typer jämför vi dem i guiden{" "}
+        <Link href="/guider/bergvarme-eller-luft-vatten">bergvärme eller luft/vatten</Link>.
+      </p>
       <div className="table-wrap">
         <table>
           <thead>

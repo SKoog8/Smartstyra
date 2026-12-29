@@ -23,7 +23,8 @@ export default function Page() {
       <h2>Hur mycket handlar det om?</h2>
       <p>
         En familj kan lägga runt 3 000–5 000 kWh om året på varmvatten. Elementet i en 300-litersberedare är ofta på 3
-        kW, och efter morgonduschen kan det gå i flera timmar.
+        kW, och efter morgonduschen kan det gå i flera timmar. Är beredaren gammal kan du också räkna på om en{" "}
+        <Link href="/guider/varmepumpsberedare-lonar-det-sig">värmepumpsberedare lönar sig</Link>.
       </p>
       <Callout title="Räkneexempel" tone="butter">
         <p>
