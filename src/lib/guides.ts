@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-vaillant",
+    art: "kurva",
+    related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-bosch-compress"],
+    title: "Ställ in värmekurvan på Vaillant aroTHERM – så hittar du rätt siffra",
+    seoTitle: "Ställ in värmekurvan på Vaillant aroTHERM",
+    description:
+      "Vad siffran på Vaillants värmekurva betyder, riktvärden för golvvärme och element och så justerar du sensoCOMFORT steg för steg för lägre elräkning.",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    minutes: 7,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "stall-in-varmekurvan-bosch-compress",
     art: "kurva",
     related: ["styr-bergvarmepumpen-efter-elpriset", "elpatron-gar-hela-tiden", "stall-in-varmekurvan-ivt"],

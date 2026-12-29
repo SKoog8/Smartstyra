@@ -50,7 +50,8 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Larm och felkoder på NIBE-värmepumpen: vanligaste larmen och vad du gör (sökord: "NIBE larm", "NIBE felkod") – källa: NIBE:s larmkodslista nibe.eu/sv-se/support/larmkoder (laddas med JavaScript, läs i webbläsare) och installatörshandböckerna – nibe-larm-och-felkoder
 - [x] Larm och felkoder på Thermia och IVT (sökord: "Thermia larm", "IVT larmkod") – bara från tillverkarnas manualer – thermia-ivt-larm-och-felkoder
 - [x] Ställ in värmekurvan på Bosch Compress (sökord: "Bosch värmekurva") – Bosch användarhandledning – stall-in-varmekurvan-bosch-compress
-- [ ] Ställ in värmekurvan på Vaillant aroTHERM, Samsung EHS, LG Therma V och Toshiba Estia – en guide per märke, bara där en manual går att hitta
+- [x] Ställ in värmekurvan på Vaillant aroTHERM – stall-in-varmekurvan-vaillant
+- [ ] Ställ in värmekurvan på Samsung EHS, LG Therma V och Toshiba Estia – en guide per märke, bara där en manual går att hitta (Vaillant är klar)
 - [ ] Easee och Zaptec: vad lamporna betyder, ändra laddström och starta om laddboxen (sökord: "Easee lampa blinkar", "Zaptec lampa") – tillverkarnas supportsidor
 - [ ] FTX-aggregatet larmar för filter: Flexit, Systemair och Swegon (sökord: "Flexit filterlarm") – byt filter, nollställ larm, ventilationslägen
 - [ ] Golvvärmetermostater: Ebeco, Danfoss och Heatit – lägen, nattsänkning och felkoder (sökord: "Ebeco felkod")
