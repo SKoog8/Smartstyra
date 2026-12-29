@@ -1,14 +1,14 @@
 {
-  "week": 52,
-  "from": "2026-12-21",
-  "to": "2026-12-27",
+  "week": 53,
+  "from": "2026-12-28",
+  "to": "2027-01-03",
   "source": "https://tibber.com/se/elprisprognos",
-  "checkedAt": "2026-12-22",
-  "summary": "Dyrast i början av veckan i hela landet, sedan nedåt. Mer vind och låg förbrukning under julen drar ner priset, och i söder väntas den stora nedgången komma från torsdagen. Kan du skjuta upp något som drar mycket el är juldagarna bäst.",
+  "checkedAt": "2026-12-29",
+  "summary": "Veckan inleds med låga priser tack vare blåst på kontinenten och låg förbrukning mellan helgerna. Sedan stiger priset när det blir kallare och vinden avtar, och helgen 2–3 januari väntas bli dyrast. Kör gärna det som drar mycket el tidigt i veckan.",
   "areas": {
-    "SE1": { "avg": 75, "note": "Kyla och bara måttligt med vind gör måndag och tisdag dyrast. Sedan väntas mildare väder och mer vindkraft, och lägst blir priset under julhelgen." },
-    "SE2": { "avg": 75, "note": "Samma mönster som i SE1: dyrast måndag och tisdag, lägst under julhelgen." },
-    "SE3": { "avg": 115, "note": "En reaktor i Ringhals står stilla för underhåll till strax efter jul, och gaspriserna i Europa håller uppe priset. Blåsigare väder på kontinenten och låg julförbrukning ger billigare el från torsdagen, med lägsta priset runt den 26 december." },
-    "SE4": { "avg": 135, "note": "Begränsad överföring från SE3 gör elen dyrare här, mest i början av veckan. Skillnaden mot SE3 krymper när importen blir billigare och förbrukningen sjunker inför jul." }
+    "SE1": { "avg": 55, "note": "Det blåser mindre än vanligt i norr, men låg förbrukning under ledigheten håller emot. Lägst pris väntas i början av veckan och runt nyår, högst mitt i veckan och till helgen." },
+    "SE2": { "avg": 55, "note": "Samma mönster som i SE1. Skillnaden mot södra Sverige är ovanligt liten den här veckan." },
+    "SE3": { "avg": 60, "note": "Måndag och tisdag är billigast, med billig importerad el från ett blåsigt Europa. En stor reaktor står stilla för underhåll och väntas åter sent på onsdagen. Priset stiger ändå från onsdag, med en liten dipp kring nyår." },
+    "SE4": { "avg": 65, "note": "Priset följer SE3 men ligger något högre. Tidigt på måndagen var det till och med negativt en kort stund. Höga gaspriser på kontinenten gör att det sällan faller särskilt långt." }
   }
 }
