@@ -78,6 +78,12 @@ export default function Page() {
         värmekurvor finns i <Link href="/guider/stall-in-varmekurvan-nibe">guiden till NIBE:s värmekurva</Link>.
       </p>
 
+      <p>
+        Hur mycket ger en grad lägre? Energimyndighetens tumregel är fem procent av energin till uppvärmningen. Drar pumpen
+        7 000 kWh om året till värme blir det runt 350 kWh. Prova med din egen siffra i{" "}
+        <Link href="/kalkylator#franluftsvarmepump">besparingskalkylatorn</Link>.
+      </p>
+
       <h2>2. Öppna termostaterna</h2>
       <p>
         NIBE skriver i S735-handboken att stängda eller delvis stängda termostatventiler bromsar flödet, så att pumpen
@@ -161,6 +167,12 @@ export default function Page() {
             Installatörshandbok NIBE F750 (IHB SV 2218-3)
           </a>{" "}
           – menyöversikt och felsökning
+        </li>
+        <li>
+          Energimyndigheten:{" "}
+          <a href="https://www.energimyndigheten.se/effektiv-energianvandning/hushall/spara-energi-enkla-tips/">
+            Spara energi – enkla tips
+          </a>
         </li>
       </ul>
 

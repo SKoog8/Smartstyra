@@ -52,6 +52,44 @@ export default function Page() {
         </p>
       </Callout>
 
+      <h2>Så många kWh sparar du på att dra ner golvvärmen</h2>
+      <p>
+        Vi fortsätter med samma antaganden: 500 W som värmer 8 timmar per dygn. Står golvet på hela året blir det 1 460 kWh.
+      </p>
+      <div className="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Åtgärd</th>
+              <th>Mindre el per år</th>
+              <th>Med 2,50 kr/kWh</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Helt avstängd i tre månader på sommaren</td>
+              <td>365 kWh</td>
+              <td>Cirka 910 kr</td>
+            </tr>
+            <tr>
+              <td>Schema: 2 timmar mindre värme per dygn övriga nio månader</td>
+              <td>274 kWh</td>
+              <td>Cirka 680 kr</td>
+            </tr>
+            <tr>
+              <td>Båda</td>
+              <td>639 kWh</td>
+              <td>Cirka 1 600 kr</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Ett golv på 1 000 W ger dubbelt så mycket. Värms resten av huset med direktverkande el blir vinsten mindre på
+        vintern, eftersom elementen då får ersätta en del av värmen. Räkna på ditt eget golv i{" "}
+        <Link href="/kalkylator#golvvarme">besparingskalkylatorn</Link>.
+      </p>
+
       <h2>Vilken temperatur ska golvet ha?</h2>
       <p>
         Det finns ingen enda rätt temperatur – det beror på golvmaterial, hur stort badrummet är och vad du tycker känns

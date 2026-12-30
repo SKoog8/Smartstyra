@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "spara-el-varmvattenberedare",
+    art: "beredare",
+    related: ["styr-varmvattenberedaren-med-shelly", "vad-kostar-en-dusch-och-en-tvatt", "varmepumpsberedare-lonar-det-sig"],
+    title: "Spara el på varmvattenberedaren – lönar det sig att stänga av den?",
+    seoTitle: "Spara el varmvattenberedare: stänga av på natten?",
+    description:
+      "Hur mycket el sparar man på att stänga av varmvattenberedaren på natten? Nästan ingen. Se hur många kWh per år varje åtgärd ger, med uträkningar.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 5,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
     slug: "stall-in-varmekurvan-samsung-ehs",
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-vaillant"],
@@ -604,7 +618,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Frånluftsvärmepumpen NIBE S735 och F750: värmekurva, förskjutning, fläkt, filter, varmvatten och driftläge – med menynumren ur NIBE:s handböcker.",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-30",
     minutes: 6,
     tone: "sky",
     theme: "Använd mindre",
@@ -710,12 +724,12 @@ export const GUIDES: GuideMeta[] = [
     slug: "golvvarme-badrum-kostnad",
     art: "golvvarme",
     related: ["uppkopplade-golvtermostater", "flytta-elforbrukningen-till-billiga-timmar", "nattsankning-lonar-det-sig"],
-    title: "Golvvärme i badrummet: vad kostar den och vilken temperatur?",
-    seoTitle: "Golvvärme i badrummet: kostnad och temperatur",
+    title: "Golvvärme i badrummet: vad kostar den och hur drar du ner förbrukningen?",
+    seoTitle: "Golvvärme i badrum: dra ner förbrukningen",
     description:
-      "Så räknar du ut vad elgolvvärmen i badrummet kostar, vilken temperatur som är rimlig och hur du sänker kostnaden med schema och smart termostat.",
+      "Så räknar du ut vad elgolvvärmen i badrummet drar, och så många kWh per år sparar du på schema, lägre temperatur och att stänga av den på sommaren.",
     published: "2026-12-06",
-    updated: "2026-12-06",
+    updated: "2026-12-30",
     minutes: 5,
     tone: "clay",
     theme: "Styr automatiskt",
@@ -1003,7 +1017,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Mätningar hos RISE visar runt 2 200–2 500 kWh om året för ett välisolerat spabad. Så räknar du ut din kostnad och sänker den med lock, temperatur och tid.",
     published: "2026-11-21",
-    updated: "2026-11-21",
+    updated: "2026-12-30",
     minutes: 6,
     tone: "sky",
     theme: "Använd mindre",
@@ -1068,7 +1082,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Så styr du varmvattenberedaren med ett Shelly-relä och en kontaktor – med schema, med ett elprisskript direkt i reläet eller via Home Assistant.",
     published: "2026-11-18",
-    updated: "2026-11-18",
+    updated: "2026-12-30",
     minutes: 7,
     tone: "sky",
     theme: "Styr automatiskt",

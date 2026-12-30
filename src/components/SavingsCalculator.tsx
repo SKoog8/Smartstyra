@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Slider from "./Slider";
 
 // Energimyndighetens tumregel: en grad lägre inomhustemperatur ger ungefär fem procent lägre uppvärmningskostnad.
 const PER_DEGREE = 0.05;
@@ -8,47 +9,6 @@ const HOURS_PER_YEAR = 8760;
 
 // Avrundat till tiotal kronor – mer exakt än så blir inte en uppskattning.
 const kr = (n: number) => `${(Math.round(n / 10) * 10).toLocaleString("sv-SE")} kr`;
-const num = (n: number, digits = 0) =>
-  n.toLocaleString("sv-SE", { minimumFractionDigits: digits, maximumFractionDigits: digits });
-
-interface SliderProps {
-  id: string;
-  label: string;
-  hint?: string;
-  value: number;
-  min: number;
-  max: number;
-  step: number;
-  unit: string | ((v: number) => string);
-  digits?: number;
-  onChange: (v: number) => void;
-}
-
-function Slider({ id, label, hint, value, min, max, step, unit, digits = 0, onChange }: SliderProps) {
-  return (
-    <div>
-      <div className="flex items-baseline justify-between gap-4">
-        <label htmlFor={id} className="font-semibold text-ink">
-          {label}
-        </label>
-        <span className="tabular-nums font-semibold text-ink whitespace-nowrap">
-          {num(value, digits)} {typeof unit === "string" ? unit : unit(value)}
-        </span>
-      </div>
-      {hint && <p className="text-sm text-ink/70 mt-0.5">{hint}</p>}
-      <input
-        id={id}
-        type="range"
-        min={min}
-        max={max}
-        step={step}
-        value={value}
-        onChange={(e) => onChange(Number(e.target.value))}
-        className="mt-3 w-full accent-leaf"
-      />
-    </div>
-  );
-}
 
 export default function SavingsCalculator() {
   const [usage, setUsage] = useState(20000);
@@ -77,10 +37,11 @@ export default function SavingsCalculator() {
   const max = Math.max(...rows.map((r) => r.value), 1);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[1fr_24rem] items-start">
+    <div>
+      <div className="grid gap-6 lg:grid-cols-[1fr_24rem] items-start">
       <div className="bg-white rounded-3xl border-2 border-ink p-6 sm:p-8 space-y-10">
         <section className="space-y-6">
-          <h2 className="text-xl font-extrabold text-ink">Ditt hus</h2>
+          <h3 className="text-xl font-extrabold text-ink">Ditt hus</h3>
           <Slider
             id="usage"
             label="Elförbrukning per år"
@@ -118,7 +79,7 @@ export default function SavingsCalculator() {
         </section>
 
         <section className="space-y-6">
-          <h2 className="text-xl font-extrabold text-ink">Det du gör</h2>
+          <h3 className="text-xl font-extrabold text-ink">Det du gör</h3>
           <Slider
             id="degrees"
             label="Sänk inomhustemperaturen"
@@ -193,8 +154,9 @@ export default function SavingsCalculator() {
         </p>
       </div>
 
-      {/* På mobil hamnar resultatet under reglagen, så summan visas också i en list längst ner. */}
-      <div className="lg:hidden fixed inset-x-3 bottom-3 z-10 flex items-center justify-between rounded-[2px] bg-forest px-5 py-3 text-white shadow-lg">
+    </div>
+      {/* På mobil hamnar resultatet under reglagen, så summan följer med längst ner så länge kalkylatorn syns. */}
+      <div className="lg:hidden sticky mt-4 bottom-3 z-10 flex items-center justify-between rounded-[2px] bg-forest px-5 py-3 text-white shadow-lg">
         <span className="text-sm text-white/75">Besparing per år</span>
         <span className="text-xl font-extrabold text-volt tabular-nums">{kr(total)}</span>
       </div>

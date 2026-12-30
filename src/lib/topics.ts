@@ -73,6 +73,7 @@ export const TOPICS: Topic[] = [
       "uppkopplade-golvtermostater",
       "styr-varmvattenberedaren-med-kontaktor",
       "styr-varmvattenberedaren-med-shelly",
+      "spara-el-varmvattenberedare",
       "varmepumpsberedare-lonar-det-sig",
       "controlmyspa-spabad",
       "spabad-elkostnad",

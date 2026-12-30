@@ -13,7 +13,7 @@ import { FLEX_CHECKED, KOMP_CHECKED, LEVERANTORER, LOKALA_CHECKED, MARKEN, SVK }
 const PAGE_UPDATED = {
   hem: "2026-11-17",
   dittHus: "2026-11-17",
-  kalkylator: "2026-11-17",
+  kalkylator: "2026-12-30",
   kvartsKalkyl: "2026-12-01",
   om: "2026-12-02",
   omMartin: "2026-11-17",

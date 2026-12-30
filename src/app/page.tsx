@@ -191,13 +191,13 @@ export default function Home() {
                   En grad lägre är ungefär fem procent av värmekostnaden.
                 </h2>
                 <p className="mt-5 text-lg text-white/70 max-w-lg leading-relaxed">
-                  Vad blir det i ditt hus? Fyll i förbrukning och elpris och se vad temperatur, timpris och standby är
-                  värda per år.
+                  Vad blir det i ditt hus? Räkna pryl för pryl och se hur många kWh du sparar per år på
+                  varmvattenberedaren, golvvärmen, spabadet och värmepumpen.
                 </p>
               </div>
               <div className="md:justify-self-end">
                 <Link href="/kalkylator" className="btn-volt text-lg px-8 py-4">
-                  Räkna på ditt hus →
+                  Öppna besparingskalkylatorn →
                 </Link>
               </div>
             </div>

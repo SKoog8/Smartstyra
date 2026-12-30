@@ -62,7 +62,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Smarta termostater för direktverkande el
 - [ ] Vattenburen golvvärme: styr rum för rum
 - [ ] Belysning: LED, närvarostyrning och hur mycket det sparar
-- [ ] Varmvatten: så minskar du förbrukningen utan att duscha kallt
+- [x] Varmvatten: så minskar du förbrukningen utan att duscha kallt – spara-el-varmvattenberedare (testsida för en längre sökning, på Martins begäran)
 - [ ] Elräkningen förklarad: elhandel, elnät, energiskatt och moms
 - [x] Bästa laddboxen: fem tillverkare jämförda (på Martins begäran) – basta-laddboxen-jamforelse
 - [x] Solceller och batteri: fem system jämförda (på Martins begäran) – solceller-och-batteri-jamforelse

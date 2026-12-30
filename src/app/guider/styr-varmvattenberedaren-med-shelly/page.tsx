@@ -124,6 +124,11 @@ export default function Page() {
         billigare timmar</Link> visar vad mer som går att flytta.
       </p>
 
+      <p>
+        Styrningen gör elen billigare, men beredaren drar lika många kWh. Vill du också använda mindre el, se{" "}
+        <Link href="/guider/spara-el-varmvattenberedare">vad som faktiskt sparar el på varmvattenberedaren</Link>.
+      </p>
+
       <h2>Glöm inte legionellan</h2>
       <p>
         Legionellabakterier trivs i ljummet vatten. Därför ska beredaren hålla minst 60 grader. Sänk inte

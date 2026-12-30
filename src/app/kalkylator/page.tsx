@@ -3,21 +3,108 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ToolJsonLd from "@/components/ToolJsonLd";
 import PageIntro from "@/components/PageIntro";
+import DeviceCalculator from "@/components/DeviceCalculator";
 import SavingsCalculator from "@/components/SavingsCalculator";
 import Faq from "@/components/Faq";
+import { DEVICES, defaults } from "@/lib/besparing";
 import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = pageMetadata("Räkna ut hur mycket du kan sänka elräkningen", "Räkna på vad lägre inomhustemperatur, flyttad förbrukning och mindre standby kan spara i just ditt hus.", "/kalkylator");
+const DESCRIPTION =
+  "Räkna ut hur många kWh du sparar per år på att styra varmvattenberedare, golvvärme, spabad, värmepump, elbil och lampor smart. Byt till dina egna siffror.";
+
+export const metadata = pageMetadata("Besparingskalkylator el: så många kWh sparar du", DESCRIPTION, "/kalkylator");
+
+const kwh = (n: number) => (Math.round(n / 10) * 10).toLocaleString("sv-SE");
 
 export default function CalculatorPage() {
   return (
     <div className="flex flex-col min-h-screen">
       <Header />
-      <PageIntro eyebrow="Räkna på det" title="Vad kan du spara?">
-        Dra i reglagen och se vad tre enkla åtgärder kan vara värda i ditt hus. Utgå från din egen elräkning för bäst
-        resultat.
+      <PageIntro eyebrow="Besparingskalkylator" title="Så många kWh sparar du med smart styrning">
+        Kryssa i det du har hemma och se hur mycket mindre el du använder per år. Siffrorna är exempel från början, så
+        byt till dina egna.
       </PageIntro>
       <main className="flex-1 max-w-6xl mx-auto w-full px-4 sm:px-6">
+        <h2 className="mb-6 text-3xl font-extrabold text-ink">Räkna pryl för pryl</h2>
+        <DeviceCalculator />
+
+        <section className="article max-w-3xl mt-16">
+          <h2>Så mycket sparar smart styrning per år</h2>
+          <p>
+            Tabellen visar resultatet med kalkylatorns startvärden. Sparad el är kWh du inte använder alls. Flyttad el
+            använder du fortfarande, men på billigare timmar.
+          </p>
+          <div className="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Det du styr</th>
+                  <th>Sparad el</th>
+                  <th>Flyttad el</th>
+                  <th>Läs mer</th>
+                </tr>
+              </thead>
+              <tbody>
+                {DEVICES.map((d) => {
+                  const r = d.calc(defaults(d));
+                  return (
+                    <tr key={d.id}>
+                      <td>{d.name}</td>
+                      <td>{kwh(r.saved)} kWh</td>
+                      <td>{r.shifted > 0 ? `${kwh(r.shifted)} kWh` : "–"}</td>
+                      <td>
+                        <Link href={d.guide}>{d.guideText}</Link>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <h3>Så har vi räknat</h3>
+          <ul>
+            <li>
+              <strong>Varmvattenberedare:</strong> 9 kWh per dygn och 8 procent mindre med en beredare som lär sig era
+              vanor, enligt NIBE:s testvärden för Compact SC. Ett relä som bara flyttar värmningen sparar pengar men inga
+              kWh.
+            </li>
+            <li>
+              <strong>Golvvärme:</strong> 500 W som värmer 8 timmar per dygn, 2 timmar mindre med schema och helt av i tre
+              månader.
+            </li>
+            <li>
+              <strong>Värmepumpar och element:</strong> Energimyndighetens tumregel, fem procent mindre energi till
+              uppvärmningen per grad. Hur mycket el huset drar till värme är vårt antagande.
+            </li>
+            <li>
+              <strong>Spabad:</strong> 2 500 kWh per år. Runt 85 procent går till att hålla vattnet varmt, räknat på
+              mätningar från RISE. Vi antar att förlusten minskar i takt med skillnaden mot luften, från 38 grader i
+              vattnet och 7 grader ute.
+            </li>
+            <li>
+              <strong>Smarta lampor:</strong> tio LED-lampor på 8 W som är släckta två timmar mer per dygn, minus 0,5 W
+              standby per lampa. Det är det högsta EU tillåter. Därför blir besparingen liten.
+            </li>
+            <li>
+              <strong>Handdukstork, motorvärmare och poolpump:</strong> effekt gånger färre timmar. Effekterna är
+              antaganden.
+            </li>
+            <li>
+              <strong>Flyttad el:</strong> prisskillnaden är dygnets billigaste timmar jämfört med dygnets snittpris, från
+              december 2025 till november 2026. Energiskatt och rörlig nätavgift per kWh räknar vi som oförändrade.
+            </li>
+          </ul>
+          <p>
+            Har du direktverkande el sparar golvvärme, handdukstork och lampor mindre på vintern, eftersom värmen från dem
+            annars hjälper till att värma huset.
+          </p>
+        </section>
+
+        <h2 className="mt-16 mb-3 text-3xl font-extrabold text-ink">Räkna på hela huset</h2>
+        <p className="mb-6 max-w-2xl text-lg text-ink/70">
+          Här utgår du från elräkningen i stället. Lägg inte ihop resultatet med det ovanför, eftersom samma el då räknas
+          två gånger.
+        </p>
         <SavingsCalculator />
         <div className="mt-10 grid gap-4 sm:grid-cols-3 text-ink/80">
           {[
@@ -37,7 +124,7 @@ export default function CalculatorPage() {
             Funderar du på att byta till kvartspris?{" "}
             <Link href="/lonar-sig-kvartspris">Räkna på din egen förbrukning med riktiga elpriser</Link>.
           </p>
-          <h2>Så räknar kalkylatorn</h2>
+          <h2>Så räknar kalkylatorn för hela huset</h2>
           <p>
             Kalkylatorn räknar på tre åtgärder var för sig och lägger sedan ihop dem. Siffrorna är uppskattningar per
             år, avrundade till tiotal kronor. De bygger på dina egna uppgifter, så ju närmare din verkliga elräkning du
@@ -90,6 +177,14 @@ export default function CalculatorPage() {
             title="Vanliga frågor om kalkylatorn"
             items={[
               {
+                q: "Hur många kWh kan man spara med smart styrning?",
+                a: "Det beror på vad du har hemma. Med våra startvärden sparar golvvärmen i badrummet flera hundra kWh om året, medan elbilen inte sparar några kWh alls. Den laddar bara billigare.",
+              },
+              {
+                q: "Varför sparar elbilen noll kWh?",
+                a: "Bilen behöver lika mycket el oavsett när den laddar. Du sparar pengar genom att ladda på billiga timmar, men bara om du har kvarts- eller timpris.",
+              },
+              {
                 q: "Var hittar jag mitt totala elpris per kWh?",
                 a: "Lägg ihop elhandelsfakturan och elnätsfakturan för en månad och dela med antalet kilowattimmar. Då får du med elpris, påslag, elnätsavgift, energiskatt och moms. Gör gärna samma sak för en vintermånad och en sommarmånad och ta ett snitt.",
               },
@@ -109,7 +204,7 @@ export default function CalculatorPage() {
           />
         </section>
       </main>
-      <ToolJsonLd name="Kalkylator: vad kan du spara på elräkningen?" description="Räkna på vad lägre inomhustemperatur, flyttad förbrukning och mindre standby kan spara i just ditt hus." path="/kalkylator" />
+      <ToolJsonLd name="Besparingskalkylator för el" description={DESCRIPTION} path="/kalkylator" />
       <Footer />
     </div>
   );
