@@ -36,6 +36,9 @@ export const TOPICS: Topic[] = [
       "Guiderna här handlar om två saker: att använda mindre värme där den inte behövs, och att flytta värmen till billiga timmar. Huset håller värmen i flera timmar, så en värmepump, elelement eller golvvärme kan ofta vila under de dyraste timmarna utan att du märker det.",
     ],
     guides: [
+      "franluftsvarmepump-drar-mycket-el",
+      "vattenburen-golvvarme-sank-forbrukningen",
+      "sanka-temperaturen-i-spabadet",
       "luft-luft-varmepump-pa-vintern",
       "bergvarme-eller-luft-vatten",
       "byta-elpanna-mot-varmepump",
@@ -108,6 +111,7 @@ export const TOPICS: Topic[] = [
       "Här har vi samlat guider och tester om smarta hem-system och prylarna som kopplas till dem. Martin har styrt sitt hus med Home Assistant i flera år, och testerna beskriver hur det fungerar i vardagen.",
     ],
     guides: [
+      "smarta-lampor-standby",
       "smart-elstyrning-villa",
       "home-assistant-for-elstyrning",
       "aktivera-han-porten",

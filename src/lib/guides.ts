@@ -28,6 +28,62 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "sanka-temperaturen-i-spabadet",
+    art: "spa",
+    related: ["spabad-elkostnad", "controlmyspa-spabad", "flytta-elforbrukningen-till-billiga-timmar"],
+    title: "Sänka temperaturen i spabadet när det inte används: hur mycket sparar du?",
+    seoTitle: "Sänka temperaturen i spabadet: så mycket sparas",
+    description:
+      "Varje grad lägre i spabadet sparar runt 70 kWh om året. Se när det lönar sig att sänka mellan baden, hur långt ner du kan gå och när det är onödigt.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 5,
+    tone: "sky",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "franluftsvarmepump-drar-mycket-el",
+    art: "varmepump",
+    related: ["nibe-s735-f750-installningar", "elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig"],
+    title: "Frånluftsvärmepump drar mycket el: 7 orsaker och vad du kan göra",
+    seoTitle: "Frånluftsvärmepump drar mycket el: 7 orsaker",
+    description:
+      "Drar frånluftsvärmepumpen mycket el är det ofta elpatronen som går. Här är sju vanliga orsaker, hur du kontrollerar dem och vad du kan spara.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 5,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "vattenburen-golvvarme-sank-forbrukningen",
+    art: "golvvarme",
+    related: ["stall-in-varmekurvan-nibe", "nattsankning-lonar-det-sig", "golvvarme-badrum-kostnad"],
+    title: "Vattenburen golvvärme: dra ner förbrukningen rum för rum",
+    seoTitle: "Vattenburen golvvärme: dra ner förbrukningen",
+    description:
+      "Dra ner förbrukningen på vattenburen golvvärme: sänk framledningen först och sedan rum för rum. Med räkneexempel, steg för steg och vanliga misstag.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 5,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
+    slug: "smarta-lampor-standby",
+    art: "lampa",
+    related: ["standby-forbrukning", "plejd-smart-belysning", "zigbee-z-wave-thread-matter"],
+    title: "Smarta lampor: sparar de el eller drar de mer i standby?",
+    seoTitle: "Smarta lampor: sparar de el eller drar de mer?",
+    description:
+      "En smart lampa drar upp till 0,5 watt även när den är släckt. Se vad standbyn kostar, när smarta lampor sparar el och när vanlig LED är bättre.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 5,
+    tone: "sky",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "elstod-december-2026",
     art: "pris",
     related: ["elstod-2027", "hogkostnadsskydd-el", "elomraden-se1-se4"],
@@ -384,7 +440,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Runt 5 procent av hushållets el går till standby. Så räknar du ut vad det kostar, vad EU-reglerna tillåter och hur du hittar och stänger av tjuvarna.",
     published: "2026-12-14",
-    updated: "2026-12-14",
+    updated: "2026-12-30",
     minutes: 6,
     tone: "butter",
     theme: "Använd mindre",
@@ -576,7 +632,7 @@ export const GUIDES: GuideMeta[] = [
     description:
       "Elpatronen ger bara en kWh värme per kWh el. Så ser du om den går för mycket, vanliga orsaker som hög kurva och fel driftläge, och vad du kan ändra själv.",
     published: "2026-12-08",
-    updated: "2026-12-08",
+    updated: "2026-12-30",
     minutes: 5,
     tone: "mint",
     theme: "Använd mindre",

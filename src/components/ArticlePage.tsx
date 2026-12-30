@@ -56,7 +56,7 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
             <Link href="/guider" className="hover:text-ink">Guider</Link>
           </nav>
         )}
-        <h1 className="text-4xl sm:text-5xl font-extrabold leading-[1.05] text-ink">{title}</h1>
+        <h1 className="break-words text-4xl sm:text-5xl font-extrabold leading-[1.05] text-ink">{title}</h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-relaxed">{subtitle}</p>
         {guide && (
           <p className="mt-6 text-sm text-ink/70">

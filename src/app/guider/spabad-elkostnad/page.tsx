@@ -112,7 +112,9 @@ export default function Page() {
           <strong>Sänk temperaturen när ni inte badar.</strong> Ska badet stå oanvänt en vecka eller mer, sänk några
           grader. Töm det inte på vintern – frysrisken är stor, och uppvärmningen efteråt kostar flera dygns standby. Varje
           grad lägre året runt sparar ungefär 70 kWh för ett bad som drar 2 500 kWh, enligt vår uträkning i{" "}
-          <Link href="/kalkylator#spabad">besparingskalkylatorn</Link>.
+          <Link href="/kalkylator#spabad">besparingskalkylatorn</Link>. När det lönar sig att{" "}
+          <Link href="/guider/sanka-temperaturen-i-spabadet">sänka temperaturen i spabadet mellan baden</Link> har vi räknat
+          på i en egen guide.
         </li>
         <li>
           <strong>Se över filtercyklerna.</strong> Pumpen behöver inte gå längre än vad vattenkvaliteten kräver. Följ

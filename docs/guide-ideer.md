@@ -60,8 +60,10 @@ Google – där har en tydlig guide störst chans att ranka.
 - [ ] Varmvattentemperatur och legionella på NIBE, Thermia och IVT (sökord: "NIBE varmvatten temperatur")
 - [ ] Inställningar luft-luft per märke: en guide var för Mitsubishi, Panasonic, Daikin, Toshiba, LG, Samsung och Fujitsu (komplettera installningar-luftvarmepump-mitsubishi-panasonic-daikin, inte dubblera)
 - [ ] Smarta termostater för direktverkande el
-- [ ] Vattenburen golvvärme: styr rum för rum
-- [ ] Belysning: LED, närvarostyrning och hur mycket det sparar
+- [x] Vattenburen golvvärme: styr rum för rum – vattenburen-golvvarme-sank-forbrukningen
+- [x] Belysning: LED, närvarostyrning och hur mycket det sparar – smarta-lampor-standby
+- [x] Sänka temperaturen i spabadet mellan baden – sanka-temperaturen-i-spabadet
+- [x] Frånluftsvärmepumpen drar mycket el: orsaker – franluftsvarmepump-drar-mycket-el
 - [x] Varmvatten: så minskar du förbrukningen utan att duscha kallt – spara-el-varmvattenberedare (testsida för en längre sökning, på Martins begäran)
 - [ ] Elräkningen förklarad: elhandel, elnät, energiskatt och moms
 - [x] Bästa laddboxen: fem tillverkare jämförda (på Martins begäran) – basta-laddboxen-jamforelse

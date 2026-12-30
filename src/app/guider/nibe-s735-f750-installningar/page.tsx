@@ -50,6 +50,11 @@ export default function Page() {
         </table>
       </div>
 
+      <p>
+        Vet du inte var felet sitter? Börja med{" "}
+        <Link href="/guider/franluftsvarmepump-drar-mycket-el">sju orsaker till att frånluftsvärmepumpen drar mycket el</Link>.
+      </p>
+
       <h2>1. Värmekurvan: förskjutning och lutning</h2>
       <p>
         Kurvan bestämmer hur varmt vattnet till radiatorerna eller golvvärmen blir vid olika utetemperaturer. Ju lägre

@@ -67,6 +67,11 @@ export default function Page() {
         </li>
       </ol>
 
+      <p>
+        Har du en frånluftsvärmepump finns det fler orsaker, till exempel filtret och ventilationen. Dem går vi igenom i{" "}
+        <Link href="/guider/franluftsvarmepump-drar-mycket-el">därför drar frånluftsvärmepumpen mycket el</Link>.
+      </p>
+
       <h2>Gradminuter: därför startar tillsatsen</h2>
       <p>
         NIBE:s pumpar använder gradminuter (GM) för att avgöra när kompressor och tillsats ska starta. NIBE beskriver

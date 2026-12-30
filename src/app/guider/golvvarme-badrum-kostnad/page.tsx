@@ -25,7 +25,11 @@ export default function Page() {
         Golvvärme i badrum är antingen elektrisk (en värmekabel eller värmematta i golvet) eller vattenburen (slingor
         kopplade till husets värmesystem). Med vattenburen golvvärme och värmepump kommer värmen från pumpen. Thermotech
         påpekar att det inte går att koppla direktverkande el på samma sätt. Den här guiden handlar främst om elektrisk
-        golvvärme, som är vanligast i badrum i hus med radiatorer.
+        golvvärme, som är vanligast i badrum i hus med radiatorer. Har du rör i golvet, läs{" "}
+        <Link href="/guider/vattenburen-golvvarme-sank-forbrukningen">
+          så drar du ner förbrukningen på vattenburen golvvärme
+        </Link>
+        .
       </p>
 
       <h2>Vad kostar golvvärmen? Räkna själv</h2>

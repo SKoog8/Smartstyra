@@ -135,6 +135,11 @@ export default function Page() {
         Det här är ledtrådar, inte facit. Hur mycket just dina apparater drar tar du bara reda på genom att mäta.
       </p>
 
+      <p>
+        Smarta lampor drar också el när de är släckta. Vad det kostar står i{" "}
+        <Link href="/guider/smarta-lampor-standby">sparar smarta lampor el eller drar de mer i standby?</Link>
+      </p>
+
       <h2>Så hittar du dina standbytjuvar</h2>
       <p>
         Börja med grundlasten: läs av elmätaren sent på kvällen och tidigt på morgonen, eller titta på timmarna mitt i
