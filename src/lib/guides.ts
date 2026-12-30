@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-samsung-ehs",
+    art: "kurva",
+    related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-vaillant"],
+    title: "Ställ in värmekurvan på Samsung EHS – koderna du behöver",
+    seoTitle: "Ställ in värmekurvan på Samsung EHS",
+    description:
+      "Så fungerar Water Law på Samsung EHS: koderna 2011–2041, riktvärden för golvvärme och element och hur du sänker kurvan steg för steg utan att frysa.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 7,
+    tone: "butter",
+    theme: "Använd mindre",
+  },
+  {
     slug: "stall-in-varmekurvan-vaillant",
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-bosch-compress"],

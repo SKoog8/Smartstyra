@@ -187,7 +187,8 @@ export default function Page() {
         <Link href="/guider/stall-in-varmekurvan-thermia">Thermia</Link>,{" "}
         <Link href="/guider/stall-in-varmekurvan-ivt">IVT</Link>,{" "}
         <Link href="/guider/stall-in-varmekurvan-ctc">CTC</Link>,{" "}
-        <Link href="/guider/stall-in-varmekurvan-vaillant">Vaillant</Link> och{" "}
+        <Link href="/guider/stall-in-varmekurvan-vaillant">Vaillant</Link>,{" "}
+        <Link href="/guider/stall-in-varmekurvan-samsung-ehs">Samsung EHS</Link> och{" "}
         <Link href="/guider/stall-in-varmekurvan-mitsubishi-ecodan">Mitsubishi Ecodan</Link>. För Daikins luft-luft-värmepumpar finns guiden om{" "}
         <Link href="/guider/installningar-luftvarmepump-mitsubishi-panasonic-daikin">inställningar på
         luftvärmepumpen</Link>.

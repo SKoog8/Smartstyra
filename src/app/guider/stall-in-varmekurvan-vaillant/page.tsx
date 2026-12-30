@@ -168,7 +168,8 @@ export default function Page() {
       </p>
       <p>
         Har du en annan pump? Se guiderna för <Link href="/guider/stall-in-varmekurvan-nibe">NIBE</Link>,{" "}
-        <Link href="/guider/stall-in-varmekurvan-bosch-compress">Bosch Compress</Link> och{" "}
+        <Link href="/guider/stall-in-varmekurvan-bosch-compress">Bosch Compress</Link>,{" "}
+        <Link href="/guider/stall-in-varmekurvan-samsung-ehs">Samsung EHS</Link> och{" "}
         <Link href="/guider/stall-in-varmekurvan-daikin-altherma">Daikin Altherma</Link>.
       </p>
 
