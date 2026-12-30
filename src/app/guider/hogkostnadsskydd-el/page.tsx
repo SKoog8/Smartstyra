@@ -61,17 +61,18 @@ export default function Page() {
             </tr>
             <tr>
               <td>December 2026</td>
-              <td>Alla</td>
-              <td>Avgörs när månaden är slut</td>
-              <td>Kan bli aktuellt</td>
+              <td>SE4</td>
+              <td>cirka 1,89 kr/kWh</td>
+              <td>Aktiverat</td>
             </tr>
           </tbody>
         </table>
       </div>
       <p>
-        Elområde 1 och 2 får alltså inget stöd för oktober eller november. December avgörs först när
-        månaden är slut. Med de höga priserna i december i södra Sverige är det möjligt att gränsen passeras
-        igen, men det är inte avgjort än. Följ priset på <Link href="/elpris">elprissidan</Link>.
+        Elområde 1 och 2 får alltså inget stöd för någon av månaderna, och elområde 3 bara för november. Vad stödet blir i
+        kronor för december ser du i{" "}
+        <Link href="/guider/elstod-december-2026">guiden om elstödet för december 2026</Link>. Följ priset framåt på{" "}
+        <Link href="/elpris">elprissidan</Link>.
       </p>
 
       <h2>Hur räknas stödet ut?</h2>
@@ -80,6 +81,7 @@ export default function Page() {
         <li>Stöd ges för den del av elpriset som överstiger 1,50 kronor per kWh.</li>
         <li>Stöd ges för 90 procent av de kilowattimmar du har använt.</li>
         <li>Stödet räknas utan moms.</li>
+        <li>Förbrukning över 5 000 kWh per månad i samma uttagspunkt ger inget stöd.</li>
       </ul>
       <p>
         Det är alltså månadens <strong>medelpris i elområdet</strong> som räknas, inte vad just du har betalat. Har du
@@ -149,6 +151,12 @@ export default function Page() {
             Regeringen har beslutat om utbetalningarna av elstödet
           </a>{" "}
           (17 december 2026)
+        </li>
+        <li>
+          Svensk författningssamling:{" "}
+          <a href="https://svenskforfattningssamling.se/sites/default/files/sfs/2026-12/SFS2026-2236.pdf">
+            Förordning (2026:2236) om elstöd
+          </a>
         </li>
         <li>
           Försäkringskassan:{" "}

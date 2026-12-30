@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "elstod-december-2026",
+    art: "pris",
+    related: ["elstod-2027", "hogkostnadsskydd-el", "elomraden-se1-se4"],
+    title: "Elstöd för december 2026: 39 öre per kWh i elområde 4",
+    seoTitle: "Elstöd december 2026: vem får det och hur mycket?",
+    description:
+      "Elstödet för december 2026 blir 39 öre per kWh i elområde 4. Se vad du får för din förbrukning, vad som gäller i elområde 3 och när pengarna kommer.",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    minutes: 4,
+    tone: "clay",
+    theme: "Använd mindre",
+  },
+  {
     slug: "spara-el-varmvattenberedare",
     art: "beredare",
     related: ["styr-varmvattenberedaren-med-shelly", "vad-kostar-en-dusch-och-en-tvatt", "varmepumpsberedare-lonar-det-sig"],
@@ -473,13 +487,13 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "elstod-2027",
     art: "pris",
-    related: ["hogkostnadsskydd-el", "elomraden-se1-se4", "varfor-ar-elrakningen-sa-hog"],
+    related: ["elstod-december-2026", "hogkostnadsskydd-el", "elomraden-se1-se4", "varfor-ar-elrakningen-sa-hog"],
     title: "Elstöd 2027: när betalas det ut och hur mycket får du?",
     seoTitle: "Elstöd 2027: när betalas det ut och hur mycket?",
     description:
       "Elstödet betalas ut under vårvintern 2027. Se hur mycket du får i elområde 3 och 4, vilket konto pengarna går till och vad som gäller efter årsskiftet.",
     published: "2026-12-08",
-    updated: "2026-12-26",
+    updated: "2026-12-30",
     minutes: 5,
     tone: "clay",
     theme: "Använd mindre",
@@ -820,13 +834,13 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "hogkostnadsskydd-el",
     art: "hus",
-    related: ["hogt-elpris-sank-elrakningen", "elomraden-se1-se4", "fast-eller-rorligt-elpris"],
+    related: ["elstod-december-2026", "hogt-elpris-sank-elrakningen", "elomraden-se1-se4", "fast-eller-rorligt-elpris"],
     title: "Högkostnadsskyddet för el: så fungerar elstödet 2026",
     seoTitle: "Högkostnadsskydd för el: så fungerar elstödet",
     description:
       "Elstöd när månadspriset går över 1,50 kr/kWh: vilka elområden och månader som får stöd, hur det räknas ut och när Försäkringskassan betalar.",
     published: "2026-12-03",
-    updated: "2026-12-26",
+    updated: "2026-12-30",
     minutes: 5,
     tone: "sky",
     theme: "Använd mindre",

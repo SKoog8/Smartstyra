@@ -14,9 +14,9 @@ export default function Page() {
   return (
     <ArticlePage title={meta.title} subtitle={meta.description} path={path} guide={meta}>
       <p>
-        <strong>Elstödet för oktober, november och eventuellt december 2026 betalas ut under vårvintern 2027.</strong>{" "}
+        <strong>Elstödet för oktober, november och december 2026 betalas ut under vårvintern 2027.</strong>{" "}
         Något exakt datum är inte bestämt, enligt Försäkringskassan. Du behöver inte ansöka. I elområde 3 är stödet 35 öre
-        per kWh för november, och i elområde 4 är det 7 öre för oktober och 1,14 kr för november.
+        per kWh för november, och i elområde 4 är det 7 öre för oktober, 1,14 kr för november och 39 öre för december.
       </p>
       <p>
         För elpriserna under själva 2027 har riksdagen avsatt två miljarder kronor, så att regeringen ska kunna aktivera ett
@@ -30,11 +30,15 @@ export default function Page() {
           hushållen där stöd för den delen av priset, för 90 procent av sin förbrukning.
         </li>
         <li>
-          <strong>Aktiverade månader:</strong> oktober i elområde 4, och november i elområde 3 och 4, enligt regeringen.
+          <strong>Aktiverade månader:</strong> oktober i elområde 4, november i elområde 3 och 4, och december i elområde 4, enligt regeringen.
         </li>
         <li>
-          <strong>December 2026:</strong> avgörs när månaden är slut. Överstiger medelpriset 1,50 kr i något elområde
-          blir det stöd även för december.
+          <strong>December 2026:</strong> medelpriset i elområde 4 blev cirka 1,89 kr per kWh, så stödet är 39 öre. Läs mer
+          om <Link href="/guider/elstod-december-2026">elstödet för december</Link>.
+        </li>
+        <li>
+          <strong>Tak:</strong> förbrukning över 5 000 kWh per månad i samma uttagspunkt ger inget stöd, enligt
+          förordningen.
         </li>
         <li>
           <strong>Januari–juni 2027:</strong> riksdagen beslutade den 16 december 2026 att skjuta till två miljarder
@@ -61,12 +65,12 @@ export default function Page() {
             <tr><td>Oktober 2026</td><td>SE4</td><td>7 öre</td></tr>
             <tr><td>November 2026</td><td>SE3</td><td>35 öre</td></tr>
             <tr><td>November 2026</td><td>SE4</td><td>1,14 kr</td></tr>
-            <tr><td>December 2026</td><td>–</td><td>Avgörs efter månadsskiftet</td></tr>
+            <tr><td>December 2026</td><td>SE4</td><td>39 öre</td></tr>
           </tbody>
         </table>
       </div>
       <p>
-        Siffrorna kommer från regeringens frågor och svar. Elområde 1 och 2 får inget stöd för oktober eller november.
+        Siffrorna kommer från regeringens frågor och svar. Elområde 1 och 2 får inget stöd för någon av månaderna, och elområde 3 bara för november.
       </p>
       <Callout title="Räkneexempel: november i elområde 3" tone="butter">
         <p>
@@ -78,7 +82,7 @@ export default function Page() {
 
       <h2>När betalas elstödet ut 2027?</h2>
       <p>
-        Försäkringskassan betalar ut stödet för oktober, november och eventuellt december 2026 samlat under vårvintern
+        Försäkringskassan betalar ut stödet för oktober, november och december 2026 samlat under vårvintern
         2027. Exakt dag är inte bestämd. Du får ett beslutsbrev med posten eller i din digitala brevlåda, och brevet kan
         komma före pengarna.
       </p>
@@ -135,6 +139,12 @@ export default function Page() {
           (17 december 2026)
         </li>
         <li>
+          Svensk författningssamling:{" "}
+          <a href="https://svenskforfattningssamling.se/sites/default/files/sfs/2026-12/SFS2026-2236.pdf">
+            Förordning (2026:2236) om elstöd
+          </a>
+        </li>
+        <li>
           Försäkringskassan:{" "}
           <a href="https://www.forsakringskassan.se/privatperson/utbetalning-av-elstod-2027">Utbetalning av elstöd 2027</a>
         </li>
@@ -145,7 +155,7 @@ export default function Page() {
         items={[
           {
             q: "När betalas elstödet ut 2027?",
-            a: "Under vårvintern 2027, enligt Försäkringskassan. Någon exakt dag är inte bestämd. Stödet för oktober, november och eventuellt december 2026 betalas ut samlat.",
+            a: "Under vårvintern 2027, enligt Försäkringskassan. Någon exakt dag är inte bestämd. Stödet för oktober, november och december 2026 betalas ut samlat.",
           },
           {
             q: "Blir det elstöd för 2027?",
@@ -157,7 +167,7 @@ export default function Page() {
           },
           {
             q: "Får jag elstöd för december?",
-            a: "Det avgörs när månaden är slut. Om medelpriset i ditt elområde överstiger 1,50 kr per kWh i december blir det stöd.",
+            a: "Ja, om du bor i elområde 4. Där är stödet 39 öre per kWh för 90 procent av förbrukningen. Elområde 1, 2 och 3 får inget stöd för december.",
           },
         ]}
       />
