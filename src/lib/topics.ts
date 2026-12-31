@@ -49,6 +49,7 @@ export const TOPICS: Topic[] = [
       "stall-in-varmekurvan-bosch-compress",
       "stall-in-varmekurvan-vaillant",
       "stall-in-varmekurvan-samsung-ehs",
+      "stall-in-varmekurvan-lg-therma-v",
       "stall-in-varmekurvan-daikin-altherma",
       "stall-in-varmekurvan-panasonic-aquarea",
       "stall-in-varmekurvan-mitsubishi-ecodan",

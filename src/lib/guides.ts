@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-lg-therma-v",
+    art: "kurva",
+    related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-samsung-ehs"],
+    title: "Ställ in värmekurvan på LG Therma V – så fungerar AI-läget",
+    seoTitle: "Ställ in värmekurvan på LG Therma V",
+    description:
+      "Så fungerar AI-läget och Seasonal Auto på LG Therma V: fabriksvärdena i serie 3 och 4, ett räkneexempel och hur du sänker kurvan utan att frysa.",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    minutes: 6,
+    tone: "mint",
+    theme: "Använd mindre",
+  },
+  {
     slug: "sanka-temperaturen-i-spabadet",
     art: "spa",
     related: ["spabad-elkostnad", "controlmyspa-spabad", "flytta-elforbrukningen-till-billiga-timmar"],
