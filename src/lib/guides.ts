@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "stall-in-varmekurvan-toshiba-estia",
+    art: "kurva",
+    related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-lg-therma-v"],
+    title: "Ställ in värmekurvan på Toshiba Estia – så ändrar du autokurvan",
+    seoTitle: "Ställ in värmekurvan på Toshiba Estia",
+    description:
+      "Så fungerar Auto läge och kod 27 på Toshiba Estia: fabriksvärdena för kurvans fem punkter, ett räkneexempel och hur du sänker utan att frysa.",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    minutes: 6,
+    tone: "clay",
+    theme: "Använd mindre",
+  },
+  {
     slug: "stall-in-varmekurvan-lg-therma-v",
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-samsung-ehs"],

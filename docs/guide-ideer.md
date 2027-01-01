@@ -53,7 +53,7 @@ Google – där har en tydlig guide störst chans att ranka.
 - [x] Ställ in värmekurvan på Vaillant aroTHERM – stall-in-varmekurvan-vaillant
 - [x] Ställ in värmekurvan på Samsung EHS – stall-in-varmekurvan-samsung-ehs
 - [x] Ställ in värmekurvan på LG Therma V – stall-in-varmekurvan-lg-therma-v
-- [ ] Ställ in värmekurvan på Toshiba Estia – bara om en manual går att hitta
+- [x] Ställ in värmekurvan på Toshiba Estia – stall-in-varmekurvan-toshiba-estia
 - [ ] Easee och Zaptec: vad lamporna betyder, ändra laddström och starta om laddboxen (sökord: "Easee lampa blinkar", "Zaptec lampa") – tillverkarnas supportsidor
 - [ ] FTX-aggregatet larmar för filter: Flexit, Systemair och Swegon (sökord: "Flexit filterlarm") – byt filter, nollställ larm, ventilationslägen
 - [ ] Golvvärmetermostater: Ebeco, Danfoss och Heatit – lägen, nattsänkning och felkoder (sökord: "Ebeco felkod")
