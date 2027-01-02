@@ -28,6 +28,20 @@ export interface GuideMeta {
 // Alla guider, i den ordning de visas på /guider. Varje guide har sin egen sida i src/app/guider/<slug>/page.tsx.
 export const GUIDES: GuideMeta[] = [
   {
+    slug: "easee-zaptec-lampor-och-omstart",
+    art: "elbil",
+    related: ["ladda-elbilen-smart-utan-tibber", "lastbalansering-och-effektvakt", "valj-laddbox"],
+    title: "Easee och Zaptec: vad lamporna betyder och hur du startar om laddboxen",
+    seoTitle: "Easee och Zaptec: vad lamporna betyder",
+    description:
+      "Blinkar laddboxen rött, grönt eller blått? Här är färgerna på Easee och Zaptec Go, när du kan starta om själv och hur du ändrar laddströmmen.",
+    published: "2027-01-02",
+    updated: "2027-01-02",
+    minutes: 7,
+    tone: "sky",
+    theme: "Styr automatiskt",
+  },
+  {
     slug: "stall-in-varmekurvan-toshiba-estia",
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-lg-therma-v"],

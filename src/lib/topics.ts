@@ -155,6 +155,7 @@ export const TOPICS: Topic[] = [
       "basta-laddboxen-jamforelse",
       "smart-laddning-elbil-tibber",
       "ladda-elbilen-smart-utan-tibber",
+      "easee-zaptec-lampor-och-omstart",
       "lastbalansering-och-effektvakt",
       "sanka-huvudsakringen",
       "elbil-i-kyla",
