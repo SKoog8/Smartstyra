@@ -2,6 +2,7 @@ import Link from "next/link";
 import Header from "./Header";
 import Footer from "./Footer";
 import JsonLd from "./JsonLd";
+import Logga from "./Logga";
 import GuideCard from "./GuideCard";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { relatedGuides, type GuideMeta } from "@/lib/guides";
@@ -55,6 +56,13 @@ export default function ArticlePage({ title, subtitle, path, guide, imageAlt, ch
             <span className="mx-2">/</span>
             <Link href="/guider" className="hover:text-ink">Guider</Link>
           </nav>
+        )}
+        {guide?.marken && (
+          <div className="mb-5 flex flex-wrap items-center gap-x-6 gap-y-3">
+            {guide.marken.map((m) => (
+              <Logga key={m} namn={m} hojd={32} />
+            ))}
+          </div>
         )}
         <h1 className="break-words text-4xl sm:text-5xl font-extrabold leading-[1.05] text-ink">{title}</h1>
         <p className="mt-5 text-lg sm:text-xl text-ink/70 leading-relaxed">{subtitle}</p>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logga from "@/components/Logga";
 import { buyLink, product as findProduct, type Product } from "@/lib/products";
 
 function Check({ ok }: { ok: boolean }) {
@@ -20,10 +21,10 @@ export default function ProductCard({ product, rank }: { product: Product; rank?
     <div className="not-prose bg-white rounded-3xl border-2 border-ink p-6 sm:p-7">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <p className="text-sm text-ink/70">
-            {rank !== undefined && <span className="font-semibold text-ink">{rank}. </span>}
-            {product.brand}
-          </p>
+          <div className="mb-2 flex min-h-8 items-center gap-2 text-sm text-ink/70">
+            {rank !== undefined && <span className="font-semibold text-ink">{rank}.</span>}
+            <Logga namn={product.brand} hojd={20} alt={product.brand} reserv={product.brand} />
+          </div>
           <h3 className="text-xl sm:text-2xl font-extrabold text-ink leading-tight mt-0.5">{product.name}</h3>
         </div>
         <div className="flex flex-wrap gap-2">

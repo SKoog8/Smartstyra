@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logga from "@/components/Logga";
 import { JA_NAMN, SAKNAS, TYP_NAMN, val, type Leverantor } from "@/lib/flex";
 
 const datum = (d: string) => new Date(d).toLocaleDateString("sv-SE", { dateStyle: "long", timeZone: "Europe/Stockholm" });
@@ -81,6 +82,9 @@ export default function FlexDetaljJamfor({ valda }: { valda: Leverantor[] }) {
             <th className="sticky left-0 bg-white py-3 px-3 w-40 font-semibold text-ink/70">Jämför</th>
             {valda.map((l) => (
               <th key={l.slug} className="py-3 px-3 align-top">
+                <div className="mb-1 flex h-9 items-center">
+                  <Logga namn={l.slug} hojd={18} />
+                </div>
                 <Link href={`/flexmarknaden/aggregatorer/${l.slug}`} className="font-bold text-ink underline decoration-leaf/40 underline-offset-[3px]">
                   {l.namn}
                 </Link>

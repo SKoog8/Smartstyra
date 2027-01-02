@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { TONE, type GuideMeta } from "@/lib/guides";
+import Logga from "./Logga";
 import GuideArt from "./GuideArt";
 
 export default function GuideCard({ guide }: { guide: GuideMeta }) {
@@ -9,7 +10,16 @@ export default function GuideCard({ guide }: { guide: GuideMeta }) {
       className={`${TONE[guide.tone]} group flex flex-col rounded-3xl border-2 border-ink p-6 sm:p-7 min-h-[16rem] transition-transform hover:-translate-y-1`}
     >
       <div className="flex items-start justify-between gap-4">
-        <span className="eyebrow">{guide.theme}</span>
+        <div>
+          <span className="eyebrow">{guide.theme}</span>
+          {guide.marken && (
+            <div className="mt-4 mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+              {guide.marken.map((m) => (
+                <Logga key={m} namn={m} hojd={20} />
+              ))}
+            </div>
+          )}
+        </div>
         <GuideArt
           art={guide.art ?? "hus"}
           size={96}

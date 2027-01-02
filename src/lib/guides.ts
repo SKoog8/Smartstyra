@@ -1,5 +1,7 @@
 export interface GuideMeta {
   slug: string;
+  /** Märken som guiden handlar om. Loggorna visas på kortet och överst i guiden (namn ur src/lib/loggor.ts). */
+  marken?: string[];
   title: string;
   /** Kortare titel för sökresultaten, när rubriken blir längre än Google visar (runt 60 tecken med sajtnamnet). */
   seoTitle?: string;
@@ -29,6 +31,7 @@ export interface GuideMeta {
 export const GUIDES: GuideMeta[] = [
   {
     slug: "easee-zaptec-lampor-och-omstart",
+    marken: ["easee", "zaptec"],
     art: "elbil",
     related: ["ladda-elbilen-smart-utan-tibber", "lastbalansering-och-effektvakt", "valj-laddbox"],
     title: "Easee och Zaptec: vad lamporna betyder och hur du startar om laddboxen",
@@ -43,6 +46,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-toshiba-estia",
+    marken: ["toshiba"],
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-lg-therma-v"],
     title: "Ställ in värmekurvan på Toshiba Estia – så ändrar du autokurvan",
@@ -57,6 +61,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-lg-therma-v",
+    marken: ["lg"],
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-samsung-ehs"],
     title: "Ställ in värmekurvan på LG Therma V – så fungerar AI-läget",
@@ -159,6 +164,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-samsung-ehs",
+    marken: ["samsung"],
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-vaillant"],
     title: "Ställ in värmekurvan på Samsung EHS – koderna du behöver",
@@ -173,6 +179,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-vaillant",
+    marken: ["vaillant"],
     art: "kurva",
     related: ["elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig", "stall-in-varmekurvan-bosch-compress"],
     title: "Ställ in värmekurvan på Vaillant aroTHERM – så hittar du rätt siffra",
@@ -187,6 +194,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-bosch-compress",
+    marken: ["bosch"],
     art: "kurva",
     related: ["styr-bergvarmepumpen-efter-elpriset", "elpatron-gar-hela-tiden", "stall-in-varmekurvan-ivt"],
     title: "Ställ in värmekurvan på Bosch Compress – så gör du på din modell",
@@ -201,6 +209,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "thermia-ivt-larm-och-felkoder",
+    marken: ["thermia", "ivt"],
     art: "varmepump",
     related: ["stall-in-varmekurvan-thermia", "stall-in-varmekurvan-ivt", "elpatron-gar-hela-tiden"],
     title: "Larm och felkoder på Thermia och IVT: vad de betyder och vad du gör",
@@ -215,6 +224,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "nibe-larm-och-felkoder",
+    marken: ["nibe"],
     art: "varmepump",
     related: ["nibe-s735-f750-installningar", "stall-in-varmekurvan-nibe", "elpatron-gar-hela-tiden"],
     title: "Larm och felkoder på NIBE-värmepumpen: vad de betyder och vad du gör",
@@ -243,6 +253,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-mitsubishi-ecodan",
+    marken: ["mitsubishi"],
     art: "kurva",
     related: ["stall-in-varmekurvan-daikin-altherma", "stall-in-varmekurvan-panasonic-aquarea", "styr-bergvarmepumpen-efter-elpriset"],
     title: "Ställ in värmekurvan på Mitsubishi Ecodan – punkter, fabriksvärden och förskjutning",
@@ -424,6 +435,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "fusionsolar-blir-energyorb",
+    marken: ["huawei"],
     art: "app",
     related: ["solceller-och-batteri-jamforelse", "smart-styrning-hembatteri", "sank-effektavgiften-tibber-hembatteri"],
     title: "FusionSolar blir EnergyOrb Europe: det här gäller dig med Huawei-solceller",
@@ -713,6 +725,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-panasonic-aquarea",
+    marken: ["panasonic"],
     art: "kurva",
     related: ["stall-in-varmekurvan-daikin-altherma", "elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig"],
     title: "Ställ in värmekurvan på Panasonic Aquarea",
@@ -727,6 +740,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "nibe-s735-f750-installningar",
+    marken: ["nibe"],
     art: "varmepump",
     related: ["stall-in-varmekurvan-nibe", "elpatron-gar-hela-tiden", "nattsankning-lonar-det-sig"],
     title: "NIBE S735 och F750: inställningar som sänker elräkningen",
@@ -741,6 +755,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-daikin-altherma",
+    marken: ["daikin"],
     art: "kurva",
     related: ["stall-in-varmekurvan-nibe", "nattsankning-lonar-det-sig", "styr-bergvarmepumpen-efter-elpriset"],
     title: "Ställ in värmekurvan på Daikin Altherma – lägre elräkning utan att frysa",
@@ -824,6 +839,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "installningar-luftvarmepump-mitsubishi-panasonic-daikin",
+    marken: ["mitsubishi", "panasonic", "daikin"],
     art: "varmepump",
     related: ["luft-luft-varmepump-pa-vintern", "effektavgift", "smarta-elementtermostater"],
     title: "Rätt inställningar på luftvärmepumpen: Mitsubishi, Panasonic och Daikin",
@@ -866,6 +882,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-thermia",
+    marken: ["thermia"],
     art: "kurva",
     related: ["stall-in-varmekurvan-nibe", "styr-bergvarmepumpen-efter-elpriset", "smarta-elementtermostater"],
     title: "Ställ in värmekurvan på Thermia-värmepumpen – sänk förbrukningen utan att frysa",
@@ -880,6 +897,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-ivt",
+    marken: ["ivt"],
     art: "kurva",
     related: ["stall-in-varmekurvan-nibe", "styr-bergvarmepumpen-efter-elpriset", "smarta-elementtermostater"],
     title: "Ställ in värmekurvan på IVT-värmepumpen – sänk förbrukningen utan att frysa",
@@ -894,6 +912,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-ctc",
+    marken: ["ctc"],
     art: "kurva",
     related: ["stall-in-varmekurvan-nibe", "styr-bergvarmepumpen-efter-elpriset", "smarta-elementtermostater"],
     title: "Ställ in värmekurvan på CTC-värmepumpen – sänk förbrukningen utan att frysa",
@@ -976,6 +995,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "shelly-elpris-utan-home-assistant",
+    marken: ["shelly"],
     art: "pris",
     related: ["styr-varmvattenberedaren-med-shelly", "home-assistant-for-elstyrning", "flytta-elforbrukningen-till-billiga-timmar"],
     title: "Shelly: styr apparater efter elpriset utan Home Assistant",
@@ -1167,6 +1187,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "tibber-pulse-i-home-assistant",
+    marken: ["tibber"],
     art: "matare",
     title: "Tibber Pulse i Home Assistant: realtidsförbrukning och automationer",
     seoTitle: "Tibber Pulse i Home Assistant",
@@ -1193,6 +1214,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "styr-varmvattenberedaren-med-shelly",
+    marken: ["shelly"],
     art: "beredare",
     title: "Styr varmvattenberedaren med Shelly efter elpriset",
     description:
@@ -1218,6 +1240,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "stall-in-varmekurvan-nibe",
+    marken: ["nibe"],
     art: "kurva",
     title: "NIBE värmekurva: ställ in kurvlutning och förskjutning",
     seoTitle: "NIBE värmekurva: kurvlutning och förskjutning",
@@ -1260,6 +1283,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "tibber-pulse",
+    marken: ["tibber"],
     art: "matare",
     title: "Tibber Pulse: vad är det, hur installeras den och behöver du en?",
     seoTitle: "Tibber Pulse: vad är det och behöver du en?",
@@ -1301,6 +1325,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "sa-fungerar-tibber",
+    marken: ["tibber"],
     art: "app",
     title: "Hur fungerar Tibber? Elavtalet, appen och allt du kan koppla in",
     seoTitle: "Hur fungerar Tibber? Elavtal, app och styrning",
@@ -1315,6 +1340,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "tibber-grid-rewards",
+    marken: ["tibber"],
     art: "natet",
     title: "Tibber Grid Rewards: få betalt för att elbilen och batteriet hjälper elnätet",
     seoTitle: "Tibber Grid Rewards – så fungerar det",
@@ -1329,6 +1355,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "smart-laddning-elbil-tibber",
+    marken: ["tibber"],
     art: "elbil",
     title: "Smart laddning av elbilen med Tibber",
     description:
@@ -1383,6 +1410,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "adax-wifi-element",
+    marken: ["adax"],
     art: "element",
     title: "Adax WiFi-element: styr elementen från mobilen och efter elpriset",
     seoTitle: "Adax WiFi-element: styr efter elpriset",
@@ -1397,6 +1425,7 @@ export const GUIDES: GuideMeta[] = [
   },
   {
     slug: "plejd-smart-belysning",
+    marken: ["plejd"],
     art: "lampa",
     title: "Plejd: smart belysning som installeras som vanlig el",
     seoTitle: "Plejd smart belysning – så fungerar det",

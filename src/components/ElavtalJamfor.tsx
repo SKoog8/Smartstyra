@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Logga from "@/components/Logga";
 import data from "../../data/elavtal.json";
 import { REFERRALS } from "@/lib/referrals";
 
@@ -59,7 +60,8 @@ export default function ElavtalJamfor() {
             <tbody>
               {priced.map(({ p, year }, i) => (
                 <tr key={p.id} className="border-b border-sand-dark/60 align-top">
-                  <td className="py-3 pr-4">
+                  <td className="py-3 pr-4 min-w-[8rem]">
+                    <Logga namn={p.id} hojd={18} className="mb-1.5 !block" />
                     <a href={p.url} target="_blank" rel="noopener" className="font-bold text-ink underline decoration-leaf/40 underline-offset-[3px]">
                       {p.name}
                     </a>
@@ -122,7 +124,10 @@ export default function ElavtalJamfor() {
             <tbody>
               {PROVIDERS.map((p) => (
                 <tr key={p.id} className="border-b border-sand-dark/60 align-top last:border-0">
-                  <td className="py-3 px-3 font-bold text-ink">{p.name}</td>
+                  <td className="py-3 px-3 font-bold text-ink min-w-[8rem]">
+                    <Logga namn={p.id} hojd={18} className="mb-1.5 !block" />
+                    {p.name}
+                  </td>
                   {FEATURES.map(([k]) => {
                     const v = (p.features as Record<string, string>)[k];
                     return (

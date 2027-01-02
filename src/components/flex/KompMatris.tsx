@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logga from "@/components/Logga";
 import { LEVERANTORER, LEV_KOMP, STATUS_KLASS, STATUS_NAMN, kompatibilitet, type Marke } from "@/lib/flex";
 
 const KORT: Record<string, string> = {
@@ -18,7 +19,10 @@ export default function KompMatris({ marken }: { marken: Marke[] }) {
           <tr className="border-b-2 border-ink">
             <th className="sticky left-0 bg-white py-3 px-3 font-semibold text-ink/70 min-w-[11rem]">Modell</th>
             {lev.map((l) => (
-              <th key={l.slug} className="py-3 px-2 font-semibold text-ink">
+              <th key={l.slug} className="py-3 px-2 font-semibold text-ink align-top">
+                <div className="mb-1 flex h-7 items-center">
+                  <Logga namn={l.slug} hojd={14} />
+                </div>
                 <Link href={`/flexmarknaden/aggregatorer/${l.slug}`} className="underline decoration-leaf/40 underline-offset-[3px]">
                   {l.namn.split(" ")[0]}
                 </Link>
@@ -27,11 +31,18 @@ export default function KompMatris({ marken }: { marken: Marke[] }) {
           </tr>
         </thead>
         <tbody>
-          {marken.flatMap((m) =>
-            m.modeller.map((x) => (
+          {marken.flatMap((m) => [
+            <tr key={`marke-${m.slug}`} className="border-b border-sand-dark/60 bg-sand/60">
+              <th scope="colgroup" colSpan={lev.length + 1} className="py-2.5 px-3 text-base font-extrabold text-ink">
+                <span className="sticky left-3 inline-flex items-center">
+                  <Logga namn={m.slug} hojd={18} alt={m.namn} reserv={m.namn} />
+                </span>
+              </th>
+            </tr>,
+            ...m.modeller.map((x) => (
               <tr key={x.id} className="border-b border-sand-dark/60 last:border-0 align-top">
                 <th scope="row" className="sticky left-0 bg-white py-2 px-3 font-semibold text-ink">
-                  {m.namn} {x.namn}
+                  {x.namn.startsWith(m.namn) ? x.namn : `${m.namn} ${x.namn}`}
                   <span className="block text-xs font-normal text-ink/70">
                     {x.typ === "batteri" ? "Batteri" : x.typ === "system" ? "System" : "Växelriktare"}
                   </span>
@@ -54,8 +65,8 @@ export default function KompMatris({ marken }: { marken: Marke[] }) {
                   );
                 })}
               </tr>
-            ))
-          )}
+            )),
+          ])}
         </tbody>
       </table>
     </div>

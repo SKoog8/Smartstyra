@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logga from "@/components/Logga";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageIntro from "@/components/PageIntro";
@@ -38,6 +39,9 @@ export default function AggregatorerPage() {
                     href={`/flexmarknaden/aggregatorer/${l.slug}`}
                     className="group rounded-3xl border-2 border-ink bg-white p-5 hover:bg-mint transition-colors"
                   >
+                    <div className="mb-3 flex h-9 items-center">
+                      <Logga namn={l.slug} hojd={24} />
+                    </div>
                     <h3 className="text-xl font-extrabold text-ink group-hover:text-leaf">{l.namn}</h3>
                     <p className="mt-2 text-ink/75">{l.kortText}</p>
                     <p className="mt-3 text-sm text-ink/70">

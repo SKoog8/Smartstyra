@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Logga from "@/components/Logga";
 import Link from "next/link";
 import { LEVERANTORER, LEV_KOMP, MARKEN, STATUS_KLASS, STATUS_NAMN, STATUS_RANG, kompatibilitet } from "@/lib/flex";
 
@@ -118,6 +119,7 @@ export default function KompatibilitetsKoll({ startMarke = "" }: { startMarke?: 
               {svar.map(({ l, k }) => (
                 <tr key={l.slug} className="border-b border-sand-dark/60 align-top last:border-0">
                   <td className="py-3 px-3 min-w-[9rem]">
+                    <Logga namn={l.slug} hojd={16} className="mb-1.5 !block" />
                     <Link href={`/flexmarknaden/aggregatorer/${l.slug}`} className="font-bold text-ink underline decoration-leaf/40 underline-offset-[3px]">
                       {l.namn}
                     </Link>

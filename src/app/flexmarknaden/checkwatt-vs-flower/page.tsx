@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logga from "@/components/Logga";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PageIntro from "@/components/PageIntro";
@@ -42,8 +43,12 @@ export default function CheckwattVsFlowerPage() {
               <thead>
                 <tr>
                   <th></th>
-                  <th>CheckWatt</th>
-                  <th>Flower</th>
+                  <th>
+                    <Logga namn="checkwatt" hojd={18} alt="CheckWatt" className="rounded-[4px] bg-white px-2 py-1" />
+                  </th>
+                  <th>
+                    <Logga namn="flower" hojd={18} alt="Flower" className="rounded-[4px] bg-white px-2 py-1" />
+                  </th>
                 </tr>
               </thead>
               <tbody>

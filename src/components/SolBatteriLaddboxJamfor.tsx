@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Logga from "@/components/Logga";
 import Link from "next/link";
 import data from "../../data/sol-batteri-laddbox.json";
 
@@ -118,6 +119,7 @@ export default function SolBatteriLaddboxJamfor() {
               {items.map((it) => (
                 <tr key={it.id} className="border-b border-sand-dark/60 align-top last:border-0">
                   <td className="py-3 px-3 min-w-[12rem]">
+                    <Logga namn={it.name} hojd={17} className="mb-2 !block" />
                     <a href={it.source} target="_blank" rel="noopener" className="font-bold text-ink underline decoration-leaf/40 underline-offset-[3px]">
                       {it.name}
                     </a>

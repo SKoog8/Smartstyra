@@ -30,6 +30,7 @@ export default function FlexmarknadenPage() {
         <p className="mb-8 text-sm text-ink/70 max-w-3xl">
           {LEVERANTORER.length} leverantörer, kontrollerade senast {datum(FLEX_CHECKED)}. Ingen leverantör har betalat för att
           vara med. Saknas en uppgift står det &quot;Uppgift saknas&quot;, och vi gissar aldrig.
+          Loggorna tillhör respektive företag och betyder inte att vi samarbetar.
         </p>
 
         <FlexJamfor />

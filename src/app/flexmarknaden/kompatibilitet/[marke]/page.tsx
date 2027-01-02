@@ -49,7 +49,7 @@ export default async function MarkePage({ params }: { params: Promise<{ marke: s
           { name: m.namn, path: `/flexmarknaden/kompatibilitet/${m.slug}` },
         ]}
       />
-      <PageIntro eyebrow="Kompatibilitet" title={`${m.namn} och stödtjänster`}>
+      <PageIntro eyebrow="Kompatibilitet" title={`${m.namn} och stödtjänster`} logga={m.slug}>
         Vilka aggregatorer och elhandlare tar emot ett {m.namn}-system? Status per modell, enligt leverantörernas egna listor.
       </PageIntro>
       <FlexNav aktiv="/flexmarknaden/kompatibilitet" />

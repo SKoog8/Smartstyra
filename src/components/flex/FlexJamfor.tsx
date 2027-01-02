@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Logga from "@/components/Logga";
 import Link from "next/link";
 import FlexDetaljJamfor from "./FlexDetaljJamfor";
 import {
@@ -144,6 +145,9 @@ function Kort({ r, v, vald, valbar, onVal }: { r: Resultat; v: Val; vald: boolea
     <article className={`rounded-3xl border-2 border-ink bg-white p-5 flex flex-col ${stopp.length ? "opacity-70" : ""}`}>
       <div className="flex items-start justify-between gap-3">
         <div>
+          <div className="mb-3 flex h-9 items-center">
+            <Logga namn={l.slug} hojd={24} />
+          </div>
           <p className="eyebrow !mb-1">{TYP_NAMN[l.typ] ?? l.typ}</p>
           <h3 className="text-xl font-extrabold text-ink">{l.namn}</h3>
         </div>

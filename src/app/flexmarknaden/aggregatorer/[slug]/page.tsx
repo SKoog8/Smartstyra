@@ -83,7 +83,7 @@ export default async function LeverantorPage({ params }: { params: Promise<{ slu
           { name: l.namn, path: `/flexmarknaden/aggregatorer/${l.slug}` },
         ]}
       />
-      <PageIntro eyebrow={TYP_NAMN[l.typ] ?? "Flexmarknaden"} title={l.namn}>
+      <PageIntro eyebrow={TYP_NAMN[l.typ] ?? "Flexmarknaden"} title={l.namn} logga={l.slug}>
         {l.kortText}
       </PageIntro>
       <FlexNav aktiv="/flexmarknaden/aggregatorer" />

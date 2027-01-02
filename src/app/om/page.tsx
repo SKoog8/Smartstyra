@@ -62,6 +62,11 @@ export default function AboutPage() {
       </p>
       <p>Vi har inga annonser och säljer ingen el.</p>
 
+      <p>
+        Loggor och varumärken på sajten tillhör respektive företag. Vi visar dem för att du ska känna igen företaget eller
+        produkten, och de betyder inte att vi samarbetar.
+      </p>
+
       <h2>Kontakt</h2>
       <p>
         Frågor, tips och rättelser är välkomna via <Link href="/kontakt">kontaktformuläret</Link>.
